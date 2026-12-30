@@ -1,0 +1,16 @@
+{
+  "full": {
+    "expected_scenarios": 50,
+    "expected_replicates": 14000,
+    "present_replicates": 14000,
+    "extra_scenarios": [],
+    "problems": []
+  },
+  "review": {
+    "expected_scenarios": 30,
+    "expected_replicates": 9000,
+    "present_replicates": 9000,
+    "extra_scenarios": [],
+    "problems": []
+  }
+}

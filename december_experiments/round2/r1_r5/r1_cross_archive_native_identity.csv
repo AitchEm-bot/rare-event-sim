@@ -1,0 +1,17 @@
+scenario,window,protocol,n,configs_equal_except_horizons,native_sensitivity_max_abs_difference,native_burden_max_abs_difference
+core_K5,study,oof,500,True,0.0,0.0
+core_K5,study,fitted,500,True,0.0,0.0
+core_K5,true,oof,500,True,0.0,0.0
+core_K5,true,fitted,500,True,0.0,0.0
+core_K10,study,oof,500,True,0.0,0.0
+core_K10,study,fitted,500,True,0.0,0.0
+core_K10,true,oof,500,True,0.0,0.0
+core_K10,true,fitted,500,True,0.0,0.0
+core_K20,study,oof,500,True,0.0,0.0
+core_K20,study,fitted,500,True,0.0,0.0
+core_K20,true,oof,500,True,0.0,0.0
+core_K20,true,fitted,500,True,0.0,0.0
+core_K40,study,oof,500,True,0.0,0.0
+core_K40,study,fitted,500,True,0.0,0.0
+core_K40,true,oof,500,True,0.0,0.0
+core_K40,true,fitted,500,True,0.0,0.0

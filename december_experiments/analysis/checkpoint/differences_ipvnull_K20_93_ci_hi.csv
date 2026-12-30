@@ -1,0 +1,2 @@
+scenario,rep,horizon,method,strategy,metric,ci_hi_old,ci_hi_new
+ipvnull_K20,93,30,lr,cv_fold,sbrier,0.009161397221665129,0.009161397226410826

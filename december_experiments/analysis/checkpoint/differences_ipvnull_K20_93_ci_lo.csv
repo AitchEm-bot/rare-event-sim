@@ -1,0 +1,4 @@
+scenario,rep,horizon,method,strategy,metric,ci_lo_old,ci_lo_new
+ipvnull_K20,93,30,lr,cv_fold,sbrier,-0.0028829420994560028,-0.0028829421126898005
+ipvnull_K20,93,30,lr,cv_fold,citl,-0.3098100461692805,-0.30981004673724977
+ipvnull_K20,93,30,lr,cv_fold,oe,0.7079144571997387,0.707914456720293

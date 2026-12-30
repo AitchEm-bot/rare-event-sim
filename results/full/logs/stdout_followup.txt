@@ -1,0 +1,1480 @@
+2026-10-05 08:34:47 building 2 test cohorts
+2026-10-05 08:34:49 test cohort nullsignal_K5: 0.3s; oracle {'oracle_auroc_h30': 0.7349049283922527, 'oracle_auprc_h30': 0.007055024656466363, 'prevalence_h30': 0.0025225276582229515}
+2026-10-05 08:34:49 test cohort nullsignal_K20: 0.3s; oracle {'oracle_auroc_h30': 0.7315576721116845, 'oracle_auprc_h30': 0.028024816419796185, 'prevalence_h30': 0.010531374576570787}
+2026-10-05 08:34:50 1000 replicate jobs to run with 14 workers
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 08:38:26 progress 25/1000 (0 failed) elapsed 0.06h eta 2.35h last core_K5 rep 518 107.7s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 08:41:46 progress 50/1000 (0 failed) elapsed 0.12h eta 2.20h last core_K5 rep 549 97.9s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 08:44:47 progress 75/1000 (0 failed) elapsed 0.17h eta 2.05h last core_K5 rep 575 90.6s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 08:47:33 progress 100/1000 (0 failed) elapsed 0.21h eta 1.91h last core_K5 rep 601 87.4s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 08:49:32 progress 125/1000 (0 failed) elapsed 0.24h eta 1.71h last core_K5 rep 626 90.1s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 08:52:29 progress 150/1000 (0 failed) elapsed 0.29h eta 1.67h last core_K5 rep 651 90.2s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 08:55:12 progress 175/1000 (0 failed) elapsed 0.34h eta 1.60h last core_K5 rep 675 93.0s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 08:57:51 progress 200/1000 (0 failed) elapsed 0.38h eta 1.53h last core_K5 rep 699 88.5s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:00:45 progress 225/1000 (0 failed) elapsed 0.43h eta 1.49h last core_K5 rep 726 87.6s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:02:48 progress 250/1000 (0 failed) elapsed 0.47h eta 1.40h last core_K5 rep 750 88.8s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:05:36 progress 275/1000 (0 failed) elapsed 0.51h eta 1.35h last core_K5 rep 775 88.3s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:08:24 progress 300/1000 (0 failed) elapsed 0.56h eta 1.31h last core_K5 rep 801 86.0s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:11:04 progress 325/1000 (0 failed) elapsed 0.60h eta 1.25h last core_K5 rep 825 87.4s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:13:07 progress 350/1000 (0 failed) elapsed 0.64h eta 1.18h last core_K5 rep 850 85.9s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:15:59 progress 375/1000 (0 failed) elapsed 0.69h eta 1.14h last core_K5 rep 875 88.3s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:18:42 progress 400/1000 (0 failed) elapsed 0.73h eta 1.10h last core_K5 rep 900 87.1s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:21:20 progress 425/1000 (0 failed) elapsed 0.77h eta 1.05h last core_K5 rep 925 87.1s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:24:02 progress 450/1000 (0 failed) elapsed 0.82h eta 1.00h last core_K5 rep 950 90.5s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:26:22 progress 475/1000 (0 failed) elapsed 0.86h eta 0.95h last core_K5 rep 975 89.7s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:28:47 progress 500/1000 (0 failed) elapsed 0.90h eta 0.90h last nullsignal_K5 rep 4 53.6s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:30:36 progress 525/1000 (0 failed) elapsed 0.93h eta 0.84h last nullsignal_K5 rep 26 55.6s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:32:20 progress 550/1000 (0 failed) elapsed 0.96h eta 0.78h last nullsignal_K5 rep 50 55.8s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:33:48 progress 575/1000 (0 failed) elapsed 0.98h eta 0.73h last nullsignal_K5 rep 75 55.5s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:35:28 progress 600/1000 (0 failed) elapsed 1.01h eta 0.67h last nullsignal_K5 rep 99 56.9s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:37:11 progress 625/1000 (0 failed) elapsed 1.04h eta 0.62h last nullsignal_K5 rep 125 55.6s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:39:00 progress 650/1000 (0 failed) elapsed 1.07h eta 0.58h last nullsignal_K5 rep 150 54.4s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:40:29 progress 675/1000 (0 failed) elapsed 1.09h eta 0.53h last nullsignal_K5 rep 175 55.8s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:42:03 progress 700/1000 (0 failed) elapsed 1.12h eta 0.48h last nullsignal_K5 rep 199 55.1s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:43:43 progress 725/1000 (0 failed) elapsed 1.15h eta 0.44h last nullsignal_K5 rep 225 54.6s
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+C:\Users\MIS\Desktop\Coding\Research_Projects\rare_event_stress_test\src\restest\metrics.py:85: RuntimeWarning: overflow encountered in exp
+  mu = 1.0 / (1.0 + np.exp(-eta))
+2026-10-05 09:45:26 progress 750/1000 (0 failed) elapsed 1.18h eta 0.39h last nullsignal_K20 rep 1 51.6s
+2026-10-05 09:47:04 progress 775/1000 (0 failed) elapsed 1.20h eta 0.35h last nullsignal_K20 rep 25 55.7s
+2026-10-05 09:48:26 progress 800/1000 (0 failed) elapsed 1.23h eta 0.31h last nullsignal_K20 rep 50 51.5s
+2026-10-05 09:49:56 progress 825/1000 (0 failed) elapsed 1.25h eta 0.27h last nullsignal_K20 rep 75 51.9s
+2026-10-05 09:51:37 progress 850/1000 (0 failed) elapsed 1.28h eta 0.23h last nullsignal_K20 rep 100 52.8s
+2026-10-05 09:53:13 progress 875/1000 (0 failed) elapsed 1.31h eta 0.19h last nullsignal_K20 rep 125 51.1s
+2026-10-05 09:54:38 progress 900/1000 (0 failed) elapsed 1.33h eta 0.15h last nullsignal_K20 rep 150 52.1s
+2026-10-05 09:56:10 progress 925/1000 (0 failed) elapsed 1.36h eta 0.11h last nullsignal_K20 rep 176 51.3s
+2026-10-05 09:57:44 progress 950/1000 (0 failed) elapsed 1.38h eta 0.07h last nullsignal_K20 rep 200 51.2s
+2026-10-05 09:59:16 progress 975/1000 (0 failed) elapsed 1.41h eta 0.04h last nullsignal_K20 rep 225 51.5s
+2026-10-05 10:00:32 progress 1000/1000 (0 failed) elapsed 1.43h eta 0.00h last nullsignal_K20 rep 250 32.9s

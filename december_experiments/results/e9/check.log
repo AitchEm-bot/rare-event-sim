@@ -1,0 +1,7 @@
+OK e3/U2_movement_summary.csv {'K': 5} 0.9949874686716792
+OK e3/U2_movement_summary.csv {'K': 20} 0.9866469742302671
+OK e3/U2_movement_summary.csv {'K': 40} 0.980576997884436
+OK new_monitor_pilot/cell_summary.csv {'K': 5, 'family': 'core', 'method': 'cusum', 'episode_rule': 'run', 'window': 'true'} 0.3667699457784663
+OK new_monitor_pilot/cell_summary.csv {'K': 10, 'family': 'core', 'method': 'cusum', 'episode_rule': 'run', 'window': 'true'} 0.3499333333333333
+OK new_monitor_pilot/cell_summary.csv {'K': 20, 'family': 'core', 'method': 'cusum', 'episode_rule': 'run', 'window': 'true'} 0.3414
+OK new_monitor_pilot/cell_summary.csv {'K': 40, 'family': 'core', 'method': 'cusum', 'episode_rule': 'run', 'window': 'true'} 0.3419333333333333

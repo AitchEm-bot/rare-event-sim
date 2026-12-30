@@ -1,0 +1,73 @@
+scenario,claim,value,n,source
+core_K10,calendar strictly above LR,0.976,500,"core_K10: true/auroc/H30, calendar > lr paired"
+core_K10,calendar mean reference AUROC,0.7008184451969213,500,core_K10: true/auroc/H30/calendar
+core_K10,lr mean reference AUROC,0.6640104114696128,500,core_K10: true/auroc/H30/lr
+core_K10,lgbm mean reference AUROC,0.6266860783120124,500,core_K10: true/auroc/H30/lgbm
+core_K10,hybrid mean reference AUROC,0.6709410299699153,500,core_K10: true/auroc/H30/hybrid
+core_K10,cusum mean reference AUROC,0.5401082018606315,500,core_K10: true/auroc/H30/cusum
+core_K10,rcv mean reference AUROC,0.5159118332664744,500,core_K10: true/auroc/H30/rcv
+core_K10,LR CV AUROC q0.025,0.3409552700470594,500,core_K10: cv/auroc/H30/lr
+core_K10,LR CV AUROC q0.975,0.8251423035254385,500,core_K10: cv/auroc/H30/lr
+core_K10,lr apparent optimism,0.13503072215164735,500,core_K10: apparent/auroc/H30/lr: mean(value-true)
+core_K10,lgbm apparent optimism,0.3565814907655602,500,core_K10: apparent/auroc/H30/lgbm: mean(value-true)
+core_K10,lr prodrome sensitivity,0.23244000000000004,500,core_K10: mon_true/sens/H30/lr
+core_K10,lgbm prodrome sensitivity,0.15388133333333331,500,core_K10: mon_true/sens/H30/lgbm
+core_K10,hybrid prodrome sensitivity,0.20133600000000001,500,core_K10: mon_true/sens/H30/hybrid
+core_K10,cusum prodrome sensitivity,0.30979866666666667,500,core_K10: mon_true/sens/H30/cusum
+core_K10,rcv prodrome sensitivity,0.07933333333333333,500,core_K10: mon_true/sens/H30/rcv
+core_K10,mean n_pos_instances,38.6,500,core_K10: _meta/n_pos_instances/H30
+core_K10,mean n_instances,7731.822,500,core_K10: _meta/n_instances/H30
+core_K20,calendar strictly above LR,0.98,500,"core_K20: true/auroc/H30, calendar > lr paired"
+core_K20,calendar mean reference AUROC,0.7031286020838968,500,core_K20: true/auroc/H30/calendar
+core_K20,lr mean reference AUROC,0.6792664584959196,500,core_K20: true/auroc/H30/lr
+core_K20,lgbm mean reference AUROC,0.6516849698265702,500,core_K20: true/auroc/H30/lgbm
+core_K20,hybrid mean reference AUROC,0.6898976469757494,500,core_K20: true/auroc/H30/hybrid
+core_K20,cusum mean reference AUROC,0.530753927351214,500,core_K20: true/auroc/H30/cusum
+core_K20,rcv mean reference AUROC,0.5220863644232675,500,core_K20: true/auroc/H30/rcv
+core_K20,LR CV AUROC q0.025,0.47788831060212483,500,core_K20: cv/auroc/H30/lr
+core_K20,LR CV AUROC q0.975,0.7966801308210829,500,core_K20: cv/auroc/H30/lr
+core_K20,lr apparent optimism,0.08945997829828932,500,core_K20: apparent/auroc/H30/lr: mean(value-true)
+core_K20,lgbm apparent optimism,0.29280133857099155,500,core_K20: apparent/auroc/H30/lgbm: mean(value-true)
+core_K20,lr prodrome sensitivity,0.24351333333333333,500,core_K20: mon_true/sens/H30/lr
+core_K20,lgbm prodrome sensitivity,0.1913986666666667,500,core_K20: mon_true/sens/H30/lgbm
+core_K20,hybrid prodrome sensitivity,0.22446266666666667,500,core_K20: mon_true/sens/H30/hybrid
+core_K20,cusum prodrome sensitivity,0.30315333333333333,500,core_K20: mon_true/sens/H30/cusum
+core_K20,rcv prodrome sensitivity,0.07666666666666669,500,core_K20: mon_true/sens/H30/rcv
+core_K20,mean n_pos_instances,77.212,500,core_K20: _meta/n_pos_instances/H30
+core_K20,mean n_instances,7457.012,500,core_K20: _meta/n_instances/H30
+core_K40,calendar strictly above LR,0.506,500,"core_K40: true/auroc/H30, calendar > lr paired"
+core_K40,calendar mean reference AUROC,0.685814470948231,500,core_K40: true/auroc/H30/calendar
+core_K40,lr mean reference AUROC,0.6827902976877833,500,core_K40: true/auroc/H30/lr
+core_K40,lgbm mean reference AUROC,0.6671928738699852,500,core_K40: true/auroc/H30/lgbm
+core_K40,hybrid mean reference AUROC,0.6924334500235364,500,core_K40: true/auroc/H30/hybrid
+core_K40,cusum mean reference AUROC,0.5472962453506877,500,core_K40: true/auroc/H30/cusum
+core_K40,rcv mean reference AUROC,0.5319016499433327,500,core_K40: true/auroc/H30/rcv
+core_K40,LR CV AUROC q0.025,0.5603843926515015,500,core_K40: cv/auroc/H30/lr
+core_K40,LR CV AUROC q0.975,0.7623867304564548,500,core_K40: cv/auroc/H30/lr
+core_K40,lr apparent optimism,0.0516724011684945,500,core_K40: apparent/auroc/H30/lr: mean(value-true)
+core_K40,lgbm apparent optimism,0.2163049644560935,500,core_K40: apparent/auroc/H30/lgbm: mean(value-true)
+core_K40,lr prodrome sensitivity,0.24811066666666662,500,core_K40: mon_true/sens/H30/lr
+core_K40,lgbm prodrome sensitivity,0.24072533333333332,500,core_K40: mon_true/sens/H30/lgbm
+core_K40,hybrid prodrome sensitivity,0.22949599999999998,500,core_K40: mon_true/sens/H30/hybrid
+core_K40,cusum prodrome sensitivity,0.31005999999999995,500,core_K40: mon_true/sens/H30/cusum
+core_K40,rcv prodrome sensitivity,0.08666666666666666,500,core_K40: mon_true/sens/H30/rcv
+core_K40,mean n_pos_instances,154.744,500,core_K40: _meta/n_pos_instances/H30
+core_K40,mean n_instances,6923.502,500,core_K40: _meta/n_instances/H30
+core_K5,calendar strictly above LR,0.947,1000,"core_K5: true/auroc/H30, calendar > lr paired"
+core_K5,calendar mean reference AUROC,0.6898446961771452,1000,core_K5: true/auroc/H30/calendar
+core_K5,lr mean reference AUROC,0.645204218616561,1000,core_K5: true/auroc/H30/lr
+core_K5,lgbm mean reference AUROC,0.6054439548891001,1000,core_K5: true/auroc/H30/lgbm
+core_K5,hybrid mean reference AUROC,0.6484217214414204,1000,core_K5: true/auroc/H30/hybrid
+core_K5,cusum mean reference AUROC,0.5445169788581465,1000,core_K5: true/auroc/H30/cusum
+core_K5,rcv mean reference AUROC,0.5318670303931273,1000,core_K5: true/auroc/H30/rcv
+core_K5,LR CV AUROC q0.025,0.242830777678422,1000,core_K5: cv/auroc/H30/lr
+core_K5,LR CV AUROC q0.975,0.8811145076669836,1000,core_K5: cv/auroc/H30/lr
+core_K5,lr apparent optimism,0.21205363346428255,1000,core_K5: apparent/auroc/H30/lr: mean(value-true)
+core_K5,lgbm apparent optimism,0.3917819501636723,1000,core_K5: apparent/auroc/H30/lgbm: mean(value-true)
+core_K5,lr prodrome sensitivity,0.20554066615027108,1000,core_K5: mon_true/sens/H30/lr
+core_K5,lgbm prodrome sensitivity,0.14896669248644462,1000,core_K5: mon_true/sens/H30/lgbm
+core_K5,hybrid prodrome sensitivity,0.19507823392718823,1000,core_K5: mon_true/sens/H30/hybrid
+core_K5,cusum prodrome sensitivity,0.32089465530596434,1000,core_K5: mon_true/sens/H30/cusum
+core_K5,rcv prodrome sensitivity,0.07900852052672346,1000,core_K5: mon_true/sens/H30/rcv
+core_K5,mean n_pos_instances,19.368,1000,core_K5: _meta/n_pos_instances/H30
+core_K5,mean n_instances,7865.423,1000,core_K5: _meta/n_instances/H30

@@ -1,0 +1,3 @@
+K,cusum_native,lr_d14_native,best_d14_native,cusum_null_native,cusum_refr,lr_d14_refr,best_d14_refr,cusum_null_refr,cusum_run,cusum_null_run,n_null_run
+20,0.26690,0.23703,0.24038,0.03626,0.27625,0.23040,0.24381,0.03975,0.27647,0.06762,100.00000
+40,0.26747,0.23978,0.26763,0.04259,0.27800,0.23103,0.26342,0.04708,,,

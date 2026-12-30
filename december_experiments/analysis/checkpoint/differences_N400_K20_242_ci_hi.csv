@@ -1,0 +1,4 @@
+scenario,rep,horizon,method,strategy,metric,ci_hi_old,ci_hi_new
+N400_K20,242,30,calendar,cv_fold,slope,2.475696600043129,2.475696600395625
+N400_K20,242,30,calendar,cv_fold,citl,0.16755463806374413,0.16755463840124948
+N400_K20,242,30,calendar,cv_fold,oe,1.1610986256190183,1.1610986259965321

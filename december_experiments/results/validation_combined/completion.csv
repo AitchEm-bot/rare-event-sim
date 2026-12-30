@@ -1,0 +1,13 @@
+K,method,completed_reps,planned_reps
+5,lgbm,10,10
+5,lgbm_expanded,10,10
+5,lr,10,10
+10,lgbm,10,10
+10,lgbm_expanded,10,10
+10,lr,10,10
+20,lgbm,10,10
+20,lgbm_expanded,10,10
+20,lr,10,10
+40,lgbm,10,10
+40,lgbm_expanded,10,10
+40,lr,10,10

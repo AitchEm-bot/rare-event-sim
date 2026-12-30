@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Stability of method ranking by 5-fold CV (AUROC, H = 30 d).}
+\label{tab:ranking}
+\begin{tabular}{lrrrrrr}
+\toprule
+K & P(correct pick) & Regret (AUROC) & Kendall tau & LGBM vs LR flipped & LR vs Calendar flipped & Most often truly best \\
+\midrule
+5 & 0.26 (0.06) & 0.072 & 0.27 & 0.36 & 0.48 & Calendar (0.84) \\
+40 & 0.36 (0.07) & 0.010 & 0.62 & 0.36 & 0.56 & Hybrid (CUSUM+LR) (0.76) \\
+\bottomrule
+\end{tabular}
+\end{table}

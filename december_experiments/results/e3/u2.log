@@ -1,0 +1,5 @@
+    reps  mean_index_moved  mean_label_changed  mean_original_positive_changed  mean_positive_cross_patient
+K                                                                                                          
+5     20          0.999898            0.004928                        0.994987                     1.000000
+20    20          0.999913            0.020478                        0.986647                     0.998141
+40    20          0.999884            0.043446                        0.980577                     0.998063

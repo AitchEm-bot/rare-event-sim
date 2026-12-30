@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering\scriptsize
+\caption{Optimism of internal validation for AUPRC (core grid, $N=200$, $H=30$ days). \emph{True}: mean (SD) over replicates of the final model's AUPRC on the independent test cohort. Other columns: mean optimism, estimate minus true (largest Monte Carlo SE 0.011). Repeated CV was run for calendar, LR, CUSUM and hybrid; the optimism bootstrap for calendar and LR.}\label{tab:core-auprc}
+\begin{tabular}{@{}cllrrrrrr@{}}
+\toprule
+$K$ & Method & True & Apparent & Split & CV pooled & CV fold-mean & Repeated CV & Bootstrap \\
+\midrule
+\multirow{6}{*}{5} & Calendar & 0.005 (0.001) & +0.001 & +0.004 & +0.000 & +0.006 & +0.000 & +0.000 \\
+ & LR & 0.005 (0.001) & +0.043 & +0.011 & +0.000 & +0.016 & +0.000 & -0.046 \\
+ & LightGBM & 0.004 (0.001) & +0.821 & +0.009 & +0.002 & +0.014 & -- & -- \\
+ & Hybrid & 0.005 (0.001) & +0.034 & +0.009 & +0.001 & +0.021 & +0.001 & -- \\
+ & CUSUM & 0.003 (0.000) & +0.002 & +0.013 & +0.002 & +0.016 & +0.002 & -- \\
+ & RCV rule & 0.004 (0.000) & +0.005 & +0.008 & +0.005 & +0.015 & -- & -- \\
+\midrule
+\multirow{6}{*}{40} & Calendar & 0.041 (0.000) & +0.003 & +0.005 & +0.002 & +0.007 & +0.002 & +0.002 \\
+ & LR & 0.053 (0.007) & +0.030 & +0.005 & -0.001 & +0.021 & -0.001 & -0.001 \\
+ & LightGBM & 0.048 (0.007) & +0.226 & +0.017 & +0.001 & +0.018 & -- & -- \\
+ & Hybrid & 0.052 (0.005) & +0.026 & +0.013 & -0.001 & +0.024 & -0.001 & -- \\
+ & CUSUM & 0.026 (0.000) & +0.004 & +0.012 & +0.004 & +0.019 & +0.004 & -- \\
+ & RCV rule & 0.027 (0.000) & +0.007 & +0.020 & +0.007 & +0.019 & -- & -- \\
+\botrule
+\end{tabular}
+\end{table}

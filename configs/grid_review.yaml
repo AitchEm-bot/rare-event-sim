@@ -1,0 +1,53 @@
+# Review run (DECISIONS D14): new simulations answering the independent review of 14 Oct 2026.
+# Run with scripts/review_run.py -> results/review. Each scenario = base.yaml + overrides, as in grid.yaml.
+# Core scenarios repeat the main analysis exactly (same seeds, same replicates) and add the new
+# estimands and the supervised detectors; the arms run at K = 5, 20 and 40.
+defaults:
+  n_sim: 250
+  horizons: [30]
+
+scenarios:
+  # ---------------- core grid re-run (identical to grid.yaml) ----------------
+  - {name: core_K5,  block: core, n_sim: 1000, horizons: [14, 30, 60], overrides: {cohort: {n_events: 5}}}
+  - {name: core_K10, block: core, n_sim: 500, horizons: [14, 30, 60], overrides: {cohort: {n_events: 10}}}
+  - {name: core_K20, block: core, n_sim: 500, horizons: [14, 30, 60], overrides: {cohort: {n_events: 20}}}
+  - {name: core_K40, block: core, n_sim: 500, horizons: [14, 30, 60], overrides: {cohort: {n_events: 40}}}
+
+  # ---------------- arms that are harder for CUSUM ----------------
+  # autocorrelated residuals: half the residual variance follows an Ornstein-Uhlenbeck process (tau 30 d)
+  - {name: ar_K5,  block: adverse_ar, overrides: {cohort: {n_events: 5},  measurement: {ar_fraction: 0.5}}}
+  - {name: ar_K20, block: adverse_ar, overrides: {cohort: {n_events: 20}, measurement: {ar_fraction: 0.5}}}
+  - {name: ar_K40, block: adverse_ar, overrides: {cohort: {n_events: 40}, measurement: {ar_fraction: 0.5}}}
+  # heavy-tailed residuals: Student-t with 3 df, same SD
+  - {name: heavytail_K5,  block: adverse_tail, overrides: {cohort: {n_events: 5},  measurement: {t_df: 3}}}
+  - {name: heavytail_K20, block: adverse_tail, overrides: {cohort: {n_events: 20}, measurement: {t_df: 3}}}
+  - {name: heavytail_K40, block: adverse_tail, overrides: {cohort: {n_events: 40}, measurement: {t_df: 3}}}
+  # graft still recovering at day 30: creatinine median 15% above its settled level, decaying (tau 30 d)
+  - {name: recovery_K5,  block: adverse_recovery, overrides: {cohort: {n_events: 5},  patients: {recovery_median: 0.15}}}
+  - {name: recovery_K20, block: adverse_recovery, overrides: {cohort: {n_events: 20}, patients: {recovery_median: 0.15}}}
+  - {name: recovery_K40, block: adverse_recovery, overrides: {cohort: {n_events: 40}, patients: {recovery_median: 0.15}}}
+  # faster personal drift: SD of the log-creatinine slope 0.15 per year (3 x default)
+  - {name: drift015_K5,  block: adverse_drift, overrides: {cohort: {n_events: 5},  patients: {drift_sd_per_year: 0.15}}}
+  - {name: drift015_K20, block: adverse_drift, overrides: {cohort: {n_events: 20}, patients: {drift_sd_per_year: 0.15}}}
+  - {name: drift015_K40, block: adverse_drift, overrides: {cohort: {n_events: 40}, patients: {drift_sd_per_year: 0.15}}}
+  # creatinine-triggered diagnosis, protocol biopsy at day 90 for half the patients
+  - {name: triggered_K5,  block: adverse_triggered, overrides: {cohort: {n_events: 5},  events: {diagnosis: triggered}}}
+  - {name: triggered_K20, block: adverse_triggered, overrides: {cohort: {n_events: 20}, events: {diagnosis: triggered}}}
+  - {name: triggered_K40, block: adverse_triggered, overrides: {cohort: {n_events: 40}, events: {diagnosis: triggered}}}
+  # all five together
+  - {name: adverse_K5,  block: adverse_all, overrides: {cohort: {n_events: 5},  measurement: {ar_fraction: 0.5, t_df: 3}, patients: {recovery_median: 0.15, drift_sd_per_year: 0.15}, events: {diagnosis: triggered}}}
+  - {name: adverse_K20, block: adverse_all, overrides: {cohort: {n_events: 20}, measurement: {ar_fraction: 0.5, t_df: 3}, patients: {recovery_median: 0.15, drift_sd_per_year: 0.15}, events: {diagnosis: triggered}}}
+  - {name: adverse_K40, block: adverse_all, overrides: {cohort: {n_events: 40}, measurement: {ar_fraction: 0.5, t_df: 3}, patients: {recovery_median: 0.15, drift_sd_per_year: 0.15}, events: {diagnosis: triggered}}}
+
+  # ---------------- event-time distribution ----------------
+  # steeper (scale 50 d: 92% of rejections by day 180) and flat (scale 1e6 d: uniform over days 60-365)
+  - {name: timing50_K5,  block: timing, overrides: {cohort: {n_events: 5},  events: {timing_scale_days: 50.0}}}
+  - {name: timing50_K20, block: timing, overrides: {cohort: {n_events: 20}, events: {timing_scale_days: 50.0}}}
+  - {name: timing50_K40, block: timing, overrides: {cohort: {n_events: 40}, events: {timing_scale_days: 50.0}}}
+  - {name: timingflat_K5,  block: timing, overrides: {cohort: {n_events: 5},  events: {timing_scale_days: 1000000.0}}}
+  - {name: timingflat_K20, block: timing, overrides: {cohort: {n_events: 20}, events: {timing_scale_days: 1000000.0}}}
+  - {name: timingflat_K40, block: timing, overrides: {cohort: {n_events: 40}, events: {timing_scale_days: 1000000.0}}}
+
+  # ---------------- negative control for the detectors (no creatinine signal; as grid.yaml D11) ----------------
+  - {name: nullsignal_K20, block: control_null_signal, overrides: {cohort: {n_events: 20}, events: {subclinical_fraction: 1.0}}}
+  - {name: nullsignal_K40, block: control_null_signal, overrides: {cohort: {n_events: 40}, events: {subclinical_fraction: 1.0}}}

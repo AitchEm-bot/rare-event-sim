@@ -1,0 +1,51 @@
+group,name,status,comparison
+full,mcse_summary.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+full,misleading_claims.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+full,summary_estimates.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+full,summary_ranking.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+full,summary_timing.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+full,summary_truth.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+full,table1_scenarios.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+full,table2_core_auroc_h30.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+full,table2b_core_auprc_h30.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+full,table3_calibration_h30.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+full,table4_monitoring.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+full,table5_ranking_h30.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+full,table6_fidelity.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+full,paper_appendix_arms.tex,MATCH,byte exact
+full,paper_tab_accuracy.tex,MATCH,byte exact
+full,paper_tab_core_auprc.tex,MATCH,byte exact
+full,paper_tab_core_auroc.tex,MATCH,byte exact
+full,paper_tab_coverage.tex,MATCH,byte exact
+full,paper_tab_fidelity.tex,MATCH,byte exact
+full,paper_tab_misleading.tex,MATCH,byte exact
+full,paper_tab_monitoring.tex,MATCH,byte exact
+full,paper_tab_ranking.tex,MATCH,byte exact
+full,paper_tab_utility.tex,MATCH,byte exact
+full,table2_core_auroc_h30.tex,MATCH,byte exact
+full,table2b_core_auprc_h30.tex,MATCH,byte exact
+full,table3_calibration_h30.tex,MATCH,byte exact
+full,table4_monitoring.tex,MATCH,byte exact
+full,table5_ranking_h30.tex,MATCH,byte exact
+full,table6_fidelity.tex,MATCH,byte exact
+review,detector_validation.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+review,landmark_errors.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+review,monitoring_paired.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+review,monitoring_summary.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+review,ranking_ts.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+review,repro_check.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+review,paper_tab_adverse.tex,MATCH,byte exact
+review,paper_tab_detectors.tex,MATCH,byte exact
+review,paper_tab_timing.tex,MATCH,byte exact
+review,paper_tab_tsauroc.tex,MATCH,byte exact
+harmonised,core.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+harmonised,paired.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+harmonised,paper_tab_harmonised.tex,MATCH,byte exact
+revision2,alarm_draws_core.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+revision2,attributable.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+revision2,monitor_selection.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+revision2,monitoring_uncertainty.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+revision2,rules_comparison.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+revision2,selection_by_strategy.csv,MATCH,"CSV numerical tolerance (rtol 1e-10, atol 1e-12)"
+revision2,paper_tab_monuncert.tex,MATCH,byte exact
+revision2,paper_tab_rules.tex,MATCH,byte exact

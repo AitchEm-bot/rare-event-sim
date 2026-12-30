@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: If you use this code or these results, please cite it as below.
+type: software
+title: "rare-event-sim: reliability of longitudinal monitoring under rare-event conditions, a simulation study in kidney transplantation"
+version: 1.0.0
+authors:
+  - family-names: Alameri
+    given-names: Alghala
+    affiliation: University of Wollongong in Dubai
+  - family-names: Moustafa
+    given-names: Hani
+    affiliation: University of Wollongong in Dubai
+license: MIT
+repository-code: https://github.com/AitchEm-bot/rare-event-sim
+keywords:
+  - simulation study
+  - rare events
+  - longitudinal monitoring
+  - kidney transplantation

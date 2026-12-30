@@ -1,0 +1,35 @@
+12:35:12 U3 sigma_w=0.05: sigma_hat mean 0.0509 (rel. bias +0.019), SD 0.0011
+12:35:13 U3 sigma_w=0.07: sigma_hat mean 0.0710 (rel. bias +0.014), SD 0.0015
+12:35:13 U3 sigma_w=0.1: sigma_hat mean 0.1009 (rel. bias +0.009), SD 0.0021
+12:35:17 U2b CUSUM test burden: mean 0.517 (target 0.5), SD 0.090
+12:44:55 U2 K=5 calendar: test 0.500, apparent 0.540, cv 0.410
+12:44:55 U2 K=5 lr: test 0.498, apparent 0.689, cv 0.416
+12:44:55 U2 K=5 lgbm: test 0.499, apparent 0.958, cv 0.469
+12:44:55 U2 K=5 hybrid: test 0.500, apparent 0.643, cv 0.404
+12:54:06 U2 K=20 calendar: test 0.533, apparent 0.522, cv 0.461
+12:54:06 U2 K=20 lr: test 0.515, apparent 0.608, cv 0.479
+12:54:06 U2 K=20 lgbm: test 0.507, apparent 0.833, cv 0.486
+12:54:06 U2 K=20 hybrid: test 0.514, apparent 0.576, cv 0.461
+13:02:39 U2 K=40 calendar: test 0.537, apparent 0.517, cv 0.469
+13:02:39 U2 K=40 lr: test 0.512, apparent 0.579, cv 0.488
+13:02:39 U2 K=40 lgbm: test 0.511, apparent 0.763, cv 0.496
+13:02:39 U2 K=40 hybrid: test 0.510, apparent 0.556, cv 0.473
+13:02:43 U1 calendar H=14: AUROC 0.720 (0.9s)
+13:02:44 U1 calendar H=30: AUROC 0.708 (0.8s)
+13:02:45 U1 calendar H=60: AUROC 0.694 (0.8s)
+13:03:22 U1 lr H=14: AUROC 0.744 (37.3s)
+13:04:00 U1 lr H=30: AUROC 0.721 (37.9s)
+13:04:35 U1 lr H=60: AUROC 0.705 (35.3s)
+13:06:15 U1 lgbm H=14: AUROC 0.759 (99.9s)
+13:07:48 U1 lgbm H=30: AUROC 0.727 (92.3s)
+13:09:10 U1 lgbm H=60: AUROC 0.708 (82.5s)
+13:09:10 U1 cusum H=14: AUROC 0.583 (0.4s)
+13:09:11 U1 cusum H=30: AUROC 0.540 (0.4s)
+13:09:11 U1 cusum H=60: AUROC 0.520 (0.5s)
+13:09:32 U1 hybrid H=14: AUROC 0.744 (20.8s)
+13:09:49 U1 hybrid H=30: AUROC 0.722 (17.3s)
+13:10:05 U1 hybrid H=60: AUROC 0.706 (15.4s)
+13:10:05 U1 rcv H=14: AUROC 0.542 (0.1s)
+13:10:05 U1 rcv H=30: AUROC 0.516 (0.1s)
+13:10:05 U1 rcv H=60: AUROC 0.507 (0.1s)
+13:10:05 done

@@ -1,0 +1,4 @@
+scenario,rep,horizon,method,strategy,metric,ci_lo_old,ci_lo_new
+core_K5,523,14,calendar,cv_fold,citl,-0.011953074370996372,-0.011953074427788687
+core_K5,523,30,hybrid,cv_fold,sbrier,-0.012896915462021506,-0.012896915464427953
+core_K5,523,30,hybrid,cv_fold,slope,-2.6169818995317113,-2.6169819016830402

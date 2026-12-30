@@ -1,0 +1,23 @@
+\begin{tableorg}[htbp]
+\centering\scriptsize
+\caption{Fidelity diagnostics of the synthetic test cohorts (each 50{,}000 patients, sub-sampled and weighted) against literature targets. $m$ is the missing-draw rate.}\label{tab:fidelity}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}p{0.34\textwidth}lrrrrr@{}}
+\toprule
+Quantity & Target & Default & $\sigma_w$ 0.10 & 30\% missing & Sparse & Excursions 0.8 \\
+\midrule
+Within-patient SD of log creatinine & 0.05--0.10 & 0.070 & 0.100 & 0.070 & 0.070 & 0.070 \\
+Robust estimate $\hat\sigma$ (successive differences) & $\approx\sigma_w$ & 0.071 & 0.101 & 0.071 & 0.071 & 0.072 \\
+Draws per non-event patient, days 30--365 & $\approx 23\times(1-m)$ & 19.5 & 19.5 & 16.1 & 11.0 & 19.5 \\
+Median eGFR at baseline (mL/min/1.73\,m$^2$) & plausible (flag only) & 54.7 & 54.9 & 54.9 & 54.9 & 54.9 \\
+Median observed tacrolimus CV ($\geq 3$ troughs) & IPV classes \cite{benning2026} & 0.267 & 0.266 & 0.261 & 0.251 & 0.266 \\
+Event prevalence & $K/N$ & 0.050 & 0.102 & 0.102 & 0.102 & 0.102 \\
+Median event day & early \cite{lee2026} & 121 & 122 & 122 & 122 & 122 \\
+Share of events by day 180 & majority & 0.75 & 0.74 & 0.74 & 0.74 & 0.74 \\
+Median last pre-diagnosis ratio to baseline & assumption-driven & 1.12 & 1.11 & 1.10 & 1.05 & 1.11 \\
+Share of events with last ratio $\geq 1.2$ & (reported) & 0.31 & 0.32 & 0.27 & 0.17 & 0.30 \\
+Non-event patients with any value $\geq 1.2\times$ baseline & 0.2--0.4 (flag) & 0.21 & 0.49 & 0.18 & 0.11 & 0.25 \\
+eGFR recomputation, max.\ abs.\ difference & 0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 \\
+\botrule
+\end{tabular}}
+\end{tableorg}

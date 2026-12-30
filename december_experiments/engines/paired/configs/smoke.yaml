@@ -1,0 +1,15 @@
+# Tiny end-to-end configuration for tests and CLI smoke runs (seconds, not hours).
+# Overrides applied on top of base.yaml.
+overrides:
+  cohort: {n_patients: 60, n_events: 5}
+  test_cohort: {n_patients: 3000, max_events_kept: 150, max_nonevents_kept: 300}
+  validation:
+    repeated_cv: 2
+    bootstrap_B: 5
+    ci_bootstrap_B: 50
+  models:
+    lgbm:
+      grid:
+        - {num_leaves: 3, n_estimators: 50}
+        - {num_leaves: 7, n_estimators: 50}
+scenario: {name: smoke, block: smoke, n_sim: 2, horizons: [14, 30]}

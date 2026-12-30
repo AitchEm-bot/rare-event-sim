@@ -1,0 +1,13 @@
+{
+ "replicates": {
+  "bj_e4_K10": 10,
+  "bj_e4_K20": 10,
+  "bj_e4_K40": 10,
+  "bj_e4_K5": 10
+ },
+ "figures": [],
+ "tables": [
+  "table6_fidelity",
+  "table1_scenarios"
+ ]
+}

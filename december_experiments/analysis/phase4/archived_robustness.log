@@ -1,0 +1,65 @@
+core_K5
+core_K10
+core_K20
+core_K40
+prodrome7_K5
+prodrome7_K20
+prodrome28_K5
+prodrome28_K20
+signal015_K5
+signal015_K20
+signal050_K5
+signal050_K20
+noise005_K5
+noise005_K20
+noise010_K5
+noise010_K20
+missing000_K5
+missing000_K20
+missing030_K5
+missing030_K20
+freqsparse_K5
+freqsparse_K20
+freqintensive_K5
+freqintensive_K20
+N100_K10
+N400_K10
+N1000_K10
+N100_K5
+N400_K20
+N1000_K50
+ipvnull_K5
+ipvnull_K20
+excursion02_K5
+excursion02_K20
+excursion08_K5
+excursion08_K20
+retest_K5
+retest_K20
+subclinical025_K5
+subclinical025_K20
+easy_K5
+easy_K10
+easy_K20
+easy_K40
+hard_K5
+hard_K10
+hard_K20
+hard_K40
+nullsignal_K5
+nullsignal_K20
+status                                               holds  not assessed  reverses  within 2 MCSE
+claim                                                                                            
+CUSUM exceeds hybrid reference sensitivity (native)     11            34         4              1
+CUSUM exceeds lgbm reference sensitivity (native)       12            35         3              0
+CUSUM exceeds lr reference sensitivity (native)         11            34         4              1
+calendar exceeds lgbm reference AP                      37             0        11              2
+calendar exceeds lgbm reference AUROC                   45             0         5              0
+calendar exceeds lr reference AP                        16             0        31              3
+calendar exceeds lr reference AUROC                     44             0         6              0
+lgbm: CV reduces absolute AUROC error vs apparent       50             0         0              0
+lgbm: pooled CV coverage below 95%                      50             0         0              0
+lgbm: positive apparent AUROC optimism                  50             0         0              0
+lr: CV reduces absolute AUROC error vs apparent         48             0         0              2
+lr: pooled CV coverage below 95%                        46             0         0              4
+lr: positive apparent AUROC optimism                    50             0         0              0

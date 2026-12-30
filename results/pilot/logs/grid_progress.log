@@ -1,0 +1,11 @@
+2026-10-04 12:05:45 building 3 test cohorts
+2026-10-04 12:05:47 test cohort prodrome7_K5: 0.3s; oracle {'oracle_auroc_h30': 0.7481671547108817, 'oracle_auprc_h30': 0.07624177619879727, 'prevalence_h30': 0.0025225276582229515}
+2026-10-04 12:05:47 test cohort core_K5: 0.4s; oracle {'oracle_auroc_h14': 0.8288889433594346, 'oracle_auprc_h14': 0.44425415632931703, 'prevalence_h14': 0.0011957234411063568, 'oracle_auroc_h30': 0.781762043099197, 'oracle_auprc_h30': 0.24773763343980326, 'prevalence_h30': 0.0025225276582229515, 'oracle_auroc_h60': 0.7498096148495841, 'oracle_auprc_h60': 0.1543774668472791, 'prevalence_h60': 0.004800702475672994}
+2026-10-04 12:05:47 test cohort core_K40: 0.4s; oracle {'oracle_auroc_h14': 0.8271161783181824, 'oracle_auprc_h14': 0.487278837463797, 'prevalence_h14': 0.010414183607270252, 'oracle_auroc_h30': 0.7762671692117145, 'oracle_auprc_h30': 0.31786834263323926, 'prevalence_h30': 0.02204024650023962, 'oracle_auroc_h60': 0.7446821595472116, 'oracle_auprc_h60': 0.2591883522807622, 'prevalence_h60': 0.04132727173581964}
+2026-10-04 12:05:47 150 replicate jobs to run with 14 workers
+2026-10-04 12:10:09 progress 25/150 (0 failed) elapsed 0.07h eta 0.36h last core_K5 rep 23 127.6s
+2026-10-04 12:14:21 progress 50/150 (0 failed) elapsed 0.14h eta 0.29h last core_K40 rep 1 123.8s
+2026-10-04 12:18:17 progress 75/150 (0 failed) elapsed 0.21h eta 0.21h last core_K40 rep 26 119.9s
+2026-10-04 12:21:33 progress 100/150 (0 failed) elapsed 0.26h eta 0.13h last prodrome7_K5 rep 2 82.1s
+2026-10-04 12:23:23 progress 125/150 (0 failed) elapsed 0.29h eta 0.06h last prodrome7_K5 rep 25 80.8s
+2026-10-04 12:25:35 progress 150/150 (0 failed) elapsed 0.33h eta 0.00h last prodrome7_K5 rep 48 66.7s

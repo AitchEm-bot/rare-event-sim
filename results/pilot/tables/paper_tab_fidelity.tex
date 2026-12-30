@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering\scriptsize
+\caption{Fidelity diagnostics of the synthetic test cohorts (each 50{,}000 patients, sub-sampled and weighted) against literature targets. $m$ is the missing-draw rate.}\label{tab:fidelity}
+\begin{tabular}{@{}p{0.34\textwidth}l@{}}
+\toprule
+Quantity & Target &  \\
+\midrule
+Within-patient SD of log creatinine & 0.05--0.10 \\
+Robust estimate $\hat\sigma$ (successive differences) & $\approx\sigma_w$ \\
+Draws per non-event patient, days 30--365 & $\approx 23\times(1-m)$ \\
+Median eGFR at baseline (mL/min/1.73\,m$^2$) & plausible (flag only) \\
+Median observed tacrolimus CV ($\geq 3$ troughs) & IPV classes \cite{benning2026} \\
+Event prevalence & $K/N$ \\
+Median event day & early \cite{lee2026} \\
+Share of events by day 180 & majority \\
+Median last pre-diagnosis ratio to baseline & assumption-driven \\
+Share of events with last ratio $\geq 1.2$ & (reported) \\
+Non-event patients with any value $\geq 1.2\times$ baseline & 0.2--0.4 (flag) \\
+eGFR recomputation, max.\ abs.\ difference & 0 \\
+\botrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,651 @@
+scenario,family,N,K,claim,n,mean_signed_difference,mcse,status,notes
+core_K5,core,200,5,lr: positive apparent AUROC optimism,1000,0.21205363346428255,0.0025478279918502065,holds,
+core_K5,core,200,5,lr: CV reduces absolute AUROC error vs apparent,1000,0.0884017373613143,0.00412570312988111,holds,
+core_K5,core,200,5,calendar exceeds lr reference AUROC,1000,0.044640477560584216,0.002252052850535461,holds,
+core_K5,core,200,5,calendar exceeds lr reference AP,1000,-0.0001383188859590555,4.3797991599120036e-05,reverses,
+core_K5,core,200,5,lr: pooled CV coverage below 95%,1000,0.13199999999999998,0.012207580637662196,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+core_K5,core,200,5,lgbm: positive apparent AUROC optimism,1000,0.3917819501636723,0.0016720425248693705,holds,
+core_K5,core,200,5,lgbm: CV reduces absolute AUROC error vs apparent,1000,0.27816658141892436,0.002975710689307586,holds,
+core_K5,core,200,5,calendar exceeds lgbm reference AUROC,1000,0.0844007412880452,0.0025193358829097463,holds,
+core_K5,core,200,5,calendar exceeds lgbm reference AP,1000,0.0011119010486614598,2.9523191783913866e-05,holds,
+core_K5,core,200,5,lgbm: pooled CV coverage below 95%,1000,0.122,0.011939788882495308,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+core_K5,core,200,5,CUSUM exceeds lr reference sensitivity (native),1000,0.11535398915569325,0.003868104087577803,holds,"mean FA burden CUSUM=0.499905, lr=0.518621; original native rule; mean burden gate=True"
+core_K5,core,200,5,CUSUM exceeds hybrid reference sensitivity (native),1000,0.12581642137877613,0.004636622924855111,holds,"mean FA burden CUSUM=0.499905, hybrid=0.526677; original native rule; mean burden gate=True"
+core_K5,core,200,5,CUSUM exceeds lgbm reference sensitivity (native),1000,0.17192796281951978,0.0022962096749725015,holds,"mean FA burden CUSUM=0.499905, lgbm=0.555433; original native rule; mean burden gate=True"
+core_K10,core,200,10,lr: positive apparent AUROC optimism,500,0.13503072215164735,0.002803834150187994,holds,
+core_K10,core,200,10,lr: CV reduces absolute AUROC error vs apparent,500,0.04101088497882702,0.004833243071514438,holds,
+core_K10,core,200,10,calendar exceeds lr reference AUROC,500,0.03680803372730847,0.0021969470003464415,holds,
+core_K10,core,200,10,calendar exceeds lr reference AP,500,-0.0008501808763217867,0.00011384825250057898,reverses,
+core_K10,core,200,10,lr: pooled CV coverage below 95%,500,0.11799999999999997,0.01673655354154187,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+core_K10,core,200,10,lgbm: positive apparent AUROC optimism,500,0.3565814907655602,0.001979720884109176,holds,
+core_K10,core,200,10,lgbm: CV reduces absolute AUROC error vs apparent,500,0.26961483311025697,0.0035263300765014673,holds,
+core_K10,core,200,10,calendar exceeds lgbm reference AUROC,500,0.07413236688490894,0.0026271623712356613,holds,
+core_K10,core,200,10,calendar exceeds lgbm reference AP,500,0.00176476202232413,7.352541129217955e-05,holds,
+core_K10,core,200,10,lgbm: pooled CV coverage below 95%,500,0.12399999999999997,0.016971271257516105,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+core_K10,core,200,10,CUSUM exceeds lr reference sensitivity (native),500,0.0773586666666667,0.0047962325224349765,not assessed,"mean FA burden CUSUM=0.479521, lr=0.559775; original native rule; mean burden gate=False"
+core_K10,core,200,10,CUSUM exceeds hybrid reference sensitivity (native),500,0.10846266666666672,0.006096093296115957,not assessed,"mean FA burden CUSUM=0.479521, hybrid=0.542949; original native rule; mean burden gate=False"
+core_K10,core,200,10,CUSUM exceeds lgbm reference sensitivity (native),500,0.15591733333333338,0.002979692063849639,not assessed,"mean FA burden CUSUM=0.479521, lgbm=0.478677; original native rule; mean burden gate=False"
+core_K20,core,200,20,lr: positive apparent AUROC optimism,500,0.08945997829828932,0.002183871627408336,holds,
+core_K20,core,200,20,lr: CV reduces absolute AUROC error vs apparent,500,0.03258948520244543,0.0032311992962281906,holds,
+core_K20,core,200,20,calendar exceeds lr reference AUROC,500,0.02386214358797733,0.0008935169436394738,holds,
+core_K20,core,200,20,calendar exceeds lr reference AP,500,-0.0029235331095265435,0.00015526267815073067,reverses,
+core_K20,core,200,20,lr: pooled CV coverage below 95%,500,0.05999999999999996,0.01400686919941566,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+core_K20,core,200,20,lgbm: positive apparent AUROC optimism,500,0.29280133857099155,0.001477960007524368,holds,
+core_K20,core,200,20,lgbm: CV reduces absolute AUROC error vs apparent,500,0.2306780780566155,0.0024261646986095294,holds,
+core_K20,core,200,20,calendar exceeds lgbm reference AUROC,500,0.05144363225732661,0.0013935945685981277,holds,
+core_K20,core,200,20,calendar exceeds lgbm reference AP,500,0.0010359630823782867,0.0001427132394333046,holds,
+core_K20,core,200,20,lgbm: pooled CV coverage below 95%,500,0.11599999999999998,0.016656616876531173,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+core_K20,core,200,20,CUSUM exceeds lr reference sensitivity (native),500,0.05963999999999999,0.003336749138285033,not assessed,"mean FA burden CUSUM=0.455347, lr=0.549247; original native rule; mean burden gate=False"
+core_K20,core,200,20,CUSUM exceeds hybrid reference sensitivity (native),500,0.07869066666666666,0.005081795672163368,not assessed,"mean FA burden CUSUM=0.455347, hybrid=0.562388; original native rule; mean burden gate=False"
+core_K20,core,200,20,CUSUM exceeds lgbm reference sensitivity (native),500,0.11175466666666665,0.0031139620042738886,not assessed,"mean FA burden CUSUM=0.455347, lgbm=0.444333; original native rule; mean burden gate=False"
+core_K40,core,200,40,lr: positive apparent AUROC optimism,500,0.0516724011684945,0.0015973547671934765,holds,
+core_K40,core,200,40,lr: CV reduces absolute AUROC error vs apparent,500,0.013864846679482986,0.002223376736231925,holds,
+core_K40,core,200,40,calendar exceeds lr reference AUROC,500,0.003024173260447899,0.0005772240086754295,holds,
+core_K40,core,200,40,calendar exceeds lr reference AP,500,-0.010794974182433262,0.0002878058223133979,reverses,
+core_K40,core,200,40,lr: pooled CV coverage below 95%,500,0.05399999999999997,0.013665338743182763,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+core_K40,core,200,40,lgbm: positive apparent AUROC optimism,500,0.2163049644560935,0.0010725662298408617,holds,
+core_K40,core,200,40,lgbm: CV reduces absolute AUROC error vs apparent,500,0.17119249936682418,0.0019601942985392052,holds,
+core_K40,core,200,40,calendar exceeds lgbm reference AUROC,500,0.01862159707824607,0.0008771420655227913,holds,
+core_K40,core,200,40,calendar exceeds lgbm reference AP,500,-0.00621647597131881,0.00028601031875440574,reverses,
+core_K40,core,200,40,lgbm: pooled CV coverage below 95%,500,0.09399999999999997,0.015716934945725784,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+core_K40,core,200,40,CUSUM exceeds lr reference sensitivity (native),500,0.06194933333333333,0.0031338296376364795,not assessed,"mean FA burden CUSUM=0.427769, lr=0.479760; original native rule; mean burden gate=False"
+core_K40,core,200,40,CUSUM exceeds hybrid reference sensitivity (native),500,0.080564,0.004515151787703117,not assessed,"mean FA burden CUSUM=0.427769, hybrid=0.482374; original native rule; mean burden gate=False"
+core_K40,core,200,40,CUSUM exceeds lgbm reference sensitivity (native),500,0.06933466666666667,0.003133171870937589,not assessed,"mean FA burden CUSUM=0.427769, lgbm=0.400045; original native rule; mean burden gate=False"
+prodrome7_K5,oat_prodrome,200,5,lr: positive apparent AUROC optimism,250,0.21822691010999457,0.005358967044189118,holds,
+prodrome7_K5,oat_prodrome,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.0940319786509812,0.008744145558663768,holds,
+prodrome7_K5,oat_prodrome,200,5,calendar exceeds lr reference AUROC,250,0.04790709937161496,0.0052552090475912585,holds,
+prodrome7_K5,oat_prodrome,200,5,calendar exceeds lr reference AP,250,0.0006760863561606789,5.83851008696685e-05,holds,
+prodrome7_K5,oat_prodrome,200,5,lr: pooled CV coverage below 95%,250,0.13399999999999998,0.02455581299422255,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+prodrome7_K5,oat_prodrome,200,5,lgbm: positive apparent AUROC optimism,250,0.4014586722871613,0.003421974747227874,holds,
+prodrome7_K5,oat_prodrome,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2841003095887929,0.005972652102728822,holds,
+prodrome7_K5,oat_prodrome,200,5,calendar exceeds lgbm reference AUROC,250,0.08542761702132254,0.005706001671607782,holds,
+prodrome7_K5,oat_prodrome,200,5,calendar exceeds lgbm reference AP,250,0.0013461200062910507,5.617140243340201e-05,holds,
+prodrome7_K5,oat_prodrome,200,5,lgbm: pooled CV coverage below 95%,250,0.13399999999999995,0.024555812994222555,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+prodrome7_K5,oat_prodrome,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.049391169635941125,0.005046334090548487,holds,"mean FA burden CUSUM=0.505042, lr=0.528143; original native rule; mean burden gate=True"
+prodrome7_K5,oat_prodrome,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.06689078233927188,0.005892556329585734,holds,"mean FA burden CUSUM=0.505042, hybrid=0.481815; original native rule; mean burden gate=True"
+prodrome7_K5,oat_prodrome,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.0875724244771495,0.0026557125028230572,holds,"mean FA burden CUSUM=0.505042, lgbm=0.555285; original native rule; mean burden gate=True"
+prodrome7_K20,oat_prodrome,200,20,lr: positive apparent AUROC optimism,250,0.09256652256789545,0.0029113865972903376,holds,
+prodrome7_K20,oat_prodrome,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.03484495855600042,0.004347082737218268,holds,
+prodrome7_K20,oat_prodrome,200,20,calendar exceeds lr reference AUROC,250,0.03269888159778564,0.0014380923697465695,holds,
+prodrome7_K20,oat_prodrome,200,20,calendar exceeds lr reference AP,250,0.0007870527306842796,0.0001303040778123538,holds,
+prodrome7_K20,oat_prodrome,200,20,lr: pooled CV coverage below 95%,250,0.041999999999999954,0.018316275379429644,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+prodrome7_K20,oat_prodrome,200,20,lgbm: positive apparent AUROC optimism,250,0.3051181942492793,0.002222191614420886,holds,
+prodrome7_K20,oat_prodrome,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.24260548797376702,0.003422857409893854,holds,
+prodrome7_K20,oat_prodrome,200,20,calendar exceeds lgbm reference AUROC,250,0.06338860576223819,0.002090319804041228,holds,
+prodrome7_K20,oat_prodrome,200,20,calendar exceeds lgbm reference AP,250,0.0036476653118227417,0.00014262982677506802,holds,
+prodrome7_K20,oat_prodrome,200,20,lgbm: pooled CV coverage below 95%,250,0.09399999999999996,0.022249407735450245,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+prodrome7_K20,oat_prodrome,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.040893333333333316,0.003079062427927311,not assessed,"mean FA burden CUSUM=0.482929, lr=0.529978; original native rule; mean burden gate=False"
+prodrome7_K20,oat_prodrome,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.05371199999999999,0.00473214219905289,not assessed,"mean FA burden CUSUM=0.482929, hybrid=0.557926; original native rule; mean burden gate=False"
+prodrome7_K20,oat_prodrome,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.07867466666666667,0.002421437742855607,not assessed,"mean FA burden CUSUM=0.482929, lgbm=0.452901; original native rule; mean burden gate=False"
+prodrome28_K5,oat_prodrome,200,5,lr: positive apparent AUROC optimism,250,0.1650447885822897,0.005028800481672907,holds,
+prodrome28_K5,oat_prodrome,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.04495086504651829,0.008314552730021624,holds,
+prodrome28_K5,oat_prodrome,200,5,calendar exceeds lr reference AUROC,250,-0.023377532564929093,0.0057788417875364794,reverses,
+prodrome28_K5,oat_prodrome,200,5,calendar exceeds lr reference AP,250,-0.008088264158027188,0.0003707910385036878,reverses,
+prodrome28_K5,oat_prodrome,200,5,lr: pooled CV coverage below 95%,250,0.11799999999999997,0.023692813205492536,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+prodrome28_K5,oat_prodrome,200,5,lgbm: positive apparent AUROC optimism,250,0.3383327872500495,0.003255442809756739,holds,
+prodrome28_K5,oat_prodrome,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.22787240021628843,0.006123528531869757,holds,
+prodrome28_K5,oat_prodrome,200,5,calendar exceeds lgbm reference AUROC,250,0.022161498761491556,0.005865339148583201,holds,
+prodrome28_K5,oat_prodrome,200,5,calendar exceeds lgbm reference AP,250,-0.0023452513775206922,0.00020005688578012757,reverses,
+prodrome28_K5,oat_prodrome,200,5,lgbm: pooled CV coverage below 95%,250,0.11799999999999995,0.023692813205492536,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+prodrome28_K5,oat_prodrome,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.12298993028659953,0.009978029873690135,holds,"mean FA burden CUSUM=0.490127, lr=0.526801; original native rule; mean burden gate=True"
+prodrome28_K5,oat_prodrome,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.1306862896979086,0.012324162697088168,holds,"mean FA burden CUSUM=0.490127, hybrid=0.512703; original native rule; mean burden gate=True"
+prodrome28_K5,oat_prodrome,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.20269248644461657,0.007306607751713581,holds,"mean FA burden CUSUM=0.490127, lgbm=0.551771; original native rule; mean burden gate=True"
+prodrome28_K20,oat_prodrome,200,20,lr: positive apparent AUROC optimism,250,0.06480541706178865,0.0030514273195823317,holds,
+prodrome28_K20,oat_prodrome,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.016401158651032248,0.003762039475591097,holds,
+prodrome28_K20,oat_prodrome,200,20,calendar exceeds lr reference AUROC,250,-0.03161475611359419,0.0009577486822596876,reverses,
+prodrome28_K20,oat_prodrome,200,20,calendar exceeds lr reference AP,250,-0.03940521335293196,0.0007092806805015003,reverses,
+prodrome28_K20,oat_prodrome,200,20,lr: pooled CV coverage below 95%,250,0.04599999999999996,0.018668961419477187,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+prodrome28_K20,oat_prodrome,200,20,lgbm: positive apparent AUROC optimism,250,0.24053219647957758,0.0015731190734116632,holds,
+prodrome28_K20,oat_prodrome,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.18054273794244433,0.0030861054762539525,holds,
+prodrome28_K20,oat_prodrome,200,20,calendar exceeds lgbm reference AUROC,250,-0.007081649923371133,0.0015027560370994006,reverses,
+prodrome28_K20,oat_prodrome,200,20,calendar exceeds lgbm reference AP,250,-0.028337924012412842,0.0006628137317515364,reverses,
+prodrome28_K20,oat_prodrome,200,20,lgbm: pooled CV coverage below 95%,250,0.06599999999999998,0.020293429803083823,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+prodrome28_K20,oat_prodrome,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.0067653333333333445,0.004436944829687061,not assessed,"mean FA burden CUSUM=0.426640, lr=0.485191; original native rule; mean burden gate=False"
+prodrome28_K20,oat_prodrome,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.02367200000000001,0.006665174924936998,not assessed,"mean FA burden CUSUM=0.426640, hybrid=0.506251; original native rule; mean burden gate=False"
+prodrome28_K20,oat_prodrome,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.047082666666666675,0.0042957182430370024,not assessed,"mean FA burden CUSUM=0.426640, lgbm=0.442995; original native rule; mean burden gate=False"
+signal015_K5,oat_signal,200,5,lr: positive apparent AUROC optimism,250,0.2163708633718498,0.005316959810698578,holds,
+signal015_K5,oat_signal,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.09280719318262828,0.008703480447243055,holds,
+signal015_K5,oat_signal,200,5,calendar exceeds lr reference AUROC,250,0.04506010148468816,0.005301495318010937,holds,
+signal015_K5,oat_signal,200,5,calendar exceeds lr reference AP,250,0.0006087203872830394,5.9663353706255e-05,holds,
+signal015_K5,oat_signal,200,5,lr: pooled CV coverage below 95%,250,0.12199999999999997,0.023915513944486242,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+signal015_K5,oat_signal,200,5,lgbm: positive apparent AUROC optimism,250,0.3988610882424766,0.0033930346140700757,holds,
+signal015_K5,oat_signal,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2833720966755621,0.006077127222124183,holds,
+signal015_K5,oat_signal,200,5,calendar exceeds lgbm reference AUROC,250,0.08271911168011874,0.005733631488253924,holds,
+signal015_K5,oat_signal,200,5,calendar exceeds lgbm reference AP,250,0.0013038858505229779,5.70884518670695e-05,holds,
+signal015_K5,oat_signal,200,5,lgbm: pooled CV coverage below 95%,250,0.12599999999999995,0.024133497525457123,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+signal015_K5,oat_signal,200,5,CUSUM exceeds lr reference sensitivity (native),250,-0.002903175832687838,0.005805462365196196,within 2 MCSE,"mean FA burden CUSUM=0.506257, lr=0.544055; original native rule; mean burden gate=True"
+signal015_K5,oat_signal,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.01299147947327653,0.0068557094788642475,within 2 MCSE,"mean FA burden CUSUM=0.506257, hybrid=0.494713; original native rule; mean burden gate=True"
+signal015_K5,oat_signal,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.03424632068164214,0.0029133348440151603,holds,"mean FA burden CUSUM=0.506257, lgbm=0.548471; original native rule; mean burden gate=True"
+signal015_K20,oat_signal,200,20,lr: positive apparent AUROC optimism,250,0.09163201255960897,0.002909631607139346,holds,
+signal015_K20,oat_signal,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.034144591773166776,0.004259054444811133,holds,
+signal015_K20,oat_signal,200,20,calendar exceeds lr reference AUROC,250,0.030288702549472787,0.0014186180651729694,holds,
+signal015_K20,oat_signal,200,20,calendar exceeds lr reference AP,250,0.0003949662870940853,0.00013529677591795643,holds,
+signal015_K20,oat_signal,200,20,lr: pooled CV coverage below 95%,250,0.041999999999999954,0.01831627537942964,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+signal015_K20,oat_signal,200,20,lgbm: positive apparent AUROC optimism,250,0.3025944793291095,0.002216651207301169,holds,
+signal015_K20,oat_signal,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.23881884856683322,0.0034936794548709907,holds,
+signal015_K20,oat_signal,200,20,calendar exceeds lgbm reference AUROC,250,0.06145456308433684,0.0021038513801200065,holds,
+signal015_K20,oat_signal,200,20,calendar exceeds lgbm reference AP,250,0.0033763687507337783,0.00014838752968993345,holds,
+signal015_K20,oat_signal,200,20,lgbm: pooled CV coverage below 95%,250,0.11799999999999995,0.023692813205492536,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+signal015_K20,oat_signal,200,20,CUSUM exceeds lr reference sensitivity (native),250,-0.01929599999999999,0.003012111462832138,not assessed,"mean FA burden CUSUM=0.485406, lr=0.521572; original native rule; mean burden gate=False"
+signal015_K20,oat_signal,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,-0.010447999999999994,0.00515634931617467,not assessed,"mean FA burden CUSUM=0.485406, hybrid=0.540908; original native rule; mean burden gate=False"
+signal015_K20,oat_signal,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.019816000000000004,0.0023645031587761858,not assessed,"mean FA burden CUSUM=0.485406, lgbm=0.450592; original native rule; mean burden gate=False"
+signal050_K5,oat_signal,200,5,lr: positive apparent AUROC optimism,250,0.20090767963361655,0.005369712925015194,holds,
+signal050_K5,oat_signal,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.07642428054445975,0.008548229962527673,holds,
+signal050_K5,oat_signal,200,5,calendar exceeds lr reference AUROC,250,0.02997937017211365,0.005525158804513803,holds,
+signal050_K5,oat_signal,200,5,calendar exceeds lr reference AP,250,-0.003958061353307342,0.0003540229786674344,reverses,
+signal050_K5,oat_signal,200,5,lr: pooled CV coverage below 95%,250,0.12999999999999995,0.02434689065029351,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+signal050_K5,oat_signal,200,5,lgbm: positive apparent AUROC optimism,250,0.3822750212767586,0.0033142409581712264,holds,
+signal050_K5,oat_signal,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2686753069025641,0.00597983973773233,holds,
+signal050_K5,oat_signal,200,5,calendar exceeds lgbm reference AUROC,250,0.06618268698280076,0.005774832889555762,holds,
+signal050_K5,oat_signal,200,5,calendar exceeds lgbm reference AP,250,0.00043875612240865065,0.00010142185316203599,holds,
+signal050_K5,oat_signal,200,5,lgbm: pooled CV coverage below 95%,250,0.14599999999999994,0.025156857313255922,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+signal050_K5,oat_signal,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.16655925639039504,0.010060259164754502,holds,"mean FA burden CUSUM=0.493866, lr=0.528737; original native rule; mean burden gate=True"
+signal050_K5,oat_signal,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.1801518202943455,0.011684634843933022,holds,"mean FA burden CUSUM=0.493866, hybrid=0.503674; original native rule; mean burden gate=True"
+signal050_K5,oat_signal,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.2647188226181255,0.0067423810191956845,holds,"mean FA burden CUSUM=0.493866, lgbm=0.550454; original native rule; mean burden gate=True"
+signal050_K20,oat_signal,200,20,lr: positive apparent AUROC optimism,250,0.08269286449749953,0.0030698481141960233,holds,
+signal050_K20,oat_signal,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.028548065107023086,0.0041386183317937775,holds,
+signal050_K20,oat_signal,200,20,calendar exceeds lr reference AUROC,250,0.017548548921645,0.001280777928436356,holds,
+signal050_K20,oat_signal,200,20,calendar exceeds lr reference AP,250,-0.017277664908042063,0.0007057689388409487,reverses,
+signal050_K20,oat_signal,200,20,lr: pooled CV coverage below 95%,250,0.03399999999999996,0.017578738526776348,within 2 MCSE,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+signal050_K20,oat_signal,200,20,lgbm: positive apparent AUROC optimism,250,0.2822601960272641,0.0019728301432597865,holds,
+signal050_K20,oat_signal,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.21987661644891238,0.003394644182400223,holds,
+signal050_K20,oat_signal,200,20,calendar exceeds lgbm reference AUROC,250,0.04030987348719171,0.0018827347279778842,holds,
+signal050_K20,oat_signal,200,20,calendar exceeds lgbm reference AP,250,-0.00804196954277309,0.00046913341693315954,reverses,
+signal050_K20,oat_signal,200,20,lgbm: pooled CV coverage below 95%,250,0.11399999999999996,0.02346526100207671,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+signal050_K20,oat_signal,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.06662133333333335,0.005400746535733706,not assessed,"mean FA burden CUSUM=0.439375, lr=0.509910; original native rule; mean burden gate=False"
+signal050_K20,oat_signal,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.09179733333333334,0.007347875514799543,not assessed,"mean FA burden CUSUM=0.439375, hybrid=0.532827; original native rule; mean burden gate=False"
+signal050_K20,oat_signal,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.10488000000000003,0.005308000343667214,not assessed,"mean FA burden CUSUM=0.439375, lgbm=0.436763; original native rule; mean burden gate=False"
+noise005_K5,oat_noise,200,5,lr: positive apparent AUROC optimism,250,0.20433460856576122,0.005336904335705442,holds,
+noise005_K5,oat_noise,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.0804784086597987,0.00862643261731936,holds,
+noise005_K5,oat_noise,200,5,calendar exceeds lr reference AUROC,250,0.03281058030874924,0.005482248832157621,holds,
+noise005_K5,oat_noise,200,5,calendar exceeds lr reference AP,250,-0.0009590866227560665,0.00013093272869857799,reverses,
+noise005_K5,oat_noise,200,5,lr: pooled CV coverage below 95%,250,0.12999999999999995,0.02434689065029351,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+noise005_K5,oat_noise,200,5,lgbm: positive apparent AUROC optimism,250,0.3870486523614888,0.003345632505848151,holds,
+noise005_K5,oat_noise,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.27371874308266936,0.005971827013810146,holds,
+noise005_K5,oat_noise,200,5,calendar exceeds lgbm reference AUROC,250,0.07088822878457617,0.005766992385066652,holds,
+noise005_K5,oat_noise,200,5,calendar exceeds lgbm reference AP,250,0.0008213723612125489,7.478231048608224e-05,holds,
+noise005_K5,oat_noise,200,5,lgbm: pooled CV coverage below 95%,250,0.10999999999999996,0.023232714782060626,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+noise005_K5,oat_noise,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.14251278079008523,0.009257017384799384,not assessed,"mean FA burden CUSUM=0.489202, lr=0.531616; original native rule; mean burden gate=False"
+noise005_K5,oat_noise,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.16842447714949652,0.010846494522699394,not assessed,"mean FA burden CUSUM=0.489202, hybrid=0.512695; original native rule; mean burden gate=False"
+noise005_K5,oat_noise,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.22598295894655304,0.0055914493415409605,not assessed,"mean FA burden CUSUM=0.489202, lgbm=0.553681; original native rule; mean burden gate=False"
+noise005_K20,oat_noise,200,20,lr: positive apparent AUROC optimism,250,0.08556245067227664,0.003022696161420695,holds,
+noise005_K20,oat_noise,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.030698981403959217,0.004161557483920395,holds,
+noise005_K20,oat_noise,200,20,calendar exceeds lr reference AUROC,250,0.019595521430835525,0.001262958942162086,holds,
+noise005_K20,oat_noise,200,20,calendar exceeds lr reference AP,250,-0.0076211810825198,0.00033367689102421213,reverses,
+noise005_K20,oat_noise,200,20,lr: pooled CV coverage below 95%,250,0.03799999999999996,0.017953084777052892,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+noise005_K20,oat_noise,200,20,lgbm: positive apparent AUROC optimism,250,0.2880491369923851,0.0020777909847206925,holds,
+noise005_K20,oat_noise,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.22718144936351461,0.0034401522825649143,holds,
+noise005_K20,oat_noise,200,20,calendar exceeds lgbm reference AUROC,250,0.045347080334468826,0.0019211220615765261,holds,
+noise005_K20,oat_noise,200,20,calendar exceeds lgbm reference AP,250,-0.0024662164573051037,0.0002780558290713668,reverses,
+noise005_K20,oat_noise,200,20,lgbm: pooled CV coverage below 95%,250,0.08999999999999997,0.021989409645240245,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+noise005_K20,oat_noise,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.063352,0.005508778798271176,not assessed,"mean FA burden CUSUM=0.455126, lr=0.514118; original native rule; mean burden gate=False"
+noise005_K20,oat_noise,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.092968,0.007833209967526672,not assessed,"mean FA burden CUSUM=0.455126, hybrid=0.555909; original native rule; mean burden gate=False"
+noise005_K20,oat_noise,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.11099466666666667,0.005278187784144699,not assessed,"mean FA burden CUSUM=0.455126, lgbm=0.443194; original native rule; mean burden gate=False"
+noise010_K5,oat_noise,200,5,lr: positive apparent AUROC optimism,250,0.21360692073420298,0.005316006086156736,holds,
+noise010_K5,oat_noise,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.09098281910912155,0.008678575400425787,holds,
+noise010_K5,oat_noise,200,5,calendar exceeds lr reference AUROC,250,0.042453536907018516,0.005345164154770161,holds,
+noise010_K5,oat_noise,200,5,calendar exceeds lr reference AP,250,0.00035416310695754666,6.901372638300901e-05,holds,
+noise010_K5,oat_noise,200,5,lr: pooled CV coverage below 95%,250,0.11799999999999997,0.023692813205492536,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+noise010_K5,oat_noise,200,5,lgbm: positive apparent AUROC optimism,250,0.3958188337866043,0.003421597113760341,holds,
+noise010_K5,oat_noise,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2826206713567243,0.006146444251815964,holds,
+noise010_K5,oat_noise,200,5,calendar exceeds lgbm reference AUROC,250,0.0798693247861069,0.005732075741641128,holds,
+noise010_K5,oat_noise,200,5,calendar exceeds lgbm reference AP,250,0.0012198980700478975,5.832227696518828e-05,holds,
+noise010_K5,oat_noise,200,5,lgbm: pooled CV coverage below 95%,250,0.12599999999999997,0.024133497525457123,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+noise010_K5,oat_noise,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.059603408210689386,0.006244602512286534,holds,"mean FA burden CUSUM=0.499302, lr=0.527532; original native rule; mean burden gate=True"
+noise010_K5,oat_noise,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.07415956622773044,0.007275035296831766,holds,"mean FA burden CUSUM=0.499302, hybrid=0.485496; original native rule; mean burden gate=True"
+noise010_K5,oat_noise,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.09958481797056544,0.0034351786709937893,holds,"mean FA burden CUSUM=0.499302, lgbm=0.552832; original native rule; mean burden gate=True"
+noise010_K20,oat_noise,200,20,lr: positive apparent AUROC optimism,250,0.09005797465794142,0.0029188999021101977,holds,
+noise010_K20,oat_noise,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.03314018944896199,0.004228564800973782,holds,
+noise010_K20,oat_noise,200,20,calendar exceeds lr reference AUROC,250,0.028057258520391766,0.0013949872391516556,holds,
+noise010_K20,oat_noise,200,20,calendar exceeds lr reference AP,250,-0.0005794344541002363,0.00015364411964267948,reverses,
+noise010_K20,oat_noise,200,20,lr: pooled CV coverage below 95%,250,0.05799999999999996,0.019669559381568776,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+noise010_K20,oat_noise,200,20,lgbm: positive apparent AUROC optimism,250,0.2986992245684561,0.0021888264531262566,holds,
+noise010_K20,oat_noise,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.23683609993776536,0.0033573824877319884,holds,
+noise010_K20,oat_noise,200,20,calendar exceeds lgbm reference AUROC,250,0.057785698376645565,0.0020569695840932894,holds,
+noise010_K20,oat_noise,200,20,calendar exceeds lgbm reference AP,250,0.0027451226484058715,0.0001582077720174607,holds,
+noise010_K20,oat_noise,200,20,lgbm: pooled CV coverage below 95%,250,0.10999999999999996,0.023232714782060626,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+noise010_K20,oat_noise,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.024576,0.0036686511616434393,not assessed,"mean FA burden CUSUM=0.476332, lr=0.518178; original native rule; mean burden gate=False"
+noise010_K20,oat_noise,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.03032,0.006349405324095825,not assessed,"mean FA burden CUSUM=0.476332, hybrid=0.568322; original native rule; mean burden gate=False"
+noise010_K20,oat_noise,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.06723466666666666,0.003167978477248071,not assessed,"mean FA burden CUSUM=0.476332, lgbm=0.450685; original native rule; mean burden gate=False"
+missing000_K5,oat_missing,200,5,lr: positive apparent AUROC optimism,250,0.19620091832767678,0.005570418711877144,holds,
+missing000_K5,oat_missing,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.06983791366393784,0.009049145737670338,holds,
+missing000_K5,oat_missing,200,5,calendar exceeds lr reference AUROC,250,0.0283804663147677,0.0049052721644069625,holds,
+missing000_K5,oat_missing,200,5,calendar exceeds lr reference AP,250,-0.0003780488586833658,9.024014869337203e-05,reverses,
+missing000_K5,oat_missing,200,5,lr: pooled CV coverage below 95%,250,0.16999999999999998,0.026251792824605793,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+missing000_K5,oat_missing,200,5,lgbm: positive apparent AUROC optimism,250,0.388249023347134,0.0033464612589257873,holds,
+missing000_K5,oat_missing,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2778270582522522,0.00626914291954182,holds,
+missing000_K5,oat_missing,200,5,calendar exceeds lgbm reference AUROC,250,0.07197193751948794,0.00583439036353436,holds,
+missing000_K5,oat_missing,200,5,calendar exceeds lgbm reference AP,250,0.0009955446987231456,6.307252480080368e-05,holds,
+missing000_K5,oat_missing,200,5,lgbm: pooled CV coverage below 95%,250,0.18599999999999997,0.026909337594953852,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+missing000_K5,oat_missing,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.11958791634391944,0.008555953354626842,not assessed,"mean FA burden CUSUM=0.486568, lr=0.558564; original native rule; mean burden gate=False"
+missing000_K5,oat_missing,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.16567621998450813,0.009795990939207052,not assessed,"mean FA burden CUSUM=0.486568, hybrid=0.473401; original native rule; mean burden gate=False"
+missing000_K5,oat_missing,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.19813787761425253,0.004549374779520239,not assessed,"mean FA burden CUSUM=0.486568, lgbm=0.549911; original native rule; mean burden gate=False"
+missing000_K20,oat_missing,200,20,lr: positive apparent AUROC optimism,250,0.07987414438348728,0.0029324591557745028,holds,
+missing000_K20,oat_missing,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.025266538251849838,0.004268395320480892,holds,
+missing000_K20,oat_missing,200,20,calendar exceeds lr reference AUROC,250,0.016184596725853633,0.0011780078322157794,holds,
+missing000_K20,oat_missing,200,20,calendar exceeds lr reference AP,250,-0.006274609032345135,0.0003034682921778964,reverses,
+missing000_K20,oat_missing,200,20,lr: pooled CV coverage below 95%,250,0.04199999999999997,0.01831627537942964,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+missing000_K20,oat_missing,200,20,lgbm: positive apparent AUROC optimism,250,0.2857547165366468,0.002092197274150321,holds,
+missing000_K20,oat_missing,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2246246678991267,0.0034119399118094367,holds,
+missing000_K20,oat_missing,200,20,calendar exceeds lgbm reference AUROC,250,0.047028109754877076,0.0019647701576592878,holds,
+missing000_K20,oat_missing,200,20,calendar exceeds lgbm reference AP,250,-0.00010913802931112891,0.00022910776381986742,within 2 MCSE,
+missing000_K20,oat_missing,200,20,lgbm: pooled CV coverage below 95%,250,0.06999999999999997,0.020593600596839998,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+missing000_K20,oat_missing,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.053834666666666656,0.005271691043134213,not assessed,"mean FA burden CUSUM=0.478405, lr=0.516774; original native rule; mean burden gate=False"
+missing000_K20,oat_missing,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.0878133333333333,0.006882313777158421,not assessed,"mean FA burden CUSUM=0.478405, hybrid=0.551084; original native rule; mean burden gate=False"
+missing000_K20,oat_missing,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.1050693333333333,0.004645238081087621,not assessed,"mean FA burden CUSUM=0.478405, lgbm=0.441728; original native rule; mean burden gate=False"
+missing030_K5,oat_missing,200,5,lr: positive apparent AUROC optimism,250,0.22981166882291565,0.005263281758426995,holds,
+missing030_K5,oat_missing,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.10696250053054922,0.008657391886072306,holds,
+missing030_K5,oat_missing,200,5,calendar exceeds lr reference AUROC,250,0.05665171658666821,0.005328181276256538,holds,
+missing030_K5,oat_missing,200,5,calendar exceeds lr reference AP,250,0.00023772299250401452,7.723048493707404e-05,holds,
+missing030_K5,oat_missing,200,5,lr: pooled CV coverage below 95%,250,0.15399999999999997,0.025537121574548162,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+missing030_K5,oat_missing,200,5,lgbm: positive apparent AUROC optimism,250,0.40434598439129005,0.003376484069594435,holds,
+missing030_K5,oat_missing,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2889327229683156,0.006378814881058497,holds,
+missing030_K5,oat_missing,200,5,calendar exceeds lgbm reference AUROC,250,0.0879957262903062,0.005667031924042755,holds,
+missing030_K5,oat_missing,200,5,calendar exceeds lgbm reference AP,250,0.0012864157539916625,5.8456574394695874e-05,holds,
+missing030_K5,oat_missing,200,5,lgbm: pooled CV coverage below 95%,250,0.12199999999999996,0.02391551394448624,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+missing030_K5,oat_missing,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.11053446940356314,0.006798993018692228,holds,"mean FA burden CUSUM=0.493731, lr=0.538994; original native rule; mean burden gate=True"
+missing030_K5,oat_missing,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.11958791634391944,0.008021171958567377,holds,"mean FA burden CUSUM=0.493731, hybrid=0.530655; original native rule; mean burden gate=True"
+missing030_K5,oat_missing,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.16347637490317585,0.00423885798683325,holds,"mean FA burden CUSUM=0.493731, lgbm=0.570813; original native rule; mean burden gate=True"
+missing030_K20,oat_missing,200,20,lr: positive apparent AUROC optimism,250,0.09516976891433937,0.0025997844968377905,holds,
+missing030_K20,oat_missing,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.04484458271392339,0.004005693696441113,holds,
+missing030_K20,oat_missing,200,20,calendar exceeds lr reference AUROC,250,0.0336231626622121,0.0014978459332366267,holds,
+missing030_K20,oat_missing,200,20,calendar exceeds lr reference AP,250,-0.0017232314357248342,0.00021813304174657602,reverses,
+missing030_K20,oat_missing,200,20,lr: pooled CV coverage below 95%,250,0.033999999999999975,0.017578738526776348,within 2 MCSE,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+missing030_K20,oat_missing,200,20,lgbm: positive apparent AUROC optimism,250,0.2990787588938423,0.002155972231646485,holds,
+missing030_K20,oat_missing,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2399122135026647,0.0034979418984158583,holds,
+missing030_K20,oat_missing,200,20,calendar exceeds lgbm reference AUROC,250,0.05662843508243894,0.002046717933712694,holds,
+missing030_K20,oat_missing,200,20,calendar exceeds lgbm reference AP,250,0.0020272694970394503,0.00018034638091635573,holds,
+missing030_K20,oat_missing,200,20,lgbm: pooled CV coverage below 95%,250,0.07799999999999997,0.02117208133633653,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+missing030_K20,oat_missing,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.055085333333333326,0.004507338973798299,holds,"mean FA burden CUSUM=0.499765, lr=0.540501; original native rule; mean burden gate=True"
+missing030_K20,oat_missing,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.056824,0.007036982982990685,holds,"mean FA burden CUSUM=0.499765, hybrid=0.550156; original native rule; mean burden gate=True"
+missing030_K20,oat_missing,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.10671733333333333,0.0036402112967098945,holds,"mean FA burden CUSUM=0.499765, lgbm=0.454049; original native rule; mean burden gate=True"
+freqsparse_K5,oat_frequency,200,5,lr: positive apparent AUROC optimism,250,0.23493083232702355,0.005077941663511656,holds,
+freqsparse_K5,oat_frequency,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.11049514187193372,0.009176741819547255,holds,
+freqsparse_K5,oat_frequency,200,5,calendar exceeds lr reference AUROC,250,0.06422368360884038,0.005124215882539461,holds,
+freqsparse_K5,oat_frequency,200,5,calendar exceeds lr reference AP,250,0.0008059596663043976,6.198260402296786e-05,holds,
+freqsparse_K5,oat_frequency,200,5,lr: pooled CV coverage below 95%,250,0.11399999999999996,0.023465261002076715,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+freqsparse_K5,oat_frequency,200,5,lgbm: positive apparent AUROC optimism,250,0.40751850434075637,0.003409632817784923,holds,
+freqsparse_K5,oat_frequency,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.29772901066796065,0.005702714498923151,holds,
+freqsparse_K5,oat_frequency,200,5,calendar exceeds lgbm reference AUROC,250,0.09213627911143386,0.005628785785065335,holds,
+freqsparse_K5,oat_frequency,200,5,calendar exceeds lgbm reference AP,250,0.0014075236673492836,5.574803593097373e-05,holds,
+freqsparse_K5,oat_frequency,200,5,lgbm: pooled CV coverage below 95%,250,0.06199999999999997,0.019985536939171485,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+freqsparse_K5,oat_frequency,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.06013013168086754,0.004368270456205913,not assessed,"mean FA burden CUSUM=0.481992, lr=0.528888; original native rule; mean burden gate=False"
+freqsparse_K5,oat_frequency,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.06208210689388072,0.005353727628281251,not assessed,"mean FA burden CUSUM=0.481992, hybrid=0.517223; original native rule; mean burden gate=False"
+freqsparse_K5,oat_frequency,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.08672037180480247,0.002716013971806011,not assessed,"mean FA burden CUSUM=0.481992, lgbm=0.588244; original native rule; mean burden gate=False"
+freqsparse_K20,oat_frequency,200,20,lr: positive apparent AUROC optimism,250,0.10603404154202738,0.0027504620380117157,holds,
+freqsparse_K20,oat_frequency,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.049013862511931926,0.004245642776790176,holds,
+freqsparse_K20,oat_frequency,200,20,calendar exceeds lr reference AUROC,250,0.04732065013093394,0.001473277656479722,holds,
+freqsparse_K20,oat_frequency,200,20,calendar exceeds lr reference AP,250,0.0018798486929566317,0.00011459370054698082,holds,
+freqsparse_K20,oat_frequency,200,20,lr: pooled CV coverage below 95%,250,0.057999999999999954,0.019669559381568776,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+freqsparse_K20,oat_frequency,200,20,lgbm: positive apparent AUROC optimism,250,0.31194486740995053,0.002156518706533882,holds,
+freqsparse_K20,oat_frequency,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.25190237693823936,0.0031489937622927585,holds,
+freqsparse_K20,oat_frequency,200,20,calendar exceeds lgbm reference AUROC,250,0.06900466040907378,0.0021904978231895174,holds,
+freqsparse_K20,oat_frequency,200,20,calendar exceeds lgbm reference AP,250,0.003794683477081849,0.00014136254302101392,holds,
+freqsparse_K20,oat_frequency,200,20,lgbm: pooled CV coverage below 95%,250,0.061999999999999965,0.019985536939171485,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+freqsparse_K20,oat_frequency,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.029917333333333317,0.0030248250340127124,not assessed,"mean FA burden CUSUM=0.472149, lr=0.525635; original native rule; mean burden gate=False"
+freqsparse_K20,oat_frequency,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.02682666666666665,0.00438515495002662,not assessed,"mean FA burden CUSUM=0.472149, hybrid=0.544172; original native rule; mean burden gate=False"
+freqsparse_K20,oat_frequency,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.059194666666666645,0.002485350109968599,not assessed,"mean FA burden CUSUM=0.472149, lgbm=0.480857; original native rule; mean burden gate=False"
+freqintensive_K5,oat_frequency,200,5,lr: positive apparent AUROC optimism,250,0.1986008711401931,0.005447457471019304,holds,
+freqintensive_K5,oat_frequency,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.07566842354844301,0.009237713363566191,holds,
+freqintensive_K5,oat_frequency,200,5,calendar exceeds lr reference AUROC,250,0.024116843535244688,0.005167205559151669,holds,
+freqintensive_K5,oat_frequency,200,5,calendar exceeds lr reference AP,250,-0.0013492775753185047,0.0001374289772457055,reverses,
+freqintensive_K5,oat_frequency,200,5,lr: pooled CV coverage below 95%,250,0.15799999999999997,0.02572139890141637,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+freqintensive_K5,oat_frequency,200,5,lgbm: positive apparent AUROC optimism,250,0.37844850906037464,0.0033852461826522203,holds,
+freqintensive_K5,oat_frequency,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.26511157727155643,0.006147053989017866,holds,
+freqintensive_K5,oat_frequency,200,5,calendar exceeds lgbm reference AUROC,250,0.06253643002395134,0.005825795154485526,holds,
+freqintensive_K5,oat_frequency,200,5,calendar exceeds lgbm reference AP,250,0.0005568047073877719,7.653525463123245e-05,holds,
+freqintensive_K5,oat_frequency,200,5,lgbm: pooled CV coverage below 95%,250,0.14599999999999996,0.025156857313255922,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+freqintensive_K5,oat_frequency,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.13010069713400463,0.010520738826254872,not assessed,"mean FA burden CUSUM=0.470197, lr=0.560787; original native rule; mean burden gate=False"
+freqintensive_K5,oat_frequency,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.15525948876839657,0.01062710824820938,not assessed,"mean FA burden CUSUM=0.470197, hybrid=0.582036; original native rule; mean burden gate=False"
+freqintensive_K5,oat_frequency,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.19398915569326103,0.0054301534652798356,not assessed,"mean FA burden CUSUM=0.470197, lgbm=0.529397; original native rule; mean burden gate=False"
+freqintensive_K20,oat_frequency,200,20,lr: positive apparent AUROC optimism,250,0.07550267720316844,0.0029486292591500937,holds,
+freqintensive_K20,oat_frequency,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.025242287314483518,0.004396277086240441,holds,
+freqintensive_K20,oat_frequency,200,20,calendar exceeds lr reference AUROC,250,0.006363976934043746,0.0012222370356436622,holds,
+freqintensive_K20,oat_frequency,200,20,calendar exceeds lr reference AP,250,-0.011467574386644723,0.00036233375302300517,reverses,
+freqintensive_K20,oat_frequency,200,20,lr: pooled CV coverage below 95%,250,0.025999999999999957,0.01679357306785969,within 2 MCSE,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+freqintensive_K20,oat_frequency,200,20,lgbm: positive apparent AUROC optimism,250,0.27092202992925524,0.0019426500981292207,holds,
+freqintensive_K20,oat_frequency,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2146529021972977,0.003417474362538561,holds,
+freqintensive_K20,oat_frequency,200,20,calendar exceeds lgbm reference AUROC,250,0.03242632323314262,0.0018372130286437866,holds,
+freqintensive_K20,oat_frequency,200,20,calendar exceeds lgbm reference AP,250,-0.005533245742937371,0.00034363957292423276,reverses,
+freqintensive_K20,oat_frequency,200,20,lgbm: pooled CV coverage below 95%,250,0.053999999999999965,0.019345100974843935,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+freqintensive_K20,oat_frequency,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.062167999999999994,0.0066597592724630455,not assessed,"mean FA burden CUSUM=0.454608, lr=0.513898; original native rule; mean burden gate=False"
+freqintensive_K20,oat_frequency,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.12386666666666665,0.008290586803139073,not assessed,"mean FA burden CUSUM=0.454608, hybrid=0.516343; original native rule; mean burden gate=False"
+freqintensive_K20,oat_frequency,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.07782399999999999,0.005276269405367654,not assessed,"mean FA burden CUSUM=0.454608, lgbm=0.443414; original native rule; mean burden gate=False"
+N100_K10,n_fixed_events,100,10,lr: positive apparent AUROC optimism,250,0.13434095608458602,0.003771409033760126,holds,
+N100_K10,n_fixed_events,100,10,lr: CV reduces absolute AUROC error vs apparent,250,0.054976241198380967,0.006407624530584259,holds,
+N100_K10,n_fixed_events,100,10,calendar exceeds lr reference AUROC,250,0.03126780910098101,0.0030084084646535307,holds,
+N100_K10,n_fixed_events,100,10,calendar exceeds lr reference AP,250,-0.001716979591861695,0.00027494636066943543,reverses,
+N100_K10,n_fixed_events,100,10,lr: pooled CV coverage below 95%,250,0.07799999999999997,0.02117208133633653,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N100_K10,n_fixed_events,100,10,lgbm: positive apparent AUROC optimism,250,0.35830467001360045,0.0025800260797576914,holds,
+N100_K10,n_fixed_events,100,10,lgbm: CV reduces absolute AUROC error vs apparent,250,0.27280447564274357,0.004875996544838119,holds,
+N100_K10,n_fixed_events,100,10,calendar exceeds lgbm reference AUROC,250,0.0716419981450498,0.003453116566519737,holds,
+N100_K10,n_fixed_events,100,10,calendar exceeds lgbm reference AP,250,0.003261101797804898,0.00021378695787939358,holds,
+N100_K10,n_fixed_events,100,10,lgbm: pooled CV coverage below 95%,250,0.11799999999999995,0.023692813205492536,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N100_K10,n_fixed_events,100,10,CUSUM exceeds lr reference sensitivity (native),250,0.07149866666666665,0.006111060556587776,not assessed,"mean FA burden CUSUM=0.463594, lr=0.529623; original native rule; mean burden gate=False"
+N100_K10,n_fixed_events,100,10,CUSUM exceeds hybrid reference sensitivity (native),250,0.09141866666666666,0.00838441081389252,not assessed,"mean FA burden CUSUM=0.463594, hybrid=0.526876; original native rule; mean burden gate=False"
+N100_K10,n_fixed_events,100,10,CUSUM exceeds lgbm reference sensitivity (native),250,0.14527466666666664,0.004530908922549153,not assessed,"mean FA burden CUSUM=0.463594, lgbm=0.479782; original native rule; mean burden gate=False"
+N400_K10,n_fixed_events,400,10,lr: positive apparent AUROC optimism,250,0.13080523597569288,0.0036107711941631843,holds,
+N400_K10,n_fixed_events,400,10,lr: CV reduces absolute AUROC error vs apparent,250,0.05212736559157748,0.006140993795414315,holds,
+N400_K10,n_fixed_events,400,10,calendar exceeds lr reference AUROC,250,0.034852661929897014,0.002649946983958463,holds,
+N400_K10,n_fixed_events,400,10,calendar exceeds lr reference AP,250,-0.0006575475141827795,8.23548223604731e-05,reverses,
+N400_K10,n_fixed_events,400,10,lr: pooled CV coverage below 95%,250,0.08199999999999998,0.021450980824038166,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N400_K10,n_fixed_events,400,10,lgbm: positive apparent AUROC optimism,250,0.3476027451451163,0.00268810945708641,holds,
+N400_K10,n_fixed_events,400,10,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2636889770187747,0.004775141602363104,holds,
+N400_K10,n_fixed_events,400,10,calendar exceeds lgbm reference AUROC,250,0.07348393641402622,0.003161408143355932,holds,
+N400_K10,n_fixed_events,400,10,calendar exceeds lgbm reference AP,250,0.0007432891878809498,5.513657270981839e-05,holds,
+N400_K10,n_fixed_events,400,10,lgbm: pooled CV coverage below 95%,250,0.10599999999999997,0.022995023034068682,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N400_K10,n_fixed_events,400,10,CUSUM exceeds lr reference sensitivity (native),250,0.08110611928737413,0.006099166439156712,holds,"mean FA burden CUSUM=0.492536, lr=0.542536; original native rule; mean burden gate=True"
+N400_K10,n_fixed_events,400,10,CUSUM exceeds hybrid reference sensitivity (native),250,0.10585902401239349,0.008421600737651597,holds,"mean FA burden CUSUM=0.492536, hybrid=0.521015; original native rule; mean burden gate=True"
+N400_K10,n_fixed_events,400,10,CUSUM exceeds lgbm reference sensitivity (native),250,0.15323625096824167,0.004225765684956793,holds,"mean FA burden CUSUM=0.492536, lgbm=0.489046; original native rule; mean burden gate=True"
+N1000_K10,n_fixed_events,1000,10,lr: positive apparent AUROC optimism,250,0.11669851521537401,0.004236382808813989,holds,
+N1000_K10,n_fixed_events,1000,10,lr: CV reduces absolute AUROC error vs apparent,250,0.0269056255157557,0.007021788869967812,holds,
+N1000_K10,n_fixed_events,1000,10,calendar exceeds lr reference AUROC,250,0.04443318793356155,0.0027809958756937615,holds,
+N1000_K10,n_fixed_events,1000,10,calendar exceeds lr reference AP,250,-0.0003500142813879035,5.2069111318636715e-05,reverses,
+N1000_K10,n_fixed_events,1000,10,lr: pooled CV coverage below 95%,250,0.11799999999999997,0.023692813205492536,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N1000_K10,n_fixed_events,1000,10,lgbm: positive apparent AUROC optimism,250,0.3488436431841325,0.0028590466388972095,holds,
+N1000_K10,n_fixed_events,1000,10,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2617023291934026,0.004887186672607752,holds,
+N1000_K10,n_fixed_events,1000,10,calendar exceeds lgbm reference AUROC,250,0.08880069691513723,0.0031629308499699685,holds,
+N1000_K10,n_fixed_events,1000,10,calendar exceeds lgbm reference AP,250,0.0003134059573432941,3.028023441275041e-05,holds,
+N1000_K10,n_fixed_events,1000,10,lgbm: pooled CV coverage below 95%,250,0.11799999999999997,0.023692813205492536,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N1000_K10,n_fixed_events,1000,10,CUSUM exceeds lr reference sensitivity (native),250,0.09059288537549408,0.006926228874133366,not assessed,"mean FA burden CUSUM=0.518950, lr=0.588052; original native rule; mean burden gate=False"
+N1000_K10,n_fixed_events,1000,10,CUSUM exceeds hybrid reference sensitivity (native),250,0.12884584980237157,0.008307676597553739,not assessed,"mean FA burden CUSUM=0.518950, hybrid=0.570089; original native rule; mean burden gate=False"
+N1000_K10,n_fixed_events,1000,10,CUSUM exceeds lgbm reference sensitivity (native),250,0.1677154150197628,0.004850970803014537,not assessed,"mean FA burden CUSUM=0.518950, lgbm=0.494087; original native rule; mean burden gate=False"
+N100_K5,n_fixed_prevalence,100,5,lr: positive apparent AUROC optimism,250,0.21981899004780478,0.005620603496749968,holds,
+N100_K5,n_fixed_prevalence,100,5,lr: CV reduces absolute AUROC error vs apparent,250,0.08761624937791702,0.009174973783545804,holds,
+N100_K5,n_fixed_prevalence,100,5,calendar exceeds lr reference AUROC,250,0.04607392474074161,0.005044262184379479,holds,
+N100_K5,n_fixed_prevalence,100,5,calendar exceeds lr reference AP,250,0.00022727038294704114,0.0001635681044846426,within 2 MCSE,
+N100_K5,n_fixed_prevalence,100,5,lr: pooled CV coverage below 95%,250,0.198,0.027367497504863596,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N100_K5,n_fixed_prevalence,100,5,lgbm: positive apparent AUROC optimism,250,0.39760595612730365,0.003439845869309215,holds,
+N100_K5,n_fixed_prevalence,100,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.27370770788062704,0.006929598048731965,holds,
+N100_K5,n_fixed_prevalence,100,5,calendar exceeds lgbm reference AUROC,250,0.08510046202713914,0.0054072217783953476,holds,
+N100_K5,n_fixed_prevalence,100,5,calendar exceeds lgbm reference AP,250,0.0023926158674249976,0.00011560910601698857,holds,
+N100_K5,n_fixed_prevalence,100,5,lgbm: pooled CV coverage below 95%,250,0.14599999999999996,0.025156857313255922,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N100_K5,n_fixed_prevalence,100,5,CUSUM exceeds lr reference sensitivity (native),250,0.11805066666666673,0.007574793473134604,holds,"mean FA burden CUSUM=0.491945, lr=0.527209; original native rule; mean burden gate=True"
+N100_K5,n_fixed_prevalence,100,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.12992000000000004,0.009428556280714394,holds,"mean FA burden CUSUM=0.491945, hybrid=0.524403; original native rule; mean burden gate=True"
+N100_K5,n_fixed_prevalence,100,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.16776000000000002,0.004832482388278408,holds,"mean FA burden CUSUM=0.491945, lgbm=0.566555; original native rule; mean burden gate=True"
+N400_K20,n_fixed_prevalence,400,20,lr: positive apparent AUROC optimism,250,0.08201840752271244,0.0029757131886409367,holds,
+N400_K20,n_fixed_prevalence,400,20,lr: CV reduces absolute AUROC error vs apparent,250,0.024836036441241667,0.004549882749196693,holds,
+N400_K20,n_fixed_prevalence,400,20,calendar exceeds lr reference AUROC,250,0.025468554202118722,0.0016323037319249045,holds,
+N400_K20,n_fixed_prevalence,400,20,calendar exceeds lr reference AP,250,-0.0018802593987049976,0.0001423641108652016,reverses,
+N400_K20,n_fixed_prevalence,400,20,lr: pooled CV coverage below 95%,250,0.049999999999999954,0.01901172751573434,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N400_K20,n_fixed_prevalence,400,20,lgbm: positive apparent AUROC optimism,250,0.28910454576134137,0.002265444243435811,holds,
+N400_K20,n_fixed_prevalence,400,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2351663191617767,0.003478517080423265,holds,
+N400_K20,n_fixed_prevalence,400,20,calendar exceeds lgbm reference AUROC,250,0.05394166228398643,0.0021664639269280907,holds,
+N400_K20,n_fixed_prevalence,400,20,calendar exceeds lgbm reference AP,250,0.0004427722783788521,0.00011490973506759317,holds,
+N400_K20,n_fixed_prevalence,400,20,lgbm: pooled CV coverage below 95%,250,0.061999999999999965,0.019985536939171485,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N400_K20,n_fixed_prevalence,400,20,CUSUM exceeds lr reference sensitivity (native),250,0.06152800000000005,0.004879346913526801,not assessed,"mean FA burden CUSUM=0.477494, lr=0.545140; original native rule; mean burden gate=False"
+N400_K20,n_fixed_prevalence,400,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.09894666666666671,0.007145559915501662,not assessed,"mean FA burden CUSUM=0.477494, hybrid=0.513485; original native rule; mean burden gate=False"
+N400_K20,n_fixed_prevalence,400,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.11345866666666674,0.004166787929908788,not assessed,"mean FA burden CUSUM=0.477494, lgbm=0.458981; original native rule; mean burden gate=False"
+N1000_K50,n_fixed_prevalence,1000,50,lr: positive apparent AUROC optimism,250,0.03438349909542056,0.001850788789688516,holds,
+N1000_K50,n_fixed_prevalence,1000,50,lr: CV reduces absolute AUROC error vs apparent,250,0.005319803214838174,0.002554575912354426,holds,
+N1000_K50,n_fixed_prevalence,1000,50,calendar exceeds lr reference AUROC,250,0.007605677356898366,0.0005724137442904755,holds,
+N1000_K50,n_fixed_prevalence,1000,50,calendar exceeds lr reference AP,250,-0.0029751155756996255,0.00010173470446559187,reverses,
+N1000_K50,n_fixed_prevalence,1000,50,lr: pooled CV coverage below 95%,250,0.05399999999999996,0.019345100974843935,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N1000_K50,n_fixed_prevalence,1000,50,lgbm: positive apparent AUROC optimism,250,0.16834607367728235,0.001440114759853383,holds,
+N1000_K50,n_fixed_prevalence,1000,50,lgbm: CV reduces absolute AUROC error vs apparent,250,0.12871886613400477,0.0025879699606971385,holds,
+N1000_K50,n_fixed_prevalence,1000,50,calendar exceeds lgbm reference AUROC,250,0.017086794693318644,0.0009730780982327356,holds,
+N1000_K50,n_fixed_prevalence,1000,50,calendar exceeds lgbm reference AP,250,-0.002563244665601464,0.00011801846949391166,reverses,
+N1000_K50,n_fixed_prevalence,1000,50,lgbm: pooled CV coverage below 95%,250,0.10199999999999997,0.022752024491765464,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N1000_K50,n_fixed_prevalence,1000,50,CUSUM exceeds lr reference sensitivity (native),250,0.05294400000000003,0.0033146256678788853,not assessed,"mean FA burden CUSUM=0.472611, lr=0.516658; original native rule; mean burden gate=False"
+N1000_K50,n_fixed_prevalence,1000,50,CUSUM exceeds hybrid reference sensitivity (native),250,0.06878666666666672,0.004955000647280189,not assessed,"mean FA burden CUSUM=0.472611, hybrid=0.552361; original native rule; mean burden gate=False"
+N1000_K50,n_fixed_prevalence,1000,50,CUSUM exceeds lgbm reference sensitivity (native),250,0.04104533333333336,0.003202566289124057,not assessed,"mean FA burden CUSUM=0.472611, lgbm=0.444512; original native rule; mean burden gate=False"
+ipvnull_K5,realism_ipv,200,5,lr: positive apparent AUROC optimism,250,0.21744602746318145,0.0052701157747354205,holds,
+ipvnull_K5,realism_ipv,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.09745821394541104,0.00844945032064563,holds,
+ipvnull_K5,realism_ipv,200,5,calendar exceeds lr reference AUROC,250,0.055028715129305045,0.004152570929552901,holds,
+ipvnull_K5,realism_ipv,200,5,calendar exceeds lr reference AP,250,0.00020219809793604212,8.77960968781033e-05,holds,
+ipvnull_K5,realism_ipv,200,5,lr: pooled CV coverage below 95%,250,0.12999999999999998,0.024346890650293506,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+ipvnull_K5,realism_ipv,200,5,lgbm: positive apparent AUROC optimism,250,0.4015229722279806,0.003162520675839412,holds,
+ipvnull_K5,realism_ipv,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2976688160586544,0.005443521920923279,holds,
+ipvnull_K5,realism_ipv,200,5,calendar exceeds lgbm reference AUROC,250,0.09724336251413146,0.004645681893890503,holds,
+ipvnull_K5,realism_ipv,200,5,calendar exceeds lgbm reference AP,250,0.0014485304577850338,5.038179299903119e-05,holds,
+ipvnull_K5,realism_ipv,200,5,lgbm: pooled CV coverage below 95%,250,0.11399999999999996,0.02346526100207671,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+ipvnull_K5,realism_ipv,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.13825233644859816,0.007570005954367695,not assessed,"mean FA burden CUSUM=0.462113, lr=0.505389; original native rule; mean burden gate=False"
+ipvnull_K5,realism_ipv,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.17006230529595018,0.00892543861281183,not assessed,"mean FA burden CUSUM=0.462113, hybrid=0.512393; original native rule; mean burden gate=False"
+ipvnull_K5,realism_ipv,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.1950467289719626,0.004226626430664157,not assessed,"mean FA burden CUSUM=0.462113, lgbm=0.560786; original native rule; mean burden gate=False"
+ipvnull_K20,realism_ipv,200,20,lr: positive apparent AUROC optimism,250,0.08300128023088112,0.002716837527220243,holds,
+ipvnull_K20,realism_ipv,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.027134692404034398,0.004579248829689715,holds,
+ipvnull_K20,realism_ipv,200,20,calendar exceeds lr reference AUROC,250,0.030216257629243258,0.0014718085444361145,holds,
+ipvnull_K20,realism_ipv,200,20,calendar exceeds lr reference AP,250,-0.0022342096340828514,0.0002475119552473253,reverses,
+ipvnull_K20,realism_ipv,200,20,lr: pooled CV coverage below 95%,250,0.06199999999999996,0.019985536939171485,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+ipvnull_K20,realism_ipv,200,20,lgbm: positive apparent AUROC optimism,250,0.30283536876337236,0.0023276100464210375,holds,
+ipvnull_K20,realism_ipv,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2433073003618349,0.0037318378961615217,holds,
+ipvnull_K20,realism_ipv,200,20,calendar exceeds lgbm reference AUROC,250,0.06225128634302188,0.0021263948146262234,holds,
+ipvnull_K20,realism_ipv,200,20,calendar exceeds lgbm reference AP,250,0.0022236831411249227,0.00017741315831798854,holds,
+ipvnull_K20,realism_ipv,200,20,lgbm: pooled CV coverage below 95%,250,0.05799999999999996,0.019669559381568776,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+ipvnull_K20,realism_ipv,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.07961866666666671,0.005381162511899585,not assessed,"mean FA burden CUSUM=0.442386, lr=0.545487; original native rule; mean burden gate=False"
+ipvnull_K20,realism_ipv,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.11239733333333336,0.00779903594586934,not assessed,"mean FA burden CUSUM=0.442386, hybrid=0.526443; original native rule; mean burden gate=False"
+ipvnull_K20,realism_ipv,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.12487733333333337,0.004503689229761377,not assessed,"mean FA burden CUSUM=0.442386, lgbm=0.434393; original native rule; mean burden gate=False"
+excursion02_K5,realism_excursion,200,5,lr: positive apparent AUROC optimism,250,0.21050954673451008,0.005267881849248229,holds,
+excursion02_K5,realism_excursion,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.0864971713758441,0.008650477556070377,holds,
+excursion02_K5,realism_excursion,200,5,calendar exceeds lr reference AUROC,250,0.03854370688666549,0.005442723529771454,holds,
+excursion02_K5,realism_excursion,200,5,calendar exceeds lr reference AP,250,-6.494525623169397e-05,8.575393860500422e-05,within 2 MCSE,
+excursion02_K5,realism_excursion,200,5,lr: pooled CV coverage below 95%,250,0.12599999999999997,0.024133497525457123,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+excursion02_K5,realism_excursion,200,5,lgbm: positive apparent AUROC optimism,250,0.39173641713523205,0.0033689285623999853,holds,
+excursion02_K5,realism_excursion,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.27803580720779125,0.006056581842135563,holds,
+excursion02_K5,realism_excursion,200,5,calendar exceeds lgbm reference AUROC,250,0.07561287567513883,0.005686005586257574,holds,
+excursion02_K5,realism_excursion,200,5,calendar exceeds lgbm reference AP,250,0.0010560749362478155,6.308401234366196e-05,holds,
+excursion02_K5,realism_excursion,200,5,lgbm: pooled CV coverage below 95%,250,0.12199999999999996,0.02391551394448624,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+excursion02_K5,realism_excursion,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.11926878388845857,0.00771272694386472,not assessed,"mean FA burden CUSUM=0.515702, lr=0.527346; original native rule; mean burden gate=False"
+excursion02_K5,realism_excursion,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.13880712625871416,0.009203585692586265,not assessed,"mean FA burden CUSUM=0.515702, hybrid=0.494141; original native rule; mean burden gate=False"
+excursion02_K5,realism_excursion,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.17506738962044927,0.004298413804909099,not assessed,"mean FA burden CUSUM=0.515702, lgbm=0.557598; original native rule; mean burden gate=False"
+excursion02_K20,realism_excursion,200,20,lr: positive apparent AUROC optimism,250,0.08751839822288389,0.0029476866914771318,holds,
+excursion02_K20,realism_excursion,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.031320288713411595,0.004202984798664859,holds,
+excursion02_K20,realism_excursion,200,20,calendar exceeds lr reference AUROC,250,0.023869527943394118,0.0013570347706611185,holds,
+excursion02_K20,realism_excursion,200,20,calendar exceeds lr reference AP,250,-0.003219408370214525,0.0002326944067403244,reverses,
+excursion02_K20,realism_excursion,200,20,lr: pooled CV coverage below 95%,250,0.03799999999999996,0.017953084777052892,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+excursion02_K20,realism_excursion,200,20,lgbm: positive apparent AUROC optimism,250,0.29383666163621713,0.0021146000517092197,holds,
+excursion02_K20,realism_excursion,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2318961532224899,0.003400576972092768,holds,
+excursion02_K20,realism_excursion,200,20,calendar exceeds lgbm reference AUROC,250,0.05210497088000126,0.0020116061804860324,holds,
+excursion02_K20,realism_excursion,200,20,calendar exceeds lgbm reference AP,250,0.0007950885558584348,0.00021379203654515246,holds,
+excursion02_K20,realism_excursion,200,20,lgbm: pooled CV coverage below 95%,250,0.10199999999999995,0.022752024491765464,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+excursion02_K20,realism_excursion,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.06491466666666665,0.004914390640753351,not assessed,"mean FA burden CUSUM=0.459496, lr=0.525108; original native rule; mean burden gate=False"
+excursion02_K20,realism_excursion,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.08091999999999999,0.00713931633638712,not assessed,"mean FA burden CUSUM=0.459496, hybrid=0.555629; original native rule; mean burden gate=False"
+excursion02_K20,realism_excursion,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.11141333333333332,0.004514145074801957,not assessed,"mean FA burden CUSUM=0.459496, lgbm=0.447429; original native rule; mean burden gate=False"
+excursion08_K5,realism_excursion,200,5,lr: positive apparent AUROC optimism,250,0.20999182268675579,0.005332535592598838,holds,
+excursion08_K5,realism_excursion,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.08976069166500336,0.008697535492969442,holds,
+excursion08_K5,realism_excursion,200,5,calendar exceeds lr reference AUROC,250,0.03868896542157926,0.005450024995145184,holds,
+excursion08_K5,realism_excursion,200,5,calendar exceeds lr reference AP,250,6.745737313773118e-05,7.924314348050385e-05,within 2 MCSE,
+excursion08_K5,realism_excursion,200,5,lr: pooled CV coverage below 95%,250,0.10999999999999997,0.023232714782060626,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+excursion08_K5,realism_excursion,200,5,lgbm: positive apparent AUROC optimism,250,0.3921653764459527,0.0033571748599276713,holds,
+excursion08_K5,realism_excursion,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.27781925271460217,0.006055528911844021,holds,
+excursion08_K5,realism_excursion,200,5,calendar exceeds lgbm reference AUROC,250,0.07593020427659682,0.005703121246099266,holds,
+excursion08_K5,realism_excursion,200,5,calendar exceeds lgbm reference AP,250,0.0010815534529562295,6.140005366527925e-05,holds,
+excursion08_K5,realism_excursion,200,5,lgbm: pooled CV coverage below 95%,250,0.14199999999999993,0.024960691989171963,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+excursion08_K5,realism_excursion,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.10427265685515104,0.0072892710248574875,holds,"mean FA burden CUSUM=0.499527, lr=0.539425; original native rule; mean burden gate=True"
+excursion08_K5,realism_excursion,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.13074515879163437,0.00860143287093708,holds,"mean FA burden CUSUM=0.499527, hybrid=0.479133; original native rule; mean burden gate=True"
+excursion08_K5,realism_excursion,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.16088303640588691,0.004238515846991104,holds,"mean FA burden CUSUM=0.499527, lgbm=0.555495; original native rule; mean burden gate=True"
+excursion08_K20,realism_excursion,200,20,lr: positive apparent AUROC optimism,250,0.08935465594913287,0.0029332207509725886,holds,
+excursion08_K20,realism_excursion,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.03333332426510434,0.004100357705914176,holds,
+excursion08_K20,realism_excursion,200,20,calendar exceeds lr reference AUROC,250,0.025690769018981485,0.0013794569905053807,holds,
+excursion08_K20,realism_excursion,200,20,calendar exceeds lr reference AP,250,-0.002163851048703199,0.0001898803009853969,reverses,
+excursion08_K20,realism_excursion,200,20,lr: pooled CV coverage below 95%,250,0.041999999999999954,0.018316275379429644,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+excursion08_K20,realism_excursion,200,20,lgbm: positive apparent AUROC optimism,250,0.29598506903718624,0.002147609041877828,holds,
+excursion08_K20,realism_excursion,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.23425073945719604,0.003374486594712838,holds,
+excursion08_K20,realism_excursion,200,20,calendar exceeds lgbm reference AUROC,250,0.05428692742395205,0.0020121313629730487,holds,
+excursion08_K20,realism_excursion,200,20,calendar exceeds lgbm reference AP,250,0.001591000962015126,0.00018685058467897818,holds,
+excursion08_K20,realism_excursion,200,20,lgbm: pooled CV coverage below 95%,250,0.10199999999999995,0.022752024491765464,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+excursion08_K20,realism_excursion,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.053391999999999995,0.0045932026405439055,not assessed,"mean FA burden CUSUM=0.478211, lr=0.522914; original native rule; mean burden gate=False"
+excursion08_K20,realism_excursion,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.07084533333333332,0.006704196928029426,not assessed,"mean FA burden CUSUM=0.478211, hybrid=0.546808; original native rule; mean burden gate=False"
+excursion08_K20,realism_excursion,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.10365866666666665,0.004207374553736642,not assessed,"mean FA burden CUSUM=0.478211, lgbm=0.453608; original native rule; mean burden gate=False"
+retest_K5,realism_retest,200,5,lr: positive apparent AUROC optimism,250,0.21335138559393346,0.00526201169920363,holds,
+retest_K5,realism_retest,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.09055677398182507,0.008826809634564269,holds,
+retest_K5,realism_retest,200,5,calendar exceeds lr reference AUROC,250,0.03987532941046386,0.005367928911082041,holds,
+retest_K5,realism_retest,200,5,calendar exceeds lr reference AP,250,-0.000385821677080071,0.00011345897403069244,reverses,
+retest_K5,realism_retest,200,5,lr: pooled CV coverage below 95%,250,0.14599999999999994,0.025156857313255922,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+retest_K5,realism_retest,200,5,lgbm: positive apparent AUROC optimism,250,0.3941128211885829,0.0033829744998947597,holds,
+retest_K5,realism_retest,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2800521625920786,0.005853546880490123,holds,
+retest_K5,realism_retest,200,5,calendar exceeds lgbm reference AUROC,250,0.07773614592221492,0.005863017497396793,holds,
+retest_K5,realism_retest,200,5,calendar exceeds lgbm reference AP,250,0.0010713423276567855,6.501905884663916e-05,holds,
+retest_K5,realism_retest,200,5,lgbm: pooled CV coverage below 95%,250,0.14599999999999994,0.025156857313255922,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+retest_K5,realism_retest,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.11144539116963594,0.007852580352317947,not assessed,"mean FA burden CUSUM=0.486806, lr=0.514677; original native rule; mean burden gate=False"
+retest_K5,realism_retest,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.11645236250968242,0.009401955822153477,not assessed,"mean FA burden CUSUM=0.486806, hybrid=0.533708; original native rule; mean burden gate=False"
+retest_K5,realism_retest,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.1641704105344694,0.004582195487732723,not assessed,"mean FA burden CUSUM=0.486806, lgbm=0.560553; original native rule; mean burden gate=False"
+retest_K20,realism_retest,200,20,lr: positive apparent AUROC optimism,250,0.08869546770732671,0.0028046568899260612,holds,
+retest_K20,realism_retest,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.033595655980507504,0.004418079171071716,holds,
+retest_K20,realism_retest,200,20,calendar exceeds lr reference AUROC,250,0.02362992126283038,0.0012876694771631902,holds,
+retest_K20,realism_retest,200,20,calendar exceeds lr reference AP,250,-0.003702778409540045,0.00025419727139990467,reverses,
+retest_K20,realism_retest,200,20,lr: pooled CV coverage below 95%,250,0.057999999999999954,0.019669559381568776,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+retest_K20,realism_retest,200,20,lgbm: positive apparent AUROC optimism,250,0.29254327500340405,0.0022191039786488105,holds,
+retest_K20,realism_retest,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.23121738802438432,0.003543465208270209,holds,
+retest_K20,realism_retest,200,20,calendar exceeds lgbm reference AUROC,250,0.0504886312449821,0.002054267505590294,holds,
+retest_K20,realism_retest,200,20,calendar exceeds lgbm reference AP,250,0.0003600975778147658,0.00023202420377615147,within 2 MCSE,
+retest_K20,realism_retest,200,20,lgbm: pooled CV coverage below 95%,250,0.08999999999999997,0.021989409645240245,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+retest_K20,realism_retest,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.055781333333333336,0.0048508617976888045,not assessed,"mean FA burden CUSUM=0.453918, lr=0.518779; original native rule; mean burden gate=False"
+retest_K20,realism_retest,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.06830666666666667,0.007204847443528269,not assessed,"mean FA burden CUSUM=0.453918, hybrid=0.549924; original native rule; mean burden gate=False"
+retest_K20,realism_retest,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.08744266666666667,0.0046543668668073915,not assessed,"mean FA burden CUSUM=0.453918, lgbm=0.449926; original native rule; mean burden gate=False"
+subclinical025_K5,realism_subclinical,200,5,lr: positive apparent AUROC optimism,250,0.21390593887296508,0.00528952228885616,holds,
+subclinical025_K5,realism_subclinical,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.0885080953823489,0.008662484727390892,holds,
+subclinical025_K5,realism_subclinical,200,5,calendar exceeds lr reference AUROC,250,0.042584650658157634,0.005326630847413258,holds,
+subclinical025_K5,realism_subclinical,200,5,calendar exceeds lr reference AP,250,0.00033496809431430815,6.825853601071748e-05,holds,
+subclinical025_K5,realism_subclinical,200,5,lr: pooled CV coverage below 95%,250,0.11799999999999997,0.023692813205492536,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+subclinical025_K5,realism_subclinical,200,5,lgbm: positive apparent AUROC optimism,250,0.39610914072426884,0.0033635272245118044,holds,
+subclinical025_K5,realism_subclinical,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2810358971061769,0.006075323767716197,holds,
+subclinical025_K5,realism_subclinical,200,5,calendar exceeds lgbm reference AUROC,250,0.07999849670913076,0.005704574539364294,holds,
+subclinical025_K5,realism_subclinical,200,5,calendar exceeds lgbm reference AP,250,0.001209604484098213,5.9363588523129285e-05,holds,
+subclinical025_K5,realism_subclinical,200,5,lgbm: pooled CV coverage below 95%,250,0.13399999999999995,0.024555812994222555,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+subclinical025_K5,realism_subclinical,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.06895739736638265,0.006444759744059819,holds,"mean FA burden CUSUM=0.502653, lr=0.532370; original native rule; mean burden gate=True"
+subclinical025_K5,realism_subclinical,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.0890844306738962,0.007469929563117478,holds,"mean FA burden CUSUM=0.502653, hybrid=0.469162; original native rule; mean burden gate=True"
+subclinical025_K5,realism_subclinical,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.11319287374128582,0.0034034147400279413,holds,"mean FA burden CUSUM=0.502653, lgbm=0.562126; original native rule; mean burden gate=True"
+subclinical025_K20,realism_subclinical,200,20,lr: positive apparent AUROC optimism,250,0.0906413516880348,0.0029433580401629876,holds,
+subclinical025_K20,realism_subclinical,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.033576553427039246,0.004240558362945703,holds,
+subclinical025_K20,realism_subclinical,200,20,calendar exceeds lr reference AUROC,250,0.028690688080384524,0.0014090628241529408,holds,
+subclinical025_K20,realism_subclinical,200,20,calendar exceeds lr reference AP,250,-0.0010237383057683214,0.0001730339741182863,reverses,
+subclinical025_K20,realism_subclinical,200,20,lr: pooled CV coverage below 95%,250,0.041999999999999954,0.01831627537942964,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+subclinical025_K20,realism_subclinical,200,20,lgbm: positive apparent AUROC optimism,250,0.29891974360105983,0.0021905922270953958,holds,
+subclinical025_K20,realism_subclinical,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.235809222655036,0.0035351985861903057,holds,
+subclinical025_K20,realism_subclinical,200,20,calendar exceeds lgbm reference AUROC,250,0.057850268253287866,0.0020643416728618373,holds,
+subclinical025_K20,realism_subclinical,200,20,calendar exceeds lgbm reference AP,250,0.0025014552096521334,0.0001652732905849649,holds,
+subclinical025_K20,realism_subclinical,200,20,lgbm: pooled CV coverage below 95%,250,0.11799999999999997,0.023692813205492536,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+subclinical025_K20,realism_subclinical,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.042192,0.0036781980183514277,not assessed,"mean FA burden CUSUM=0.471246, lr=0.520654; original native rule; mean burden gate=False"
+subclinical025_K20,realism_subclinical,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.054418666666666664,0.0060560584563537495,not assessed,"mean FA burden CUSUM=0.471246, hybrid=0.560566; original native rule; mean burden gate=False"
+subclinical025_K20,realism_subclinical,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.08522133333333334,0.003395789653894065,not assessed,"mean FA burden CUSUM=0.471246, lgbm=0.448159; original native rule; mean burden gate=False"
+easy_K5,bracket_easy,200,5,lr: positive apparent AUROC optimism,250,0.0713889717477774,0.003600852875032555,holds,
+easy_K5,bracket_easy,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.0034942018398581303,0.005033708780379663,within 2 MCSE,
+easy_K5,bracket_easy,200,5,calendar exceeds lr reference AUROC,250,-0.1601274099234374,0.006171849720290273,reverses,
+easy_K5,bracket_easy,200,5,calendar exceeds lr reference AP,250,-0.16344287695005777,0.002042919078937757,reverses,
+easy_K5,bracket_easy,200,5,lr: pooled CV coverage below 95%,250,0.07799999999999997,0.02117208133633653,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+easy_K5,bracket_easy,200,5,lgbm: positive apparent AUROC optimism,250,0.18835047374500735,0.0014706706960291593,holds,
+easy_K5,bracket_easy,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.1119578651940243,0.004034498986067556,holds,
+easy_K5,bracket_easy,200,5,calendar exceeds lgbm reference AUROC,250,-0.12803893346438316,0.00635886573173905,reverses,
+easy_K5,bracket_easy,200,5,calendar exceeds lgbm reference AP,250,-0.10053788409951588,0.0025619301454339045,reverses,
+easy_K5,bracket_easy,200,5,lgbm: pooled CV coverage below 95%,250,0.06199999999999996,0.019985536939171485,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+easy_K5,bracket_easy,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.003408210689388072,0.0032181993904976183,not assessed,"mean FA burden CUSUM=0.415924, lr=0.483809; original native rule; mean burden gate=False"
+easy_K5,bracket_easy,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.0201425251742835,0.004312814639970595,not assessed,"mean FA burden CUSUM=0.415924, hybrid=0.515821; original native rule; mean burden gate=False"
+easy_K5,bracket_easy,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.10418590240123934,0.008222123653174837,not assessed,"mean FA burden CUSUM=0.415924, lgbm=0.483936; original native rule; mean burden gate=False"
+easy_K10,bracket_easy,200,10,lr: positive apparent AUROC optimism,250,0.042427710160404204,0.0030870764487398333,holds,
+easy_K10,bracket_easy,200,10,lr: CV reduces absolute AUROC error vs apparent,250,0.0010486898101441664,0.003395996174185008,within 2 MCSE,
+easy_K10,bracket_easy,200,10,calendar exceeds lr reference AUROC,250,-0.15453934973538663,0.0038816816770227513,reverses,
+easy_K10,bracket_easy,200,10,calendar exceeds lr reference AP,250,-0.2451578399349009,0.0016349588739190766,reverses,
+easy_K10,bracket_easy,200,10,lr: pooled CV coverage below 95%,250,0.08199999999999998,0.021450980824038166,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+easy_K10,bracket_easy,200,10,lgbm: positive apparent AUROC optimism,250,0.15481288952828118,0.001168678386526356,holds,
+easy_K10,bracket_easy,200,10,lgbm: CV reduces absolute AUROC error vs apparent,250,0.09300774470334101,0.0033987413592775715,holds,
+easy_K10,bracket_easy,200,10,calendar exceeds lgbm reference AUROC,250,-0.13472099672293902,0.003786932437075553,reverses,
+easy_K10,bracket_easy,200,10,calendar exceeds lgbm reference AP,250,-0.20363230496525517,0.0024076862326290046,reverses,
+easy_K10,bracket_easy,200,10,lgbm: pooled CV coverage below 95%,250,0.06599999999999998,0.020293429803083823,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+easy_K10,bracket_easy,200,10,CUSUM exceeds lr reference sensitivity (native),250,-0.008917333333333355,0.002135384984001098,not assessed,"mean FA burden CUSUM=0.407994, lr=0.493990; original native rule; mean burden gate=False"
+easy_K10,bracket_easy,200,10,CUSUM exceeds hybrid reference sensitivity (native),250,0.0031333333333333248,0.0025248282510809514,not assessed,"mean FA burden CUSUM=0.407994, hybrid=0.485211; original native rule; mean burden gate=False"
+easy_K10,bracket_easy,200,10,CUSUM exceeds lgbm reference sensitivity (native),250,0.044005333333333334,0.005135495282841691,not assessed,"mean FA burden CUSUM=0.407994, lgbm=0.449038; original native rule; mean burden gate=False"
+easy_K20,bracket_easy,200,20,lr: positive apparent AUROC optimism,250,0.031821562859084766,0.0021599635346004342,holds,
+easy_K20,bracket_easy,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.006223024643561525,0.0019695963686681326,holds,
+easy_K20,bracket_easy,200,20,calendar exceeds lr reference AUROC,250,-0.14990845192984145,0.0003714413595038946,reverses,
+easy_K20,bracket_easy,200,20,calendar exceeds lr reference AP,250,-0.3577549173845996,0.0009791478179462286,reverses,
+easy_K20,bracket_easy,200,20,lr: pooled CV coverage below 95%,250,0.04599999999999996,0.018668961419477187,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+easy_K20,bracket_easy,200,20,lgbm: positive apparent AUROC optimism,250,0.12590180061687334,0.0009176584211814629,holds,
+easy_K20,bracket_easy,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.08604668516023352,0.0022083904672012067,holds,
+easy_K20,bracket_easy,200,20,calendar exceeds lgbm reference AUROC,250,-0.13954828825436516,0.000639691263667616,reverses,
+easy_K20,bracket_easy,200,20,calendar exceeds lgbm reference AP,250,-0.3396309000535705,0.0015372519442649714,reverses,
+easy_K20,bracket_easy,200,20,lgbm: pooled CV coverage below 95%,250,0.06199999999999996,0.019985536939171485,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+easy_K20,bracket_easy,200,20,CUSUM exceeds lr reference sensitivity (native),250,-0.04719466666666666,0.0017152619568288686,not assessed,"mean FA burden CUSUM=0.292072, lr=0.391839; original native rule; mean burden gate=False"
+easy_K20,bracket_easy,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,-0.03327199999999999,0.0019390201806696538,not assessed,"mean FA burden CUSUM=0.292072, hybrid=0.400492; original native rule; mean burden gate=False"
+easy_K20,bracket_easy,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,-0.024658666666666655,0.0033340753808586356,not assessed,"mean FA burden CUSUM=0.292072, lgbm=0.379574; original native rule; mean burden gate=False"
+easy_K40,bracket_easy,200,40,lr: positive apparent AUROC optimism,250,0.019899778006938002,0.0016525988158750254,holds,
+easy_K40,bracket_easy,200,40,lr: CV reduces absolute AUROC error vs apparent,250,0.005110804139826234,0.0012519075386396284,holds,
+easy_K40,bracket_easy,200,40,calendar exceeds lr reference AUROC,250,-0.16771895207932944,0.0002657870344083808,reverses,
+easy_K40,bracket_easy,200,40,calendar exceeds lr reference AP,250,-0.43443905337104577,0.0005574425739628045,reverses,
+easy_K40,bracket_easy,200,40,lr: pooled CV coverage below 95%,250,0.03399999999999996,0.017578738526776348,within 2 MCSE,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+easy_K40,bracket_easy,200,40,lgbm: positive apparent AUROC optimism,250,0.09154330751045613,0.0009188445255514302,holds,
+easy_K40,bracket_easy,200,40,lgbm: CV reduces absolute AUROC error vs apparent,250,0.06624463003008532,0.0016871418525592089,holds,
+easy_K40,bracket_easy,200,40,calendar exceeds lgbm reference AUROC,250,-0.16402068028845582,0.0004812216588007575,reverses,
+easy_K40,bracket_easy,200,40,calendar exceeds lgbm reference AP,250,-0.4297360935505502,0.0008280909018683168,reverses,
+easy_K40,bracket_easy,200,40,lgbm: pooled CV coverage below 95%,250,0.049999999999999954,0.01901172751573434,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+easy_K40,bracket_easy,200,40,CUSUM exceeds lr reference sensitivity (native),250,-0.1259413333333333,0.001961430988698568,not assessed,"mean FA burden CUSUM=0.163367, lr=0.262403; original native rule; mean burden gate=False"
+easy_K40,bracket_easy,200,40,CUSUM exceeds hybrid reference sensitivity (native),250,-0.10957599999999994,0.0019754420441938465,not assessed,"mean FA burden CUSUM=0.163367, hybrid=0.244520; original native rule; mean burden gate=False"
+easy_K40,bracket_easy,200,40,CUSUM exceeds lgbm reference sensitivity (native),250,-0.11438133333333331,0.0030166637647445114,not assessed,"mean FA burden CUSUM=0.163367, lgbm=0.247954; original native rule; mean burden gate=False"
+hard_K5,bracket_hard,200,5,lr: positive apparent AUROC optimism,250,0.24842918596600128,0.005057755435018164,holds,
+hard_K5,bracket_hard,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.11798182066383776,0.00863426186330171,holds,
+hard_K5,bracket_hard,200,5,calendar exceeds lr reference AUROC,250,0.07606822988937287,0.00519862013728407,holds,
+hard_K5,bracket_hard,200,5,calendar exceeds lr reference AP,250,0.0011678233852476095,5.036706981839093e-05,holds,
+hard_K5,bracket_hard,200,5,lr: pooled CV coverage below 95%,250,0.18199999999999997,0.026750070374865206,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+hard_K5,bracket_hard,200,5,lgbm: positive apparent AUROC optimism,250,0.4118306093569685,0.003403591136727516,holds,
+hard_K5,bracket_hard,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.30211704647532794,0.005983871120324614,holds,
+hard_K5,bracket_hard,200,5,calendar exceeds lgbm reference AUROC,250,0.09655738263669313,0.005573656114406645,holds,
+hard_K5,bracket_hard,200,5,calendar exceeds lgbm reference AP,250,0.0015199440250134178,5.3580059337129704e-05,holds,
+hard_K5,bracket_hard,200,5,lgbm: pooled CV coverage below 95%,250,0.09399999999999997,0.022249407735450245,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+hard_K5,bracket_hard,200,5,CUSUM exceeds lr reference sensitivity (native),250,-0.010212238574748258,0.0016227692718182593,reverses,"mean FA burden CUSUM=0.508026, lr=0.534235; original native rule; mean burden gate=True"
+hard_K5,bracket_hard,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,-0.010438419829589466,0.001935656578491453,reverses,"mean FA burden CUSUM=0.508026, hybrid=0.534672; original native rule; mean burden gate=True"
+hard_K5,bracket_hard,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,-0.004988381099922541,0.0011749939477928067,not assessed,"mean FA burden CUSUM=0.508026, lgbm=0.597120; original native rule; mean burden gate=False"
+hard_K10,bracket_hard,200,10,lr: positive apparent AUROC optimism,250,0.1705061773099787,0.004009357634837619,holds,
+hard_K10,bracket_hard,200,10,lr: CV reduces absolute AUROC error vs apparent,250,0.07997077908769129,0.006821937939784849,holds,
+hard_K10,bracket_hard,200,10,calendar exceeds lr reference AUROC,250,0.06983014423869667,0.003628705635993571,holds,
+hard_K10,bracket_hard,200,10,calendar exceeds lr reference AP,250,0.002056179622832656,7.574363526783131e-05,holds,
+hard_K10,bracket_hard,200,10,lr: pooled CV coverage below 95%,250,0.10199999999999995,0.022752024491765464,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+hard_K10,bracket_hard,200,10,lgbm: positive apparent AUROC optimism,250,0.37876771489107275,0.0029896025903965594,holds,
+hard_K10,bracket_hard,200,10,lgbm: CV reduces absolute AUROC error vs apparent,250,0.28706597700394604,0.005094877856396765,holds,
+hard_K10,bracket_hard,200,10,calendar exceeds lgbm reference AUROC,250,0.09359800912634467,0.0040591879509921614,holds,
+hard_K10,bracket_hard,200,10,calendar exceeds lgbm reference AP,250,0.0028526410395390894,8.460499793477508e-05,holds,
+hard_K10,bracket_hard,200,10,lgbm: pooled CV coverage below 95%,250,0.12599999999999997,0.024133497525457123,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+hard_K10,bracket_hard,200,10,CUSUM exceeds lr reference sensitivity (native),250,-0.01733066666666666,0.0011704802722929007,reverses,"mean FA burden CUSUM=0.500224, lr=0.549788; original native rule; mean burden gate=True"
+hard_K10,bracket_hard,200,10,CUSUM exceeds hybrid reference sensitivity (native),250,-0.017847999999999996,0.0014683646104368627,reverses,"mean FA burden CUSUM=0.500224, hybrid=0.541953; original native rule; mean burden gate=True"
+hard_K10,bracket_hard,200,10,CUSUM exceeds lgbm reference sensitivity (native),250,-0.00624533333333333,0.0009144548718380206,reverses,"mean FA burden CUSUM=0.500224, lgbm=0.523355; original native rule; mean burden gate=True"
+hard_K20,bracket_hard,200,20,lr: positive apparent AUROC optimism,250,0.11859665856005816,0.0027770890777116656,holds,
+hard_K20,bracket_hard,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.05962863829926494,0.004465801698052316,holds,
+hard_K20,bracket_hard,200,20,calendar exceeds lr reference AUROC,250,0.056923664565745456,0.0015791678142154718,holds,
+hard_K20,bracket_hard,200,20,calendar exceeds lr reference AP,250,0.0033856552021403253,9.870177378996116e-05,holds,
+hard_K20,bracket_hard,200,20,lr: pooled CV coverage below 95%,250,0.041999999999999954,0.018316275379429644,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+hard_K20,bracket_hard,200,20,lgbm: positive apparent AUROC optimism,250,0.3161643303445369,0.0023658513898731294,holds,
+hard_K20,bracket_hard,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.25732808632603005,0.0037806049596227566,holds,
+hard_K20,bracket_hard,200,20,calendar exceeds lgbm reference AUROC,250,0.07429535741160365,0.0022388781707552326,holds,
+hard_K20,bracket_hard,200,20,calendar exceeds lgbm reference AP,250,0.004665661491323906,0.00012702664857700482,holds,
+hard_K20,bracket_hard,200,20,lgbm: pooled CV coverage below 95%,250,0.07799999999999996,0.02117208133633653,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+hard_K20,bracket_hard,200,20,CUSUM exceeds lr reference sensitivity (native),250,-0.023634666666666675,0.001068692600823913,not assessed,"mean FA burden CUSUM=0.527847, lr=0.514744; original native rule; mean burden gate=False"
+hard_K20,bracket_hard,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,-0.02817066666666668,0.0015494320843538094,not assessed,"mean FA burden CUSUM=0.527847, hybrid=0.551999; original native rule; mean burden gate=False"
+hard_K20,bracket_hard,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,-0.012634666666666674,0.0009411166153631701,not assessed,"mean FA burden CUSUM=0.527847, lgbm=0.496198; original native rule; mean burden gate=False"
+hard_K40,bracket_hard,200,40,lr: positive apparent AUROC optimism,250,0.07516494707674573,0.0021198098983456893,holds,
+hard_K40,bracket_hard,200,40,lr: CV reduces absolute AUROC error vs apparent,250,0.03208685023984335,0.003367713562125472,holds,
+hard_K40,bracket_hard,200,40,calendar exceeds lr reference AUROC,250,0.034610075994697426,0.0010434265177548384,holds,
+hard_K40,bracket_hard,200,40,calendar exceeds lr reference AP,250,0.002788550271495288,0.00014397290228008577,holds,
+hard_K40,bracket_hard,200,40,lr: pooled CV coverage below 95%,250,0.07799999999999997,0.02117208133633653,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+hard_K40,bracket_hard,200,40,lgbm: positive apparent AUROC optimism,250,0.24387841007196334,0.0016592398661241558,holds,
+hard_K40,bracket_hard,200,40,lgbm: CV reduces absolute AUROC error vs apparent,250,0.19933865367673126,0.0030017705468417437,holds,
+hard_K40,bracket_hard,200,40,calendar exceeds lgbm reference AUROC,250,0.04626319142808734,0.0014029326409685716,holds,
+hard_K40,bracket_hard,200,40,calendar exceeds lgbm reference AP,250,0.005675088772445643,0.00017912660664056758,holds,
+hard_K40,bracket_hard,200,40,lgbm: pooled CV coverage below 95%,250,0.11399999999999998,0.02346526100207671,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+hard_K40,bracket_hard,200,40,CUSUM exceeds lr reference sensitivity (native),250,-0.018552,0.0007921236725026245,not assessed,"mean FA burden CUSUM=0.489407, lr=0.497506; original native rule; mean burden gate=False"
+hard_K40,bracket_hard,200,40,CUSUM exceeds hybrid reference sensitivity (native),250,-0.023282666666666663,0.00107896377479007,not assessed,"mean FA burden CUSUM=0.489407, hybrid=0.537756; original native rule; mean burden gate=False"
+hard_K40,bracket_hard,200,40,CUSUM exceeds lgbm reference sensitivity (native),250,-0.010445333333333333,0.0008357365892351163,not assessed,"mean FA burden CUSUM=0.489407, lgbm=0.464226; original native rule; mean burden gate=False"
+nullsignal_K5,control_null_signal,200,5,lr: positive apparent AUROC optimism,250,0.21960371496239883,0.005380473221058485,holds,
+nullsignal_K5,control_null_signal,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.09432449566951238,0.00882267753792775,holds,
+nullsignal_K5,control_null_signal,200,5,calendar exceeds lr reference AUROC,250,0.04912327177637608,0.005193864811087309,holds,
+nullsignal_K5,control_null_signal,200,5,calendar exceeds lr reference AP,250,0.0007872390268370286,5.581817380802547e-05,holds,
+nullsignal_K5,control_null_signal,200,5,lr: pooled CV coverage below 95%,250,0.11399999999999998,0.023465261002076715,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+nullsignal_K5,control_null_signal,200,5,lgbm: positive apparent AUROC optimism,250,0.4031067177427749,0.003421373407877208,holds,
+nullsignal_K5,control_null_signal,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2862804249524306,0.005959167335857133,holds,
+nullsignal_K5,control_null_signal,200,5,calendar exceeds lgbm reference AUROC,250,0.08691612147281794,0.005682946119317946,holds,
+nullsignal_K5,control_null_signal,200,5,calendar exceeds lgbm reference AP,250,0.0013835741219847078,5.5054585438789533e-05,holds,
+nullsignal_K5,control_null_signal,200,5,lgbm: pooled CV coverage below 95%,250,0.14599999999999996,0.025156857313255922,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+nullsignal_K5,control_null_signal,200,5,CUSUM exceeds lr reference sensitivity (native),250,-0.09022773044151819,0.005191940356731972,reverses,"mean FA burden CUSUM=0.509046, lr=0.539062; original native rule; mean burden gate=True"
+nullsignal_K5,control_null_signal,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,-0.07196281951975211,0.006323800911731652,reverses,"mean FA burden CUSUM=0.509046, hybrid=0.474955; original native rule; mean burden gate=True"
+nullsignal_K5,control_null_signal,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,-0.06364988381099922,0.0022285100600579317,reverses,"mean FA burden CUSUM=0.509046, lgbm=0.552989; original native rule; mean burden gate=True"
+nullsignal_K20,control_null_signal,200,20,lr: positive apparent AUROC optimism,250,0.09351260398250455,0.0029318204767269764,holds,
+nullsignal_K20,control_null_signal,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.03577296506792147,0.004431264237265031,holds,
+nullsignal_K20,control_null_signal,200,20,calendar exceeds lr reference AUROC,250,0.03333637379393847,0.0014282823882763398,holds,
+nullsignal_K20,control_null_signal,200,20,calendar exceeds lr reference AP,250,0.001154530217367885,0.00012659717293145924,holds,
+nullsignal_K20,control_null_signal,200,20,lr: pooled CV coverage below 95%,250,0.049999999999999954,0.01901172751573434,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+nullsignal_K20,control_null_signal,200,20,lgbm: positive apparent AUROC optimism,250,0.3068948033396149,0.002240303699392136,holds,
+nullsignal_K20,control_null_signal,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.24311234834395568,0.0034554398332749003,holds,
+nullsignal_K20,control_null_signal,200,20,calendar exceeds lgbm reference AUROC,250,0.06528211592689968,0.0021160298622846215,holds,
+nullsignal_K20,control_null_signal,200,20,calendar exceeds lgbm reference AP,250,0.0038545178820742175,0.00014147417281474414,holds,
+nullsignal_K20,control_null_signal,200,20,lgbm: pooled CV coverage below 95%,250,0.10199999999999997,0.022752024491765464,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+nullsignal_K20,control_null_signal,200,20,CUSUM exceeds lr reference sensitivity (native),250,-0.093792,0.002785473459499174,reverses,"mean FA burden CUSUM=0.499790, lr=0.535969; original native rule; mean burden gate=True"
+nullsignal_K20,control_null_signal,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,-0.086512,0.004720160446225106,reverses,"mean FA burden CUSUM=0.499790, hybrid=0.542318; original native rule; mean burden gate=True"
+nullsignal_K20,control_null_signal,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,-0.057589333333333353,0.0017492934987465099,reverses,"mean FA burden CUSUM=0.499790, lgbm=0.452569; original native rule; mean burden gate=True"

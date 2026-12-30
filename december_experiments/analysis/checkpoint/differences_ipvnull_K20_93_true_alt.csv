@@ -1,0 +1,4 @@
+scenario,rep,horizon,method,strategy,metric,true_alt_old,true_alt_new
+ipvnull_K20,93,30,calendar,split,slope,1.8454473897675967,1.8454473900564252
+ipvnull_K20,93,30,calendar,split,citl,0.12252964300583417,0.12252964306100056
+ipvnull_K20,93,30,hybrid,split,auroc,0.6245330200722554,0.6245330211163583

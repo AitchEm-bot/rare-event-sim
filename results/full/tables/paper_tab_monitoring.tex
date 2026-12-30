@@ -1,0 +1,36 @@
+\begin{tableorg}[htbp]
+\centering\scriptsize
+\caption{Monitoring at a matched alarm burden (thresholds calibrated without labels to 0.5 episodes per patient-year on development data; core grid). Test: final method on the independent test cohort. Sensitivity is the share of events with any alarmed draw in the prodrome-locked \emph{true} window $[E-L_i-7,E-1]$ or the \emph{study} window $[E-30,E-1]$. Burden and false alarms count alarm episodes; alarmed draws count every draw above threshold, so a long run of alarms is one episode but many draws. Apparent and CV columns are internal estimates of study-window sensitivity. Lead: median over replicates of the median lead time (days). The RCV rule uses its fixed clinical threshold, so its burden is not matched. MCSE of the mean sensitivities $\leq 0.007$, of burden and false alarms $\leq 0.02$.}\label{tab:monitoring}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}clrrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{Test, per patient-year} & \multicolumn{2}{c}{Test sensitivity} & \multicolumn{2}{c}{Internal sensitivity} & \multicolumn{2}{c}{Test lead (d)} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+$K$ & Method & Burden & False alarms & Alarmed draws & True win. & Study win. & Apparent & CV & True win. & Study win. \\
+\midrule
+\multirow{5}{*}{5} & LR & 0.52 & 0.52 & 1.31 & 0.21 & 0.22 & 0.48 & 0.14 & 9 & 12 \\
+ & LightGBM & 0.56 & 0.56 & 1.14 & 0.15 & 0.17 & 0.91 & 0.14 & 11 & 15 \\
+ & Hybrid & 0.53 & 0.53 & 1.22 & 0.20 & 0.21 & 0.39 & 0.15 & 10 & 14 \\
+ & CUSUM & 0.51 & 0.50 & 0.51 & 0.32 & 0.33 & 0.33 & 0.33 & 4 & 4 \\
+ & RCV rule & 0.10 & 0.10 & 0.13 & 0.08 & 0.08 & 0.08 & 0.08 & 3 & 3 \\
+\midrule
+\multirow{5}{*}{10} & LR & 0.57 & 0.56 & 1.34 & 0.23 & 0.25 & 0.37 & 0.17 & 8 & 11 \\
+ & LightGBM & 0.48 & 0.48 & 0.96 & 0.15 & 0.17 & 0.81 & 0.15 & 9 & 12 \\
+ & Hybrid & 0.55 & 0.54 & 1.18 & 0.20 & 0.22 & 0.31 & 0.16 & 10 & 13 \\
+ & CUSUM & 0.50 & 0.48 & 0.50 & 0.31 & 0.32 & 0.31 & 0.31 & 4 & 4 \\
+ & RCV rule & 0.11 & 0.10 & 0.14 & 0.08 & 0.08 & 0.08 & 0.08 & 4 & 4 \\
+\midrule
+\multirow{5}{*}{20} & LR & 0.57 & 0.55 & 1.24 & 0.24 & 0.26 & 0.32 & 0.21 & 8 & 10 \\
+ & LightGBM & 0.46 & 0.44 & 0.88 & 0.19 & 0.20 & 0.66 & 0.19 & 7 & 8 \\
+ & Hybrid & 0.58 & 0.56 & 1.17 & 0.22 & 0.24 & 0.28 & 0.19 & 8 & 11 \\
+ & CUSUM & 0.49 & 0.46 & 0.49 & 0.30 & 0.31 & 0.30 & 0.31 & 4 & 4 \\
+ & RCV rule & 0.11 & 0.10 & 0.13 & 0.08 & 0.08 & 0.08 & 0.08 & 4 & 4 \\
+\midrule
+\multirow{5}{*}{40} & LR & 0.53 & 0.48 & 1.06 & 0.25 & 0.26 & 0.28 & 0.22 & 7 & 8 \\
+ & LightGBM & 0.45 & 0.40 & 0.82 & 0.24 & 0.25 & 0.50 & 0.22 & 6 & 7 \\
+ & Hybrid & 0.53 & 0.48 & 0.98 & 0.23 & 0.24 & 0.26 & 0.20 & 7 & 9 \\
+ & CUSUM & 0.51 & 0.43 & 0.51 & 0.31 & 0.32 & 0.29 & 0.29 & 5 & 5 \\
+ & RCV rule & 0.13 & 0.11 & 0.16 & 0.09 & 0.09 & 0.08 & 0.08 & 3 & 3 \\
+\botrule
+\end{tabular}}
+\end{tableorg}

@@ -1,0 +1,5 @@
+K,P(correct pick),Regret (AUROC),Kendall tau,LGBM vs LR flipped,LR vs Calendar flipped,Most often truly best
+5,0.33 (0.01),0.070,0.23,0.45,0.36,Calendar (0.86)
+10,0.34 (0.02),0.048,0.38,0.39,0.33,Calendar (0.87)
+20,0.36 (0.02),0.021,0.57,0.32,0.36,Calendar (0.73)
+40,0.31 (0.02),0.011,0.62,0.35,0.57,Hybrid (CUSUM+LR) (0.74)

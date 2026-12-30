@@ -1,0 +1,6 @@
+scenario,rep,elapsed_seconds,original_rows,new_rows,missing,exact_diff_value,tolerance_diff_value,exact_diff_true,tolerance_diff_true,exact_diff_true_alt,tolerance_diff_true_alt,exact_diff_ci_lo,tolerance_diff_ci_lo,exact_diff_ci_hi,tolerance_diff_ci_hi
+ipvnull_K20,93,27.718,439,571,0,97,25,85,26,14,3,20,3,18,1
+core_K5,109,49.554,863,1067,0,186,27,150,21,12,3,47,6,41,6
+core_K5,523,47.499,863,1067,0,183,33,147,34,10,0,42,3,40,6
+N400_K20,242,47.493,439,571,0,96,30,85,34,14,3,17,1,16,3
+ipvnull_K5,229,26.806,439,571,0,79,4,49,0,15,2,20,0,18,0

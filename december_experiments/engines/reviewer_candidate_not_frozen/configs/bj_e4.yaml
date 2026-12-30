@@ -1,0 +1,8 @@
+defaults:
+  n_sim: 10
+  horizons: [14, 30, 60]
+scenarios:
+  - {name: bj_e4_K5, block: fixed_grid, overrides: {cohort: {n_events: 5}, analysis: {landmark_end: 305}}}
+  - {name: bj_e4_K10, block: fixed_grid, overrides: {cohort: {n_events: 10}, analysis: {landmark_end: 305}}}
+  - {name: bj_e4_K20, block: fixed_grid, overrides: {cohort: {n_events: 20}, analysis: {landmark_end: 305}}}
+  - {name: bj_e4_K40, block: fixed_grid, overrides: {cohort: {n_events: 40}, analysis: {landmark_end: 305}}}

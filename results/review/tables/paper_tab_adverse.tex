@@ -1,0 +1,48 @@
+\begin{tableorg}[htbp]
+\centering\scriptsize
+\caption{Monitoring under conditions that are harder for CUSUM, and under other event-time distributions (post hoc; $N=200$; 250 replicates per scenario, core 500--1{,}000). Sensitivity in the prodrome-locked window at 0.5 alarm episodes per patient-year. LR: the landmark prediction model of the main analysis. Best detector: the 14-day-label detector (of six) with the highest mean sensitivity in that scenario, chosen after the fact; prodrome label: the best of six detectors trained on the simulated prodrome. Difference: CUSUM minus the best 14-day detector, paired by replicate (MCSE), under each method's own episode rules and under the 30-day refractory rule (best detector re-chosen).}\label{tab:adverse}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrrlrrr@{}}
+\toprule
+ & & & & \multicolumn{2}{c}{Detectors} & \multicolumn{2}{c}{CUSUM minus best 14-day detector} \\
+\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Scenario & $K$ & CUSUM & LR & Best, 14-day label & Prodrome label & Own rules & 30-day refractory \\
+\midrule
+\multirow{3}{*}{Core (stable baseline)} & 5 & 0.32 & 0.21 & 0.29 (LR) & 0.29 & $+0.03$ (0.005) & $+0.04$ (0.005) \\
+ & 20 & 0.30 & 0.24 & 0.34 (LR) & 0.34 & $-0.04$ (0.003) & $-0.04$ (0.002) \\
+ & 40 & 0.31 & 0.25 & 0.36 (LR, no time) & 0.36 & $-0.05$ (0.001) & $-0.04$ (0.001) \\
+\midrule
+\multirow{3}{*}{Autocorrelated noise} & 5 & 0.23 & 0.21 & 0.30 (LR, no time) & 0.28 & $-0.07$ (0.009) & $-0.05$ (0.010) \\
+ & 20 & 0.22 & 0.26 & 0.36 (Hybrid) & 0.37 & $-0.14$ (0.004) & $-0.13$ (0.004) \\
+ & 40 & 0.22 & 0.26 & 0.36 (LR) & 0.36 & $-0.14$ (0.002) & $-0.14$ (0.002) \\
+\midrule
+\multirow{3}{*}{Heavy-tailed noise} & 5 & 0.28 & 0.19 & 0.25 (LR) & 0.25 & $+0.03$ (0.010) & $+0.04$ (0.010) \\
+ & 20 & 0.27 & 0.24 & 0.32 (LR) & 0.33 & $-0.05$ (0.005) & $-0.05$ (0.005) \\
+ & 40 & 0.26 & 0.24 & 0.34 (LightGBM) & 0.34 & $-0.08$ (0.003) & $-0.06$ (0.002) \\
+\midrule
+\multirow{3}{*}{Recovering graft} & 5 & 0.31 & 0.19 & 0.25 (Hybrid) & 0.25 & $+0.06$ (0.009) & $+0.06$ (0.009) \\
+ & 20 & 0.32 & 0.22 & 0.32 (Hybrid, no time) & 0.33 & $-0.01$ (0.004) & $-0.00$ (0.004) \\
+ & 40 & 0.31 & 0.22 & 0.34 (Hybrid, no time) & 0.33 & $-0.03$ (0.003) & $-0.02$ (0.003) \\
+\midrule
+\multirow{3}{*}{Faster drift} & 5 & 0.17 & 0.19 & 0.25 (LR) & 0.26 & $-0.08$ (0.010) & $-0.07$ (0.010) \\
+ & 20 & 0.17 & 0.22 & 0.31 (LR, no time) & 0.31 & $-0.14$ (0.004) & $-0.14$ (0.005) \\
+ & 40 & 0.16 & 0.23 & 0.34 (Hybrid) & 0.34 & $-0.17$ (0.003) & $-0.16$ (0.003) \\
+\midrule
+\multirow{3}{*}{Creatinine-triggered diagnosis} & 5 & 0.70 & 0.46 & 0.69 (LR) & 0.69 & $+0.01$ (0.007) & $+0.02$ (0.006) \\
+ & 20 & 0.69 & 0.59 & 0.73 (Hybrid, no time) & 0.72 & $-0.04$ (0.002) & $-0.02$ (0.002) \\
+ & 40 & 0.64 & 0.61 & 0.71 (LightGBM) & 0.70 & $-0.07$ (0.002) & $-0.06$ (0.002) \\
+\midrule
+\multirow{3}{*}{All five together} & 5 & 0.64 & 0.50 & 0.65 (LR) & 0.64 & $-0.01$ (0.009) & $+0.02$ (0.009) \\
+ & 20 & 0.62 & 0.60 & 0.69 (LR, no time) & 0.68 & $-0.06$ (0.002) & $-0.03$ (0.002) \\
+ & 40 & 0.58 & 0.62 & 0.68 (LR, no time) & 0.67 & $-0.10$ (0.002) & $-0.06$ (0.002) \\
+\midrule
+\multirow{3}{*}{Steeper event timing} & 5 & 0.37 & 0.29 & 0.38 (LR) & 0.38 & $-0.01$ (0.010) & $-0.01$ (0.010) \\
+ & 20 & 0.35 & 0.32 & 0.44 (LR) & 0.44 & $-0.09$ (0.003) & $-0.09$ (0.003) \\
+ & 40 & 0.34 & 0.30 & 0.42 (LR) & 0.43 & $-0.09$ (0.002) & $-0.08$ (0.002) \\
+\midrule
+\multirow{3}{*}{Flat event timing} & 5 & 0.23 & 0.10 & 0.16 (Hybrid) & 0.16 & $+0.07$ (0.008) & $+0.09$ (0.008) \\
+ & 20 & 0.23 & 0.13 & 0.24 (Hybrid) & 0.24 & $-0.01$ (0.005) & $+0.00$ (0.005) \\
+ & 40 & 0.23 & 0.12 & 0.24 (Hybrid, no time) & 0.24 & $-0.01$ (0.003) & $+0.00$ (0.003) \\
+\botrule
+\end{tabular}}
+\end{tableorg}

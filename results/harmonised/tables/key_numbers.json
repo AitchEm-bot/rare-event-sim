@@ -1,0 +1,300 @@
+{
+ "core_sens_0.5": {
+  "native": {
+   "lr": [
+    0.207,
+    0.248
+   ],
+   "lgbm": [
+    0.151,
+    0.239
+   ],
+   "hybrid": [
+    0.191,
+    0.235
+   ],
+   "cusum": [
+    0.303,
+    0.321
+   ],
+   "rcv": [
+    0.166,
+    0.187
+   ]
+  },
+  "run": {
+   "lr": [
+    0.207,
+    0.248
+   ],
+   "lgbm": [
+    0.151,
+    0.239
+   ],
+   "hybrid": [
+    0.191,
+    0.235
+   ],
+   "cusum": [
+    0.344,
+    0.37
+   ],
+   "rcv": [
+    0.166,
+    0.187
+   ]
+  },
+  "refr30": {
+   "lr": [
+    0.233,
+    0.271
+   ],
+   "lgbm": [
+    0.164,
+    0.258
+   ],
+   "hybrid": [
+    0.202,
+    0.253
+   ],
+   "cusum": [
+    0.316,
+    0.335
+   ],
+   "rcv": [
+    0.158,
+    0.179
+   ]
+  }
+ },
+ "arms_verdicts_0.5": {
+  "native": {
+   "cusum": 33,
+   "ml": 10,
+   "tie": 3,
+   "n": 46,
+   "ml_wins": [
+    "easy_K10",
+    "easy_K20",
+    "easy_K40",
+    "hard_K10",
+    "hard_K20",
+    "hard_K40",
+    "hard_K5",
+    "nullsignal_K20",
+    "nullsignal_K5",
+    "signal015_K20"
+   ],
+   "ties": [
+    "easy_K5",
+    "prodrome28_K20",
+    "signal015_K5"
+   ]
+  },
+  "run": {
+   "cusum": 39,
+   "ml": 6,
+   "tie": 1,
+   "n": 46,
+   "ml_wins": [
+    "easy_K40",
+    "hard_K10",
+    "hard_K20",
+    "hard_K40",
+    "nullsignal_K20",
+    "nullsignal_K5"
+   ],
+   "ties": [
+    "hard_K5"
+   ]
+  },
+  "refr30": {
+   "cusum": 33,
+   "ml": 9,
+   "tie": 4,
+   "n": 46,
+   "ml_wins": [
+    "easy_K20",
+    "easy_K40",
+    "hard_K10",
+    "hard_K20",
+    "hard_K40",
+    "hard_K5",
+    "nullsignal_K20",
+    "nullsignal_K5",
+    "signal015_K20"
+   ],
+   "ties": [
+    "easy_K10",
+    "easy_K5",
+    "prodrome28_K20",
+    "signal015_K5"
+   ]
+  }
+ },
+ "core_paired_0.5": {
+  "native": [
+   {
+    "scenario": "core_K10",
+    "best_ml": "lr",
+    "diff": 0.0803,
+    "mcse": 0.0048,
+    "verdict": "cusum"
+   },
+   {
+    "scenario": "core_K20",
+    "best_ml": "lr",
+    "diff": 0.0646,
+    "mcse": 0.0035,
+    "verdict": "cusum"
+   },
+   {
+    "scenario": "core_K40",
+    "best_ml": "lr",
+    "diff": 0.0618,
+    "mcse": 0.0031,
+    "verdict": "cusum"
+   },
+   {
+    "scenario": "core_K5",
+    "best_ml": "lr",
+    "diff": 0.1134,
+    "mcse": 0.0039,
+    "verdict": "cusum"
+   }
+  ],
+  "run": [
+   {
+    "scenario": "core_K10",
+    "best_ml": "lr",
+    "diff": 0.1267,
+    "mcse": 0.0048,
+    "verdict": "cusum"
+   },
+   {
+    "scenario": "core_K20",
+    "best_ml": "lr",
+    "diff": 0.1055,
+    "mcse": 0.0035,
+    "verdict": "cusum"
+   },
+   {
+    "scenario": "core_K40",
+    "best_ml": "lr",
+    "diff": 0.1042,
+    "mcse": 0.0031,
+    "verdict": "cusum"
+   },
+   {
+    "scenario": "core_K5",
+    "best_ml": "lr",
+    "diff": 0.1627,
+    "mcse": 0.0038,
+    "verdict": "cusum"
+   }
+  ],
+  "refr30": [
+   {
+    "scenario": "core_K10",
+    "best_ml": "lr",
+    "diff": 0.0683,
+    "mcse": 0.005,
+    "verdict": "cusum"
+   },
+   {
+    "scenario": "core_K20",
+    "best_ml": "lr",
+    "diff": 0.0522,
+    "mcse": 0.0035,
+    "verdict": "cusum"
+   },
+   {
+    "scenario": "core_K40",
+    "best_ml": "lr",
+    "diff": 0.0541,
+    "mcse": 0.0031,
+    "verdict": "cusum"
+   },
+   {
+    "scenario": "core_K5",
+    "best_ml": "lr",
+    "diff": 0.1016,
+    "mcse": 0.004,
+    "verdict": "cusum"
+   }
+  ]
+ },
+ "amoc_core_verdicts": {
+  "native": {
+   "0.1": {
+    "cusum": 3,
+    "tie": 1
+   },
+   "0.25": {
+    "cusum": 4,
+    "tie": 0
+   },
+   "0.5": {
+    "cusum": 4,
+    "tie": 0
+   },
+   "1.0": {
+    "cusum": 4,
+    "tie": 0
+   }
+  },
+  "run": {
+   "0.1": {
+    "cusum": 4
+   },
+   "0.25": {
+    "cusum": 4
+   },
+   "0.5": {
+    "cusum": 4
+   },
+   "1.0": {
+    "cusum": 4
+   }
+  },
+  "refr30": {
+   "0.1": {
+    "cusum": 3,
+    "ml": 1,
+    "tie": 0
+   },
+   "0.25": {
+    "cusum": 4,
+    "ml": 0,
+    "tie": 0
+   },
+   "0.5": {
+    "cusum": 4,
+    "ml": 0,
+    "tie": 0
+   },
+   "1.0": {
+    "cusum": 3,
+    "ml": 0,
+    "tie": 1
+   }
+  }
+ },
+ "core_burden_0.5": {
+  "native": [
+   0.451,
+   0.567
+  ],
+  "run": [
+   0.451,
+   0.567
+  ],
+  "refr30": [
+   0.456,
+   0.569
+  ]
+ },
+ "replicates": 7100,
+ "replicates_total": 7100,
+ "scenarios": 50
+}

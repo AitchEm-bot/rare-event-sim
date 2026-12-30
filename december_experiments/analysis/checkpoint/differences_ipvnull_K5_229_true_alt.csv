@@ -1,0 +1,3 @@
+scenario,rep,horizon,method,strategy,metric,true_alt_old,true_alt_new
+ipvnull_K5,229,30,hybrid,split,auroc,0.5565262113010669,0.5565262061689764
+ipvnull_K5,229,30,hybrid,split,auprc,0.0031003646505847965,0.00310036452724893

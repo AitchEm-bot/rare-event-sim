@@ -1,0 +1,1631 @@
+{
+  "replicates": 250,
+  "pilot_replicates": 50,
+  "configs": [
+    {
+      "seed": 20261004,
+      "cohort": {
+        "n_patients": 400,
+        "n_events": 40
+      },
+      "patients": {
+        "age_mean": 52.0,
+        "age_sd": 13.0,
+        "age_min": 18.0,
+        "age_max": 80.0,
+        "male_fraction": 0.62,
+        "baseline_median": 1.4,
+        "baseline_log_sd": 0.25,
+        "baseline_min": 0.7,
+        "baseline_max": 3.0,
+        "drift_sd_per_year": 0.05,
+        "recovery_median": 0.0,
+        "recovery_log_sd": 0.5,
+        "recovery_tau_days": 30.0
+      },
+      "measurement": {
+        "sigma_w": 0.07,
+        "ar_fraction": 0.0,
+        "ar_tau_days": 30.0,
+        "t_df": 0,
+        "rounding_dp": 2
+      },
+      "schedule": {
+        "frequency": "kdigo",
+        "segments": {
+          "kdigo": [
+            [
+              30,
+              90,
+              7.0
+            ],
+            [
+              91,
+              180,
+              14.0
+            ],
+            [
+              181,
+              365,
+              30.0
+            ]
+          ],
+          "intensive": [
+            [
+              30,
+              90,
+              3.5
+            ],
+            [
+              91,
+              180,
+              7.0
+            ],
+            [
+              181,
+              365,
+              14.0
+            ]
+          ],
+          "sparse": [
+            [
+              30,
+              90,
+              14.0
+            ],
+            [
+              91,
+              180,
+              28.0
+            ],
+            [
+              181,
+              365,
+              60.0
+            ]
+          ]
+        },
+        "jitter_days": 2,
+        "min_spacing_days": 2,
+        "missing_rate": 0.15,
+        "retest": {
+          "enabled": false,
+          "ratio": 1.2,
+          "delay_min": 3,
+          "delay_max": 7
+        }
+      },
+      "tacrolimus": {
+        "draw_prob": 0.7,
+        "targets": [
+          [
+            0,
+            41,
+            9.0
+          ],
+          [
+            42,
+            180,
+            6.5
+          ],
+          [
+            181,
+            400,
+            5.0
+          ]
+        ],
+        "ipv_edges": [
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.5,
+          0.8
+        ],
+        "ipv_probs": [
+          0.141,
+          0.322,
+          0.264,
+          0.186,
+          0.087
+        ],
+        "high_ipv_threshold": 0.3,
+        "high_ipv_rr": 2.4,
+        "rounding_dp": 1
+      },
+      "events": {
+        "window": [
+          60,
+          365
+        ],
+        "timing_scale_days": 100.0,
+        "prodrome_median_days": 14.0,
+        "prodrome_log_sd": 0.3,
+        "prodrome_min_days": 2.0,
+        "rise_median": 0.3,
+        "rise_log_sd": 0.3,
+        "subclinical_fraction": 0.0,
+        "diagnosis": "exogenous",
+        "trigger_ratio": 1.2,
+        "trigger_delay_min": 2,
+        "trigger_delay_max": 7,
+        "protocol_biopsy_day": 90,
+        "protocol_biopsy_fraction": 0.5,
+        "presentation_factor": 2.0
+      },
+      "excursions": {
+        "rate_per_year": 0.4,
+        "magnitude_median": 0.2,
+        "magnitude_log_sd": 0.4,
+        "duration_min": 5,
+        "duration_max": 21
+      },
+      "test_cohort": {
+        "n_patients": 50000,
+        "max_events_kept": 1500,
+        "max_nonevents_kept": 4000
+      },
+      "analysis": {
+        "landmark_start": 56,
+        "landmark_step": 7,
+        "horizons": [
+          30
+        ],
+        "primary_horizon": 30,
+        "baseline_draws": 3,
+        "feature_window": 30,
+        "tac_cv_window": 90,
+        "tac_rel_window": 60,
+        "cusum_k": 1.0,
+        "fa_target_per_year": 0.5,
+        "fa_targets_amoc": [
+          0.1,
+          0.25,
+          0.5,
+          1.0,
+          2.0,
+          4.0
+        ],
+        "study_window_days": 30,
+        "true_window_grace_days": 7,
+        "rcv_ratio": 1.15
+      },
+      "methods": [
+        "calendar",
+        "lr",
+        "lgbm",
+        "cusum",
+        "hybrid",
+        "rcv"
+      ],
+      "validation": {
+        "outer_folds": 5,
+        "inner_folds": 3,
+        "split_test_fraction": 0.3,
+        "repeated_cv": 5,
+        "repeated_cv_methods": [
+          "calendar",
+          "lr",
+          "cusum",
+          "hybrid"
+        ],
+        "bootstrap_B": 100,
+        "bootstrap_methods": [
+          "calendar",
+          "lr"
+        ],
+        "ci_bootstrap_B": 1000,
+        "secondary_horizon_strategies": [
+          "apparent",
+          "split",
+          "cv"
+        ]
+      },
+      "models": {
+        "lr": {
+          "C_grid": [
+            0.01,
+            0.1,
+            1.0,
+            10.0
+          ],
+          "max_iter": 2000
+        },
+        "lgbm": {
+          "grid": [
+            {
+              "num_leaves": 3,
+              "n_estimators": 100
+            },
+            {
+              "num_leaves": 3,
+              "n_estimators": 300
+            },
+            {
+              "num_leaves": 7,
+              "n_estimators": 100
+            },
+            {
+              "num_leaves": 7,
+              "n_estimators": 300
+            }
+          ],
+          "learning_rate": 0.05,
+          "min_child_samples": 20,
+          "subsample": 0.8,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 1.0
+        }
+      },
+      "run": {
+        "n_sim": 250
+      },
+      "scenario": {
+        "name": "e6_core_N400_K40",
+        "block": "e6_fixed10_core",
+        "n_sim": 50,
+        "horizons": [
+          30
+        ]
+      }
+    },
+    {
+      "seed": 20261004,
+      "cohort": {
+        "n_patients": 800,
+        "n_events": 80
+      },
+      "patients": {
+        "age_mean": 52.0,
+        "age_sd": 13.0,
+        "age_min": 18.0,
+        "age_max": 80.0,
+        "male_fraction": 0.62,
+        "baseline_median": 1.4,
+        "baseline_log_sd": 0.25,
+        "baseline_min": 0.7,
+        "baseline_max": 3.0,
+        "drift_sd_per_year": 0.05,
+        "recovery_median": 0.0,
+        "recovery_log_sd": 0.5,
+        "recovery_tau_days": 30.0
+      },
+      "measurement": {
+        "sigma_w": 0.07,
+        "ar_fraction": 0.0,
+        "ar_tau_days": 30.0,
+        "t_df": 0,
+        "rounding_dp": 2
+      },
+      "schedule": {
+        "frequency": "kdigo",
+        "segments": {
+          "kdigo": [
+            [
+              30,
+              90,
+              7.0
+            ],
+            [
+              91,
+              180,
+              14.0
+            ],
+            [
+              181,
+              365,
+              30.0
+            ]
+          ],
+          "intensive": [
+            [
+              30,
+              90,
+              3.5
+            ],
+            [
+              91,
+              180,
+              7.0
+            ],
+            [
+              181,
+              365,
+              14.0
+            ]
+          ],
+          "sparse": [
+            [
+              30,
+              90,
+              14.0
+            ],
+            [
+              91,
+              180,
+              28.0
+            ],
+            [
+              181,
+              365,
+              60.0
+            ]
+          ]
+        },
+        "jitter_days": 2,
+        "min_spacing_days": 2,
+        "missing_rate": 0.15,
+        "retest": {
+          "enabled": false,
+          "ratio": 1.2,
+          "delay_min": 3,
+          "delay_max": 7
+        }
+      },
+      "tacrolimus": {
+        "draw_prob": 0.7,
+        "targets": [
+          [
+            0,
+            41,
+            9.0
+          ],
+          [
+            42,
+            180,
+            6.5
+          ],
+          [
+            181,
+            400,
+            5.0
+          ]
+        ],
+        "ipv_edges": [
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.5,
+          0.8
+        ],
+        "ipv_probs": [
+          0.141,
+          0.322,
+          0.264,
+          0.186,
+          0.087
+        ],
+        "high_ipv_threshold": 0.3,
+        "high_ipv_rr": 2.4,
+        "rounding_dp": 1
+      },
+      "events": {
+        "window": [
+          60,
+          365
+        ],
+        "timing_scale_days": 100.0,
+        "prodrome_median_days": 14.0,
+        "prodrome_log_sd": 0.3,
+        "prodrome_min_days": 2.0,
+        "rise_median": 0.3,
+        "rise_log_sd": 0.3,
+        "subclinical_fraction": 0.0,
+        "diagnosis": "exogenous",
+        "trigger_ratio": 1.2,
+        "trigger_delay_min": 2,
+        "trigger_delay_max": 7,
+        "protocol_biopsy_day": 90,
+        "protocol_biopsy_fraction": 0.5,
+        "presentation_factor": 2.0
+      },
+      "excursions": {
+        "rate_per_year": 0.4,
+        "magnitude_median": 0.2,
+        "magnitude_log_sd": 0.4,
+        "duration_min": 5,
+        "duration_max": 21
+      },
+      "test_cohort": {
+        "n_patients": 50000,
+        "max_events_kept": 1500,
+        "max_nonevents_kept": 4000
+      },
+      "analysis": {
+        "landmark_start": 56,
+        "landmark_step": 7,
+        "horizons": [
+          30
+        ],
+        "primary_horizon": 30,
+        "baseline_draws": 3,
+        "feature_window": 30,
+        "tac_cv_window": 90,
+        "tac_rel_window": 60,
+        "cusum_k": 1.0,
+        "fa_target_per_year": 0.5,
+        "fa_targets_amoc": [
+          0.1,
+          0.25,
+          0.5,
+          1.0,
+          2.0,
+          4.0
+        ],
+        "study_window_days": 30,
+        "true_window_grace_days": 7,
+        "rcv_ratio": 1.15
+      },
+      "methods": [
+        "calendar",
+        "lr",
+        "lgbm",
+        "cusum",
+        "hybrid",
+        "rcv"
+      ],
+      "validation": {
+        "outer_folds": 5,
+        "inner_folds": 3,
+        "split_test_fraction": 0.3,
+        "repeated_cv": 5,
+        "repeated_cv_methods": [
+          "calendar",
+          "lr",
+          "cusum",
+          "hybrid"
+        ],
+        "bootstrap_B": 100,
+        "bootstrap_methods": [
+          "calendar",
+          "lr"
+        ],
+        "ci_bootstrap_B": 1000,
+        "secondary_horizon_strategies": [
+          "apparent",
+          "split",
+          "cv"
+        ]
+      },
+      "models": {
+        "lr": {
+          "C_grid": [
+            0.01,
+            0.1,
+            1.0,
+            10.0
+          ],
+          "max_iter": 2000
+        },
+        "lgbm": {
+          "grid": [
+            {
+              "num_leaves": 3,
+              "n_estimators": 100
+            },
+            {
+              "num_leaves": 3,
+              "n_estimators": 300
+            },
+            {
+              "num_leaves": 7,
+              "n_estimators": 100
+            },
+            {
+              "num_leaves": 7,
+              "n_estimators": 300
+            }
+          ],
+          "learning_rate": 0.05,
+          "min_child_samples": 20,
+          "subsample": 0.8,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 1.0
+        }
+      },
+      "run": {
+        "n_sim": 250
+      },
+      "scenario": {
+        "name": "e6_core_N800_K80",
+        "block": "e6_fixed10_core",
+        "n_sim": 50,
+        "horizons": [
+          30
+        ]
+      }
+    },
+    {
+      "seed": 20261004,
+      "cohort": {
+        "n_patients": 1600,
+        "n_events": 160
+      },
+      "patients": {
+        "age_mean": 52.0,
+        "age_sd": 13.0,
+        "age_min": 18.0,
+        "age_max": 80.0,
+        "male_fraction": 0.62,
+        "baseline_median": 1.4,
+        "baseline_log_sd": 0.25,
+        "baseline_min": 0.7,
+        "baseline_max": 3.0,
+        "drift_sd_per_year": 0.05,
+        "recovery_median": 0.0,
+        "recovery_log_sd": 0.5,
+        "recovery_tau_days": 30.0
+      },
+      "measurement": {
+        "sigma_w": 0.07,
+        "ar_fraction": 0.0,
+        "ar_tau_days": 30.0,
+        "t_df": 0,
+        "rounding_dp": 2
+      },
+      "schedule": {
+        "frequency": "kdigo",
+        "segments": {
+          "kdigo": [
+            [
+              30,
+              90,
+              7.0
+            ],
+            [
+              91,
+              180,
+              14.0
+            ],
+            [
+              181,
+              365,
+              30.0
+            ]
+          ],
+          "intensive": [
+            [
+              30,
+              90,
+              3.5
+            ],
+            [
+              91,
+              180,
+              7.0
+            ],
+            [
+              181,
+              365,
+              14.0
+            ]
+          ],
+          "sparse": [
+            [
+              30,
+              90,
+              14.0
+            ],
+            [
+              91,
+              180,
+              28.0
+            ],
+            [
+              181,
+              365,
+              60.0
+            ]
+          ]
+        },
+        "jitter_days": 2,
+        "min_spacing_days": 2,
+        "missing_rate": 0.15,
+        "retest": {
+          "enabled": false,
+          "ratio": 1.2,
+          "delay_min": 3,
+          "delay_max": 7
+        }
+      },
+      "tacrolimus": {
+        "draw_prob": 0.7,
+        "targets": [
+          [
+            0,
+            41,
+            9.0
+          ],
+          [
+            42,
+            180,
+            6.5
+          ],
+          [
+            181,
+            400,
+            5.0
+          ]
+        ],
+        "ipv_edges": [
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.5,
+          0.8
+        ],
+        "ipv_probs": [
+          0.141,
+          0.322,
+          0.264,
+          0.186,
+          0.087
+        ],
+        "high_ipv_threshold": 0.3,
+        "high_ipv_rr": 2.4,
+        "rounding_dp": 1
+      },
+      "events": {
+        "window": [
+          60,
+          365
+        ],
+        "timing_scale_days": 100.0,
+        "prodrome_median_days": 14.0,
+        "prodrome_log_sd": 0.3,
+        "prodrome_min_days": 2.0,
+        "rise_median": 0.3,
+        "rise_log_sd": 0.3,
+        "subclinical_fraction": 0.0,
+        "diagnosis": "exogenous",
+        "trigger_ratio": 1.2,
+        "trigger_delay_min": 2,
+        "trigger_delay_max": 7,
+        "protocol_biopsy_day": 90,
+        "protocol_biopsy_fraction": 0.5,
+        "presentation_factor": 2.0
+      },
+      "excursions": {
+        "rate_per_year": 0.4,
+        "magnitude_median": 0.2,
+        "magnitude_log_sd": 0.4,
+        "duration_min": 5,
+        "duration_max": 21
+      },
+      "test_cohort": {
+        "n_patients": 50000,
+        "max_events_kept": 1500,
+        "max_nonevents_kept": 4000
+      },
+      "analysis": {
+        "landmark_start": 56,
+        "landmark_step": 7,
+        "horizons": [
+          30
+        ],
+        "primary_horizon": 30,
+        "baseline_draws": 3,
+        "feature_window": 30,
+        "tac_cv_window": 90,
+        "tac_rel_window": 60,
+        "cusum_k": 1.0,
+        "fa_target_per_year": 0.5,
+        "fa_targets_amoc": [
+          0.1,
+          0.25,
+          0.5,
+          1.0,
+          2.0,
+          4.0
+        ],
+        "study_window_days": 30,
+        "true_window_grace_days": 7,
+        "rcv_ratio": 1.15
+      },
+      "methods": [
+        "calendar",
+        "lr",
+        "lgbm",
+        "cusum",
+        "hybrid",
+        "rcv"
+      ],
+      "validation": {
+        "outer_folds": 5,
+        "inner_folds": 3,
+        "split_test_fraction": 0.3,
+        "repeated_cv": 5,
+        "repeated_cv_methods": [
+          "calendar",
+          "lr",
+          "cusum",
+          "hybrid"
+        ],
+        "bootstrap_B": 100,
+        "bootstrap_methods": [
+          "calendar",
+          "lr"
+        ],
+        "ci_bootstrap_B": 1000,
+        "secondary_horizon_strategies": [
+          "apparent",
+          "split",
+          "cv"
+        ]
+      },
+      "models": {
+        "lr": {
+          "C_grid": [
+            0.01,
+            0.1,
+            1.0,
+            10.0
+          ],
+          "max_iter": 2000
+        },
+        "lgbm": {
+          "grid": [
+            {
+              "num_leaves": 3,
+              "n_estimators": 100
+            },
+            {
+              "num_leaves": 3,
+              "n_estimators": 300
+            },
+            {
+              "num_leaves": 7,
+              "n_estimators": 100
+            },
+            {
+              "num_leaves": 7,
+              "n_estimators": 300
+            }
+          ],
+          "learning_rate": 0.05,
+          "min_child_samples": 20,
+          "subsample": 0.8,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 1.0
+        }
+      },
+      "run": {
+        "n_sim": 250
+      },
+      "scenario": {
+        "name": "e6_core_N1600_K160",
+        "block": "e6_fixed10_core",
+        "n_sim": 50,
+        "horizons": [
+          30
+        ]
+      }
+    },
+    {
+      "seed": 20261004,
+      "cohort": {
+        "n_patients": 400,
+        "n_events": 40
+      },
+      "patients": {
+        "age_mean": 52.0,
+        "age_sd": 13.0,
+        "age_min": 18.0,
+        "age_max": 80.0,
+        "male_fraction": 0.62,
+        "baseline_median": 1.4,
+        "baseline_log_sd": 0.25,
+        "baseline_min": 0.7,
+        "baseline_max": 3.0,
+        "drift_sd_per_year": 0.05,
+        "recovery_median": 0.0,
+        "recovery_log_sd": 0.5,
+        "recovery_tau_days": 30.0
+      },
+      "measurement": {
+        "sigma_w": 0.07,
+        "ar_fraction": 0.0,
+        "ar_tau_days": 30.0,
+        "t_df": 0,
+        "rounding_dp": 2
+      },
+      "schedule": {
+        "frequency": "kdigo",
+        "segments": {
+          "kdigo": [
+            [
+              30,
+              90,
+              7.0
+            ],
+            [
+              91,
+              180,
+              14.0
+            ],
+            [
+              181,
+              365,
+              30.0
+            ]
+          ],
+          "intensive": [
+            [
+              30,
+              90,
+              3.5
+            ],
+            [
+              91,
+              180,
+              7.0
+            ],
+            [
+              181,
+              365,
+              14.0
+            ]
+          ],
+          "sparse": [
+            [
+              30,
+              90,
+              14.0
+            ],
+            [
+              91,
+              180,
+              28.0
+            ],
+            [
+              181,
+              365,
+              60.0
+            ]
+          ]
+        },
+        "jitter_days": 2,
+        "min_spacing_days": 2,
+        "missing_rate": 0.15,
+        "retest": {
+          "enabled": false,
+          "ratio": 1.2,
+          "delay_min": 3,
+          "delay_max": 7
+        }
+      },
+      "tacrolimus": {
+        "draw_prob": 0.7,
+        "targets": [
+          [
+            0,
+            41,
+            9.0
+          ],
+          [
+            42,
+            180,
+            6.5
+          ],
+          [
+            181,
+            400,
+            5.0
+          ]
+        ],
+        "ipv_edges": [
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.5,
+          0.8
+        ],
+        "ipv_probs": [
+          0.141,
+          0.322,
+          0.264,
+          0.186,
+          0.087
+        ],
+        "high_ipv_threshold": 0.3,
+        "high_ipv_rr": 2.4,
+        "rounding_dp": 1
+      },
+      "events": {
+        "window": [
+          60,
+          365
+        ],
+        "timing_scale_days": 100.0,
+        "prodrome_median_days": 14.0,
+        "prodrome_log_sd": 0.3,
+        "prodrome_min_days": 2.0,
+        "rise_median": 0.3,
+        "rise_log_sd": 0.3,
+        "subclinical_fraction": 1.0,
+        "diagnosis": "exogenous",
+        "trigger_ratio": 1.2,
+        "trigger_delay_min": 2,
+        "trigger_delay_max": 7,
+        "protocol_biopsy_day": 90,
+        "protocol_biopsy_fraction": 0.5,
+        "presentation_factor": 2.0
+      },
+      "excursions": {
+        "rate_per_year": 0.4,
+        "magnitude_median": 0.2,
+        "magnitude_log_sd": 0.4,
+        "duration_min": 5,
+        "duration_max": 21
+      },
+      "test_cohort": {
+        "n_patients": 50000,
+        "max_events_kept": 1500,
+        "max_nonevents_kept": 4000
+      },
+      "analysis": {
+        "landmark_start": 56,
+        "landmark_step": 7,
+        "horizons": [
+          30
+        ],
+        "primary_horizon": 30,
+        "baseline_draws": 3,
+        "feature_window": 30,
+        "tac_cv_window": 90,
+        "tac_rel_window": 60,
+        "cusum_k": 1.0,
+        "fa_target_per_year": 0.5,
+        "fa_targets_amoc": [
+          0.1,
+          0.25,
+          0.5,
+          1.0,
+          2.0,
+          4.0
+        ],
+        "study_window_days": 30,
+        "true_window_grace_days": 7,
+        "rcv_ratio": 1.15
+      },
+      "methods": [
+        "calendar",
+        "lr",
+        "lgbm",
+        "cusum",
+        "hybrid",
+        "rcv"
+      ],
+      "validation": {
+        "outer_folds": 5,
+        "inner_folds": 3,
+        "split_test_fraction": 0.3,
+        "repeated_cv": 5,
+        "repeated_cv_methods": [
+          "calendar",
+          "lr",
+          "cusum",
+          "hybrid"
+        ],
+        "bootstrap_B": 100,
+        "bootstrap_methods": [
+          "calendar",
+          "lr"
+        ],
+        "ci_bootstrap_B": 1000,
+        "secondary_horizon_strategies": [
+          "apparent",
+          "split",
+          "cv"
+        ]
+      },
+      "models": {
+        "lr": {
+          "C_grid": [
+            0.01,
+            0.1,
+            1.0,
+            10.0
+          ],
+          "max_iter": 2000
+        },
+        "lgbm": {
+          "grid": [
+            {
+              "num_leaves": 3,
+              "n_estimators": 100
+            },
+            {
+              "num_leaves": 3,
+              "n_estimators": 300
+            },
+            {
+              "num_leaves": 7,
+              "n_estimators": 100
+            },
+            {
+              "num_leaves": 7,
+              "n_estimators": 300
+            }
+          ],
+          "learning_rate": 0.05,
+          "min_child_samples": 20,
+          "subsample": 0.8,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 1.0
+        }
+      },
+      "run": {
+        "n_sim": 250
+      },
+      "scenario": {
+        "name": "e6_null_N400_K40",
+        "block": "e6_fixed10_null",
+        "n_sim": 50,
+        "horizons": [
+          30
+        ]
+      }
+    },
+    {
+      "seed": 20261004,
+      "cohort": {
+        "n_patients": 800,
+        "n_events": 80
+      },
+      "patients": {
+        "age_mean": 52.0,
+        "age_sd": 13.0,
+        "age_min": 18.0,
+        "age_max": 80.0,
+        "male_fraction": 0.62,
+        "baseline_median": 1.4,
+        "baseline_log_sd": 0.25,
+        "baseline_min": 0.7,
+        "baseline_max": 3.0,
+        "drift_sd_per_year": 0.05,
+        "recovery_median": 0.0,
+        "recovery_log_sd": 0.5,
+        "recovery_tau_days": 30.0
+      },
+      "measurement": {
+        "sigma_w": 0.07,
+        "ar_fraction": 0.0,
+        "ar_tau_days": 30.0,
+        "t_df": 0,
+        "rounding_dp": 2
+      },
+      "schedule": {
+        "frequency": "kdigo",
+        "segments": {
+          "kdigo": [
+            [
+              30,
+              90,
+              7.0
+            ],
+            [
+              91,
+              180,
+              14.0
+            ],
+            [
+              181,
+              365,
+              30.0
+            ]
+          ],
+          "intensive": [
+            [
+              30,
+              90,
+              3.5
+            ],
+            [
+              91,
+              180,
+              7.0
+            ],
+            [
+              181,
+              365,
+              14.0
+            ]
+          ],
+          "sparse": [
+            [
+              30,
+              90,
+              14.0
+            ],
+            [
+              91,
+              180,
+              28.0
+            ],
+            [
+              181,
+              365,
+              60.0
+            ]
+          ]
+        },
+        "jitter_days": 2,
+        "min_spacing_days": 2,
+        "missing_rate": 0.15,
+        "retest": {
+          "enabled": false,
+          "ratio": 1.2,
+          "delay_min": 3,
+          "delay_max": 7
+        }
+      },
+      "tacrolimus": {
+        "draw_prob": 0.7,
+        "targets": [
+          [
+            0,
+            41,
+            9.0
+          ],
+          [
+            42,
+            180,
+            6.5
+          ],
+          [
+            181,
+            400,
+            5.0
+          ]
+        ],
+        "ipv_edges": [
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.5,
+          0.8
+        ],
+        "ipv_probs": [
+          0.141,
+          0.322,
+          0.264,
+          0.186,
+          0.087
+        ],
+        "high_ipv_threshold": 0.3,
+        "high_ipv_rr": 2.4,
+        "rounding_dp": 1
+      },
+      "events": {
+        "window": [
+          60,
+          365
+        ],
+        "timing_scale_days": 100.0,
+        "prodrome_median_days": 14.0,
+        "prodrome_log_sd": 0.3,
+        "prodrome_min_days": 2.0,
+        "rise_median": 0.3,
+        "rise_log_sd": 0.3,
+        "subclinical_fraction": 1.0,
+        "diagnosis": "exogenous",
+        "trigger_ratio": 1.2,
+        "trigger_delay_min": 2,
+        "trigger_delay_max": 7,
+        "protocol_biopsy_day": 90,
+        "protocol_biopsy_fraction": 0.5,
+        "presentation_factor": 2.0
+      },
+      "excursions": {
+        "rate_per_year": 0.4,
+        "magnitude_median": 0.2,
+        "magnitude_log_sd": 0.4,
+        "duration_min": 5,
+        "duration_max": 21
+      },
+      "test_cohort": {
+        "n_patients": 50000,
+        "max_events_kept": 1500,
+        "max_nonevents_kept": 4000
+      },
+      "analysis": {
+        "landmark_start": 56,
+        "landmark_step": 7,
+        "horizons": [
+          30
+        ],
+        "primary_horizon": 30,
+        "baseline_draws": 3,
+        "feature_window": 30,
+        "tac_cv_window": 90,
+        "tac_rel_window": 60,
+        "cusum_k": 1.0,
+        "fa_target_per_year": 0.5,
+        "fa_targets_amoc": [
+          0.1,
+          0.25,
+          0.5,
+          1.0,
+          2.0,
+          4.0
+        ],
+        "study_window_days": 30,
+        "true_window_grace_days": 7,
+        "rcv_ratio": 1.15
+      },
+      "methods": [
+        "calendar",
+        "lr",
+        "lgbm",
+        "cusum",
+        "hybrid",
+        "rcv"
+      ],
+      "validation": {
+        "outer_folds": 5,
+        "inner_folds": 3,
+        "split_test_fraction": 0.3,
+        "repeated_cv": 5,
+        "repeated_cv_methods": [
+          "calendar",
+          "lr",
+          "cusum",
+          "hybrid"
+        ],
+        "bootstrap_B": 100,
+        "bootstrap_methods": [
+          "calendar",
+          "lr"
+        ],
+        "ci_bootstrap_B": 1000,
+        "secondary_horizon_strategies": [
+          "apparent",
+          "split",
+          "cv"
+        ]
+      },
+      "models": {
+        "lr": {
+          "C_grid": [
+            0.01,
+            0.1,
+            1.0,
+            10.0
+          ],
+          "max_iter": 2000
+        },
+        "lgbm": {
+          "grid": [
+            {
+              "num_leaves": 3,
+              "n_estimators": 100
+            },
+            {
+              "num_leaves": 3,
+              "n_estimators": 300
+            },
+            {
+              "num_leaves": 7,
+              "n_estimators": 100
+            },
+            {
+              "num_leaves": 7,
+              "n_estimators": 300
+            }
+          ],
+          "learning_rate": 0.05,
+          "min_child_samples": 20,
+          "subsample": 0.8,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 1.0
+        }
+      },
+      "run": {
+        "n_sim": 250
+      },
+      "scenario": {
+        "name": "e6_null_N800_K80",
+        "block": "e6_fixed10_null",
+        "n_sim": 50,
+        "horizons": [
+          30
+        ]
+      }
+    },
+    {
+      "seed": 20261004,
+      "cohort": {
+        "n_patients": 1600,
+        "n_events": 160
+      },
+      "patients": {
+        "age_mean": 52.0,
+        "age_sd": 13.0,
+        "age_min": 18.0,
+        "age_max": 80.0,
+        "male_fraction": 0.62,
+        "baseline_median": 1.4,
+        "baseline_log_sd": 0.25,
+        "baseline_min": 0.7,
+        "baseline_max": 3.0,
+        "drift_sd_per_year": 0.05,
+        "recovery_median": 0.0,
+        "recovery_log_sd": 0.5,
+        "recovery_tau_days": 30.0
+      },
+      "measurement": {
+        "sigma_w": 0.07,
+        "ar_fraction": 0.0,
+        "ar_tau_days": 30.0,
+        "t_df": 0,
+        "rounding_dp": 2
+      },
+      "schedule": {
+        "frequency": "kdigo",
+        "segments": {
+          "kdigo": [
+            [
+              30,
+              90,
+              7.0
+            ],
+            [
+              91,
+              180,
+              14.0
+            ],
+            [
+              181,
+              365,
+              30.0
+            ]
+          ],
+          "intensive": [
+            [
+              30,
+              90,
+              3.5
+            ],
+            [
+              91,
+              180,
+              7.0
+            ],
+            [
+              181,
+              365,
+              14.0
+            ]
+          ],
+          "sparse": [
+            [
+              30,
+              90,
+              14.0
+            ],
+            [
+              91,
+              180,
+              28.0
+            ],
+            [
+              181,
+              365,
+              60.0
+            ]
+          ]
+        },
+        "jitter_days": 2,
+        "min_spacing_days": 2,
+        "missing_rate": 0.15,
+        "retest": {
+          "enabled": false,
+          "ratio": 1.2,
+          "delay_min": 3,
+          "delay_max": 7
+        }
+      },
+      "tacrolimus": {
+        "draw_prob": 0.7,
+        "targets": [
+          [
+            0,
+            41,
+            9.0
+          ],
+          [
+            42,
+            180,
+            6.5
+          ],
+          [
+            181,
+            400,
+            5.0
+          ]
+        ],
+        "ipv_edges": [
+          0.05,
+          0.1,
+          0.2,
+          0.3,
+          0.5,
+          0.8
+        ],
+        "ipv_probs": [
+          0.141,
+          0.322,
+          0.264,
+          0.186,
+          0.087
+        ],
+        "high_ipv_threshold": 0.3,
+        "high_ipv_rr": 2.4,
+        "rounding_dp": 1
+      },
+      "events": {
+        "window": [
+          60,
+          365
+        ],
+        "timing_scale_days": 100.0,
+        "prodrome_median_days": 14.0,
+        "prodrome_log_sd": 0.3,
+        "prodrome_min_days": 2.0,
+        "rise_median": 0.3,
+        "rise_log_sd": 0.3,
+        "subclinical_fraction": 1.0,
+        "diagnosis": "exogenous",
+        "trigger_ratio": 1.2,
+        "trigger_delay_min": 2,
+        "trigger_delay_max": 7,
+        "protocol_biopsy_day": 90,
+        "protocol_biopsy_fraction": 0.5,
+        "presentation_factor": 2.0
+      },
+      "excursions": {
+        "rate_per_year": 0.4,
+        "magnitude_median": 0.2,
+        "magnitude_log_sd": 0.4,
+        "duration_min": 5,
+        "duration_max": 21
+      },
+      "test_cohort": {
+        "n_patients": 50000,
+        "max_events_kept": 1500,
+        "max_nonevents_kept": 4000
+      },
+      "analysis": {
+        "landmark_start": 56,
+        "landmark_step": 7,
+        "horizons": [
+          30
+        ],
+        "primary_horizon": 30,
+        "baseline_draws": 3,
+        "feature_window": 30,
+        "tac_cv_window": 90,
+        "tac_rel_window": 60,
+        "cusum_k": 1.0,
+        "fa_target_per_year": 0.5,
+        "fa_targets_amoc": [
+          0.1,
+          0.25,
+          0.5,
+          1.0,
+          2.0,
+          4.0
+        ],
+        "study_window_days": 30,
+        "true_window_grace_days": 7,
+        "rcv_ratio": 1.15
+      },
+      "methods": [
+        "calendar",
+        "lr",
+        "lgbm",
+        "cusum",
+        "hybrid",
+        "rcv"
+      ],
+      "validation": {
+        "outer_folds": 5,
+        "inner_folds": 3,
+        "split_test_fraction": 0.3,
+        "repeated_cv": 5,
+        "repeated_cv_methods": [
+          "calendar",
+          "lr",
+          "cusum",
+          "hybrid"
+        ],
+        "bootstrap_B": 100,
+        "bootstrap_methods": [
+          "calendar",
+          "lr"
+        ],
+        "ci_bootstrap_B": 1000,
+        "secondary_horizon_strategies": [
+          "apparent",
+          "split",
+          "cv"
+        ]
+      },
+      "models": {
+        "lr": {
+          "C_grid": [
+            0.01,
+            0.1,
+            1.0,
+            10.0
+          ],
+          "max_iter": 2000
+        },
+        "lgbm": {
+          "grid": [
+            {
+              "num_leaves": 3,
+              "n_estimators": 100
+            },
+            {
+              "num_leaves": 3,
+              "n_estimators": 300
+            },
+            {
+              "num_leaves": 7,
+              "n_estimators": 100
+            },
+            {
+              "num_leaves": 7,
+              "n_estimators": 300
+            }
+          ],
+          "learning_rate": 0.05,
+          "min_child_samples": 20,
+          "subsample": 0.8,
+          "colsample_bytree": 0.8,
+          "reg_lambda": 1.0
+        }
+      },
+      "run": {
+        "n_sim": 250
+      },
+      "scenario": {
+        "name": "e6_null_N1600_K160",
+        "block": "e6_fixed10_null",
+        "n_sim": 50,
+        "horizons": [
+          30
+        ]
+      }
+    }
+  ],
+  "pilot_spec_sha256": "d39f0418d331e7a655becb01d8f9e61de6b01c90b8d2baf87c7097d3db592ec6",
+  "source_sha256": {
+    "scripts/run_e6.py": "46090bd9e90edde5cd68db7c2480f25539823f67c8d3bd9c1fa35b94bbf751a6",
+    "src/restest/__init__.py": "e4256759868cabc0bff529993496f07087e3636042c2c622aa59e84c0fe4a05a",
+    "src/restest/config.py": "0cf2ecac39255e5cf037eef79a23a236f5b325bb07ba80a968dfe99ac412d1ba",
+    "src/restest/cusum.py": "e70ad62fcc2b614598f1435afec046314e7723a5c2067b888e8ff417392a4a0a",
+    "src/restest/data.py": "d1943b98c909922f5d207fa3ed6b711db4b4ee8d2617e7d0acb91373655277ab",
+    "src/restest/detectors.py": "da0bc12d4e5c96f9be09512715472ac57ca65ff42760982b1da56f26caa30dd9",
+    "src/restest/e5_calibration.py": "f5234fb0db3264688c09f4833a85fb1b7a5e033ae617fd5744f84d6ce9ceede1",
+    "src/restest/e5_full.py": "beb53a170a1ff8fec14f4c73e939b78bfe30842b800d800175abf727915239d2",
+    "src/restest/evaluation.py": "600cd637b68bb4678c3acd49d430d264e6515d929e104043dfc50756fbf520c1",
+    "src/restest/features.py": "75f832abf12a2e088571dc9a61724dba92d28f7024c97a00283e4b97e85145a4",
+    "src/restest/generator.py": "59fd21a81389196aad8d2f8812b5d08242b943a995016224bf5c5ad0aa7294cd",
+    "src/restest/grid.py": "4e728f4ec227a944f0cc8274667c8ee5f8c286bfc8f3ded499e9f2448ea77816",
+    "src/restest/methods.py": "49ec6d5f1e81a5b8a398ab8898544132a8bd91ded382d8abf50b7d07a099722c",
+    "src/restest/metrics.py": "3180210bd32f3c4ece07e4bb244f9145b7e409b69c02ce3e63970277fb56dba9",
+    "src/restest/models.py": "17ff65a02819ef7b02e5889809ff9c657f58a810132798dfa05ff23b4791c06b",
+    "src/restest/monitoring.py": "1ac70e7d7c4afddf74b64f5fe25a48cd92d6f05fbba856e3974d206c5a49d3fb",
+    "src/restest/paired_e5.py": "82584df7965ec678cd2ddb95a9ce0132371cefcdaaef171e9f2017e0752d91f2",
+    "src/restest/report.py": "8ed88d23eb089319c59a7ca3d53ca52b4b83d1adad7c763977047fd54505f42c",
+    "src/restest/runner.py": "d67c68f62da32b4d3ff02bf9dbea651aab423ce71a3a92e0276edaa9275ccb7a",
+    "scripts/run_e6_full.py": "738fcc93df88c3e072e0109c27929977d180a8e674cb8044bd26a73c033fffdd"
+  }
+}

@@ -1,0 +1,8 @@
+*.parquet binary
+*.joblib  binary
+*.pdf     binary
+*.png     binary
+*.zip     binary
+
+december_experiments/** -text
+paper/biometrical_journal/** -text

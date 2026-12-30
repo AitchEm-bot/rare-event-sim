@@ -1,0 +1,25 @@
+item,source_script,source_data
+Table 1 parameters,manual / notes/PARAMETERS.md,configs/base.yaml + cited sources
+Table 2 tab_core_auroc,scripts/paper_assets.py,results/full/raw + summary_estimates.csv
+Table 3 tab_monitoring,scripts/paper_assets.py,results/full/raw + summary_truth.csv
+Table 4 tab_rules,scripts/revision2_assets.py,results/review/raw + results/harmonised/raw
+Table 5 recommendations,manual + scripts/text_numbers.py + other results,initial_number_ledger.csv + paper references
+B1 scenario counts,configs/grid.yaml + configs/grid_review.yaml,raw replicate inventory
+B2 tab_fidelity,scripts/paper_assets.py,results/full/scenario_meta
+B3 tab_utility,scripts/utility_checks.py + scripts/paper_assets.py,results/utility/utility.json
+B4 deviations,manual,notes/DECISIONS.md
+tab_coverage,scripts/paper_assets.py,results/full/raw
+tab_misleading,scripts/misleading_claims.py,results/full/raw
+tab_ranking,scripts/paper_assets.py,results/full/raw
+tab_monuncert,scripts/revision2_assets.py,results/full/raw
+tab_accuracy,scripts/paper_assets.py,results/full/raw
+tab_harmonised,scripts/harmonised_report.py,results/harmonised/raw
+tab_detectors,scripts/review_report.py + scripts/review_assets.py,results/review/raw
+tab_adverse,scripts/review_report.py + scripts/review_assets.py,results/review/raw
+tab_tsauroc,scripts/review_report.py + scripts/review_assets.py,results/review/raw
+tab_timing,scripts/review_report.py + scripts/review_assets.py,results/review/raw
+tab_core_auprc,scripts/paper_assets.py,results/full/raw
+appendix_arms,scripts/paper_assets.py,results/full/raw
+fig_examples,scripts/fig_examples.py,synthetic example patients
+fig_optimism_auroc / fig_seed_variance / fig_amoc,scripts/make_report.py + scripts/paper_assets.py,results/full/raw
+fig_arms / fig_horizon / fig_optimism_slope / fig_optimism_auprc / fig_coverage / fig_ranking / fig_monitoring,scripts/make_report.py + scripts/paper_assets.py,results/full/raw

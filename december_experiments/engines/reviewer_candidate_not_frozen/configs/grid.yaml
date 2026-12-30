@@ -1,0 +1,75 @@
+# Full grid: 50 scenarios, 14,000 replicates (PLAN.md §2.5; + negative control D11; core K5 n_sim 1000 D12).
+# Each scenario = base.yaml + overrides. n_sim / horizons default below.
+defaults:
+  n_sim: 250
+  horizons: [30]
+
+scenarios:
+  # ---------------- core grid (N = 200), three horizons, n_sim 500 ----------------
+  - {name: core_K5,  block: core, n_sim: 1000, horizons: [14, 30, 60], overrides: {cohort: {n_events: 5}}}   # pre-specified rule: pilot SD > 0.12 at K = 5 (DECISIONS D12)
+  - {name: core_K10, block: core, n_sim: 500, horizons: [14, 30, 60], overrides: {cohort: {n_events: 10}}}
+  - {name: core_K20, block: core, n_sim: 500, horizons: [14, 30, 60], overrides: {cohort: {n_events: 20}}}
+  - {name: core_K40, block: core, n_sim: 500, horizons: [14, 30, 60], overrides: {cohort: {n_events: 40}}}
+
+  # ---------------- one-at-a-time arms at K = 5 and 20 ----------------
+  - {name: prodrome7_K5,   block: oat_prodrome, overrides: {cohort: {n_events: 5},  events: {prodrome_median_days: 7.0}}}
+  - {name: prodrome7_K20,  block: oat_prodrome, overrides: {cohort: {n_events: 20}, events: {prodrome_median_days: 7.0}}}
+  - {name: prodrome28_K5,  block: oat_prodrome, overrides: {cohort: {n_events: 5},  events: {prodrome_median_days: 28.0}}}
+  - {name: prodrome28_K20, block: oat_prodrome, overrides: {cohort: {n_events: 20}, events: {prodrome_median_days: 28.0}}}
+
+  - {name: signal015_K5,  block: oat_signal, overrides: {cohort: {n_events: 5},  events: {rise_median: 0.15}}}
+  - {name: signal015_K20, block: oat_signal, overrides: {cohort: {n_events: 20}, events: {rise_median: 0.15}}}
+  - {name: signal050_K5,  block: oat_signal, overrides: {cohort: {n_events: 5},  events: {rise_median: 0.50}}}
+  - {name: signal050_K20, block: oat_signal, overrides: {cohort: {n_events: 20}, events: {rise_median: 0.50}}}
+
+  - {name: noise005_K5,  block: oat_noise, overrides: {cohort: {n_events: 5},  measurement: {sigma_w: 0.05}}}
+  - {name: noise005_K20, block: oat_noise, overrides: {cohort: {n_events: 20}, measurement: {sigma_w: 0.05}}}
+  - {name: noise010_K5,  block: oat_noise, overrides: {cohort: {n_events: 5},  measurement: {sigma_w: 0.10}}}
+  - {name: noise010_K20, block: oat_noise, overrides: {cohort: {n_events: 20}, measurement: {sigma_w: 0.10}}}
+
+  - {name: missing000_K5,  block: oat_missing, overrides: {cohort: {n_events: 5},  schedule: {missing_rate: 0.0}}}
+  - {name: missing000_K20, block: oat_missing, overrides: {cohort: {n_events: 20}, schedule: {missing_rate: 0.0}}}
+  - {name: missing030_K5,  block: oat_missing, overrides: {cohort: {n_events: 5},  schedule: {missing_rate: 0.30}}}
+  - {name: missing030_K20, block: oat_missing, overrides: {cohort: {n_events: 20}, schedule: {missing_rate: 0.30}}}
+
+  - {name: freqsparse_K5,     block: oat_frequency, overrides: {cohort: {n_events: 5},  schedule: {frequency: sparse}}}
+  - {name: freqsparse_K20,    block: oat_frequency, overrides: {cohort: {n_events: 20}, schedule: {frequency: sparse}}}
+  - {name: freqintensive_K5,  block: oat_frequency, overrides: {cohort: {n_events: 5},  schedule: {frequency: intensive}}}
+  - {name: freqintensive_K20, block: oat_frequency, overrides: {cohort: {n_events: 20}, schedule: {frequency: intensive}}}
+
+  # ---------------- cohort-size arm ----------------
+  # (a) fixed events K = 10 (prevalence varies)
+  - {name: N100_K10,  block: n_fixed_events, overrides: {cohort: {n_patients: 100,  n_events: 10}}}
+  - {name: N400_K10,  block: n_fixed_events, overrides: {cohort: {n_patients: 400,  n_events: 10}}}
+  - {name: N1000_K10, block: n_fixed_events, overrides: {cohort: {n_patients: 1000, n_events: 10}}}
+  # (b) fixed prevalence 5%
+  - {name: N100_K5,   block: n_fixed_prevalence, overrides: {cohort: {n_patients: 100,  n_events: 5}}}
+  - {name: N400_K20,  block: n_fixed_prevalence, overrides: {cohort: {n_patients: 400,  n_events: 20}}}
+  - {name: N1000_K50, block: n_fixed_prevalence, overrides: {cohort: {n_patients: 1000, n_events: 50}}}
+
+  # ---------------- realism arms at K = 5 and 20 ----------------
+  - {name: ipvnull_K5,  block: realism_ipv, overrides: {cohort: {n_events: 5},  tacrolimus: {high_ipv_rr: 1.0}}}
+  - {name: ipvnull_K20, block: realism_ipv, overrides: {cohort: {n_events: 20}, tacrolimus: {high_ipv_rr: 1.0}}}
+  - {name: excursion02_K5,  block: realism_excursion, overrides: {cohort: {n_events: 5},  excursions: {rate_per_year: 0.2}}}
+  - {name: excursion02_K20, block: realism_excursion, overrides: {cohort: {n_events: 20}, excursions: {rate_per_year: 0.2}}}
+  - {name: excursion08_K5,  block: realism_excursion, overrides: {cohort: {n_events: 5},  excursions: {rate_per_year: 0.8}}}
+  - {name: excursion08_K20, block: realism_excursion, overrides: {cohort: {n_events: 20}, excursions: {rate_per_year: 0.8}}}
+  - {name: retest_K5,  block: realism_retest, overrides: {cohort: {n_events: 5},  schedule: {retest: {enabled: true}}}}
+  - {name: retest_K20, block: realism_retest, overrides: {cohort: {n_events: 20}, schedule: {retest: {enabled: true}}}}
+  - {name: subclinical025_K5,  block: realism_subclinical, overrides: {cohort: {n_events: 5},  events: {subclinical_fraction: 0.25}}}
+  - {name: subclinical025_K20, block: realism_subclinical, overrides: {cohort: {n_events: 20}, events: {subclinical_fraction: 0.25}}}
+
+  # ---------------- easy / hard brackets ----------------
+  - {name: easy_K5,  block: bracket_easy, overrides: {cohort: {n_events: 5},  events: {prodrome_median_days: 28.0, rise_median: 0.50}, measurement: {sigma_w: 0.05}, schedule: {missing_rate: 0.0, frequency: intensive}}}
+  - {name: easy_K10, block: bracket_easy, overrides: {cohort: {n_events: 10}, events: {prodrome_median_days: 28.0, rise_median: 0.50}, measurement: {sigma_w: 0.05}, schedule: {missing_rate: 0.0, frequency: intensive}}}
+  - {name: easy_K20, block: bracket_easy, overrides: {cohort: {n_events: 20}, events: {prodrome_median_days: 28.0, rise_median: 0.50}, measurement: {sigma_w: 0.05}, schedule: {missing_rate: 0.0, frequency: intensive}}}
+  - {name: easy_K40, block: bracket_easy, overrides: {cohort: {n_events: 40}, events: {prodrome_median_days: 28.0, rise_median: 0.50}, measurement: {sigma_w: 0.05}, schedule: {missing_rate: 0.0, frequency: intensive}}}
+  - {name: hard_K5,  block: bracket_hard, overrides: {cohort: {n_events: 5},  events: {prodrome_median_days: 7.0, rise_median: 0.15}, measurement: {sigma_w: 0.10}, schedule: {missing_rate: 0.30, frequency: sparse}}}
+  - {name: hard_K10, block: bracket_hard, overrides: {cohort: {n_events: 10}, events: {prodrome_median_days: 7.0, rise_median: 0.15}, measurement: {sigma_w: 0.10}, schedule: {missing_rate: 0.30, frequency: sparse}}}
+  - {name: hard_K20, block: bracket_hard, overrides: {cohort: {n_events: 20}, events: {prodrome_median_days: 7.0, rise_median: 0.15}, measurement: {sigma_w: 0.10}, schedule: {missing_rate: 0.30, frequency: sparse}}}
+  - {name: hard_K40, block: bracket_hard, overrides: {cohort: {n_events: 40}, events: {prodrome_median_days: 7.0, rise_median: 0.15}, measurement: {sigma_w: 0.10}, schedule: {missing_rate: 0.30, frequency: sparse}}}
+
+  # ---------------- negative control (added after the pilot; DECISIONS D11) ----------------
+  # rejection without any creatinine rise: every "detection" is chance or risk-factor driven
+  - {name: nullsignal_K5,  block: control_null_signal, overrides: {cohort: {n_events: 5},  events: {subclinical_fraction: 1.0}}}
+  - {name: nullsignal_K20, block: control_null_signal, overrides: {cohort: {n_events: 20}, events: {subclinical_fraction: 1.0}}}

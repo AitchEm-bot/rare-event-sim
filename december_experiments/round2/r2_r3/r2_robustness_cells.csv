@@ -1,0 +1,651 @@
+scenario,family,N,K,claim,n,mean_signed_difference,mcse,status,notes
+core_K5,core,200,5,lr: positive apparent AUROC optimism,1000,0.2120536334642825,0.0025478279918502,holds,
+core_K5,core,200,5,lr: CV reduces absolute AUROC error vs apparent,1000,0.0884017373613143,0.0041257031298811,holds,
+core_K5,core,200,5,calendar exceeds lr reference AUROC,1000,0.0446404775605842,0.0022520528505354,holds,
+core_K5,core,200,5,calendar exceeds lr reference AP,1000,-0.000138318885959,4.379799159912004e-05,reverses,
+core_K5,core,200,5,lr: pooled CV coverage below 95%,1000,0.1319999999999999,0.0122075806376621,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+core_K5,core,200,5,lgbm: positive apparent AUROC optimism,1000,0.3917819501636723,0.0016720425248693,holds,
+core_K5,core,200,5,lgbm: CV reduces absolute AUROC error vs apparent,1000,0.2781665814189243,0.0029757106893075,holds,
+core_K5,core,200,5,calendar exceeds lgbm reference AUROC,1000,0.0844007412880452,0.0025193358829097,holds,
+core_K5,core,200,5,calendar exceeds lgbm reference AP,1000,0.0011119010486614,2.9523191783913866e-05,holds,
+core_K5,core,200,5,lgbm: pooled CV coverage below 95%,1000,0.122,0.0119397888824953,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+core_K5,core,200,5,CUSUM exceeds lr reference sensitivity (native),1000,0.1153539891556932,0.0038681040875778,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.012555 (MCSE 0.010318); false alarms -0.018716 (MCSE 0.010278); no burden screen
+core_K5,core,200,5,CUSUM exceeds hybrid reference sensitivity (native),1000,0.1258164213787761,0.0046366229248551,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.020374 (MCSE 0.013975); false alarms -0.026772 (MCSE 0.013930); no burden screen
+core_K5,core,200,5,CUSUM exceeds lgbm reference sensitivity (native),1000,0.1719279628195197,0.0022962096749725,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.048064 (MCSE 0.004570); false alarms -0.055528 (MCSE 0.004550); no burden screen
+core_K10,core,200,10,lr: positive apparent AUROC optimism,500,0.1350307221516473,0.0028038341501879,holds,
+core_K10,core,200,10,lr: CV reduces absolute AUROC error vs apparent,500,0.041010884978827,0.0048332430715144,holds,
+core_K10,core,200,10,calendar exceeds lr reference AUROC,500,0.0368080337273084,0.0021969470003464,holds,
+core_K10,core,200,10,calendar exceeds lr reference AP,500,-0.0008501808763217,0.0001138482525005,reverses,
+core_K10,core,200,10,lr: pooled CV coverage below 95%,500,0.1179999999999999,0.0167365535415418,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+core_K10,core,200,10,lgbm: positive apparent AUROC optimism,500,0.3565814907655602,0.0019797208841091,holds,
+core_K10,core,200,10,lgbm: CV reduces absolute AUROC error vs apparent,500,0.2696148331102569,0.0035263300765014,holds,
+core_K10,core,200,10,calendar exceeds lgbm reference AUROC,500,0.0741323668849089,0.0026271623712356,holds,
+core_K10,core,200,10,calendar exceeds lgbm reference AP,500,0.0017647620223241,7.352541129217955e-05,holds,
+core_K10,core,200,10,lgbm: pooled CV coverage below 95%,500,0.1239999999999999,0.0169712712575161,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+core_K10,core,200,10,CUSUM exceeds lr reference sensitivity (native),500,0.0773586666666667,0.0047962325224349,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.070337 (MCSE 0.013728); false alarms -0.080254 (MCSE 0.013640); no burden screen
+core_K10,core,200,10,CUSUM exceeds hybrid reference sensitivity (native),500,0.1084626666666667,0.0060960932961159,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.052128 (MCSE 0.019020); false alarms -0.063428 (MCSE 0.018881); no burden screen
+core_K10,core,200,10,CUSUM exceeds lgbm reference sensitivity (native),500,0.1559173333333333,0.0029796920638496,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.014075 (MCSE 0.005184); false alarms 0.000844 (MCSE 0.005129); no burden screen
+core_K20,core,200,20,lr: positive apparent AUROC optimism,500,0.0894599782982893,0.0021838716274083,holds,
+core_K20,core,200,20,lr: CV reduces absolute AUROC error vs apparent,500,0.0325894852024454,0.0032311992962281,holds,
+core_K20,core,200,20,calendar exceeds lr reference AUROC,500,0.0238621435879773,0.0008935169436394,holds,
+core_K20,core,200,20,calendar exceeds lr reference AP,500,-0.0029235331095265,0.0001552626781507,reverses,
+core_K20,core,200,20,lr: pooled CV coverage below 95%,500,0.0599999999999999,0.0140068691994156,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+core_K20,core,200,20,lgbm: positive apparent AUROC optimism,500,0.2928013385709915,0.0014779600075243,holds,
+core_K20,core,200,20,lgbm: CV reduces absolute AUROC error vs apparent,500,0.2306780780566155,0.0024261646986095,holds,
+core_K20,core,200,20,calendar exceeds lgbm reference AUROC,500,0.0514436322573266,0.0013935945685981,holds,
+core_K20,core,200,20,calendar exceeds lgbm reference AP,500,0.0010359630823782,0.0001427132394333,holds,
+core_K20,core,200,20,lgbm: pooled CV coverage below 95%,500,0.1159999999999999,0.0166566168765311,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+core_K20,core,200,20,CUSUM exceeds lr reference sensitivity (native),500,0.0596399999999999,0.003336749138285,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.076498 (MCSE 0.007975); false alarms -0.093899 (MCSE 0.007862); no burden screen
+core_K20,core,200,20,CUSUM exceeds hybrid reference sensitivity (native),500,0.0786906666666666,0.0050817956721633,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.087584 (MCSE 0.016601); false alarms -0.107041 (MCSE 0.016360); no burden screen
+core_K20,core,200,20,CUSUM exceeds lgbm reference sensitivity (native),500,0.1117546666666666,0.0031139620042738,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.032349 (MCSE 0.004604); false alarms 0.011014 (MCSE 0.004466); no burden screen
+core_K40,core,200,40,lr: positive apparent AUROC optimism,500,0.0516724011684945,0.0015973547671934,holds,
+core_K40,core,200,40,lr: CV reduces absolute AUROC error vs apparent,500,0.0138648466794829,0.0022233767362319,holds,
+core_K40,core,200,40,calendar exceeds lr reference AUROC,500,0.0030241732604478,0.0005772240086754,holds,
+core_K40,core,200,40,calendar exceeds lr reference AP,500,-0.0107949741824332,0.0002878058223133,reverses,
+core_K40,core,200,40,lr: pooled CV coverage below 95%,500,0.0539999999999999,0.0136653387431827,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+core_K40,core,200,40,lgbm: positive apparent AUROC optimism,500,0.2163049644560935,0.0010725662298408,holds,
+core_K40,core,200,40,lgbm: CV reduces absolute AUROC error vs apparent,500,0.1711924993668241,0.0019601942985392,holds,
+core_K40,core,200,40,calendar exceeds lgbm reference AUROC,500,0.018621597078246,0.0008771420655227,holds,
+core_K40,core,200,40,calendar exceeds lgbm reference AP,500,-0.0062164759713188,0.0002860103187544,reverses,
+core_K40,core,200,40,lgbm: pooled CV coverage below 95%,500,0.0939999999999999,0.0157169349457257,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+core_K40,core,200,40,CUSUM exceeds lr reference sensitivity (native),500,0.0619493333333333,0.0031338296376364,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.017009 (MCSE 0.005824); false alarms -0.051991 (MCSE 0.005562); no burden screen
+core_K40,core,200,40,CUSUM exceeds hybrid reference sensitivity (native),500,0.080564,0.0045151517877031,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.015933 (MCSE 0.013308); false alarms -0.054605 (MCSE 0.012751); no burden screen
+core_K40,core,200,40,CUSUM exceeds lgbm reference sensitivity (native),500,0.0693346666666666,0.0031331718709375,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.060986 (MCSE 0.004645); false alarms 0.027725 (MCSE 0.004354); no burden screen
+prodrome7_K5,oat_prodrome,200,5,lr: positive apparent AUROC optimism,250,0.2182269101099945,0.0053589670441891,holds,
+prodrome7_K5,oat_prodrome,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.0940319786509812,0.0087441455586637,holds,
+prodrome7_K5,oat_prodrome,200,5,calendar exceeds lr reference AUROC,250,0.0479070993716149,0.0052552090475912,holds,
+prodrome7_K5,oat_prodrome,200,5,calendar exceeds lr reference AP,250,0.0006760863561606,5.83851008696685e-05,holds,
+prodrome7_K5,oat_prodrome,200,5,lr: pooled CV coverage below 95%,250,0.1339999999999999,0.0245558129942225,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+prodrome7_K5,oat_prodrome,200,5,lgbm: positive apparent AUROC optimism,250,0.4014586722871613,0.0034219747472278,holds,
+prodrome7_K5,oat_prodrome,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2841003095887929,0.0059726521027288,holds,
+prodrome7_K5,oat_prodrome,200,5,calendar exceeds lgbm reference AUROC,250,0.0854276170213225,0.0057060016716077,holds,
+prodrome7_K5,oat_prodrome,200,5,calendar exceeds lgbm reference AP,250,0.001346120006291,5.617140243340201e-05,holds,
+prodrome7_K5,oat_prodrome,200,5,lgbm: pooled CV coverage below 95%,250,0.1339999999999999,0.0245558129942225,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+prodrome7_K5,oat_prodrome,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.0493911696359411,0.0050463340905484,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.019707 (MCSE 0.020238); false alarms -0.023102 (MCSE 0.020210); no burden screen
+prodrome7_K5,oat_prodrome,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.0668907823392718,0.0058925563295857,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.026761 (MCSE 0.025566); false alarms 0.023226 (MCSE 0.025527); no burden screen
+prodrome7_K5,oat_prodrome,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.0875724244771495,0.002655712502823,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.046351 (MCSE 0.009592); false alarms -0.050243 (MCSE 0.009574); no burden screen
+prodrome7_K20,oat_prodrome,200,20,lr: positive apparent AUROC optimism,250,0.0925665225678954,0.0029113865972903,holds,
+prodrome7_K20,oat_prodrome,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0348449585560004,0.0043470827372182,holds,
+prodrome7_K20,oat_prodrome,200,20,calendar exceeds lr reference AUROC,250,0.0326988815977856,0.0014380923697465,holds,
+prodrome7_K20,oat_prodrome,200,20,calendar exceeds lr reference AP,250,0.0007870527306842,0.0001303040778123,holds,
+prodrome7_K20,oat_prodrome,200,20,lr: pooled CV coverage below 95%,250,0.0419999999999999,0.0183162753794296,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+prodrome7_K20,oat_prodrome,200,20,lgbm: positive apparent AUROC optimism,250,0.3051181942492793,0.0022221916144208,holds,
+prodrome7_K20,oat_prodrome,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.242605487973767,0.0034228574098938,holds,
+prodrome7_K20,oat_prodrome,200,20,calendar exceeds lgbm reference AUROC,250,0.0633886057622381,0.0020903198040412,holds,
+prodrome7_K20,oat_prodrome,200,20,calendar exceeds lgbm reference AP,250,0.0036476653118227,0.000142629826775,holds,
+prodrome7_K20,oat_prodrome,200,20,lgbm: pooled CV coverage below 95%,250,0.0939999999999999,0.0222494077354502,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+prodrome7_K20,oat_prodrome,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.0408933333333333,0.0030790624279273,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.034148 (MCSE 0.011086); false alarms -0.047049 (MCSE 0.011002); no burden screen
+prodrome7_K20,oat_prodrome,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.0537119999999999,0.0047321421990528,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.061443 (MCSE 0.021602); false alarms -0.074997 (MCSE 0.021455); no burden screen
+prodrome7_K20,oat_prodrome,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.0786746666666666,0.0024214377428556,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.044778 (MCSE 0.007306); false alarms 0.030028 (MCSE 0.007193); no burden screen
+prodrome28_K5,oat_prodrome,200,5,lr: positive apparent AUROC optimism,250,0.1650447885822897,0.0050288004816729,holds,
+prodrome28_K5,oat_prodrome,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.0449508650465182,0.0083145527300216,holds,
+prodrome28_K5,oat_prodrome,200,5,calendar exceeds lr reference AUROC,250,-0.023377532564929,0.0057788417875364,reverses,
+prodrome28_K5,oat_prodrome,200,5,calendar exceeds lr reference AP,250,-0.0080882641580271,0.0003707910385036,reverses,
+prodrome28_K5,oat_prodrome,200,5,lr: pooled CV coverage below 95%,250,0.1179999999999999,0.0236928132054925,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+prodrome28_K5,oat_prodrome,200,5,lgbm: positive apparent AUROC optimism,250,0.3383327872500495,0.0032554428097567,holds,
+prodrome28_K5,oat_prodrome,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2278724002162884,0.0061235285318697,holds,
+prodrome28_K5,oat_prodrome,200,5,calendar exceeds lgbm reference AUROC,250,0.0221614987614915,0.0058653391485832,holds,
+prodrome28_K5,oat_prodrome,200,5,calendar exceeds lgbm reference AP,250,-0.0023452513775206,0.0002000568857801,reverses,
+prodrome28_K5,oat_prodrome,200,5,lgbm: pooled CV coverage below 95%,250,0.1179999999999999,0.0236928132054925,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+prodrome28_K5,oat_prodrome,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.1229899302865995,0.0099780298736901,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.026968 (MCSE 0.019345); false alarms -0.036674 (MCSE 0.019215); no burden screen
+prodrome28_K5,oat_prodrome,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.1306862896979086,0.0123241626970881,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.012760 (MCSE 0.024827); false alarms -0.022576 (MCSE 0.024627); no burden screen
+prodrome28_K5,oat_prodrome,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.2026924864446165,0.0073066077517135,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.049519 (MCSE 0.008261); false alarms -0.061644 (MCSE 0.008222); no burden screen
+prodrome28_K20,oat_prodrome,200,20,lr: positive apparent AUROC optimism,250,0.0648054170617886,0.0030514273195823,holds,
+prodrome28_K20,oat_prodrome,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0164011586510322,0.003762039475591,holds,
+prodrome28_K20,oat_prodrome,200,20,calendar exceeds lr reference AUROC,250,-0.0316147561135941,0.0009577486822596,reverses,
+prodrome28_K20,oat_prodrome,200,20,calendar exceeds lr reference AP,250,-0.0394052133529319,0.0007092806805015,reverses,
+prodrome28_K20,oat_prodrome,200,20,lr: pooled CV coverage below 95%,250,0.0459999999999999,0.0186689614194771,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+prodrome28_K20,oat_prodrome,200,20,lgbm: positive apparent AUROC optimism,250,0.2405321964795775,0.0015731190734116,holds,
+prodrome28_K20,oat_prodrome,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.1805427379424443,0.0030861054762539,holds,
+prodrome28_K20,oat_prodrome,200,20,calendar exceeds lgbm reference AUROC,250,-0.0070816499233711,0.0015027560370994,reverses,
+prodrome28_K20,oat_prodrome,200,20,calendar exceeds lgbm reference AP,250,-0.0283379240124128,0.0006628137317515,reverses,
+prodrome28_K20,oat_prodrome,200,20,lgbm: pooled CV coverage below 95%,250,0.0659999999999999,0.0202934298030838,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+prodrome28_K20,oat_prodrome,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.0067653333333333,0.004436944829687,within 2 MCSE,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.035156 (MCSE 0.012528); false alarms -0.058551 (MCSE 0.012288); no burden screen
+prodrome28_K20,oat_prodrome,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.023672,0.0066651749249369,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.054237 (MCSE 0.018250); false alarms -0.079611 (MCSE 0.017755); no burden screen
+prodrome28_K20,oat_prodrome,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.0470826666666666,0.004295718243037,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.011789 (MCSE 0.005958); false alarms -0.016355 (MCSE 0.005667); no burden screen
+signal015_K5,oat_signal,200,5,lr: positive apparent AUROC optimism,250,0.2163708633718498,0.0053169598106985,holds,
+signal015_K5,oat_signal,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.0928071931826282,0.008703480447243,holds,
+signal015_K5,oat_signal,200,5,calendar exceeds lr reference AUROC,250,0.0450601014846881,0.0053014953180109,holds,
+signal015_K5,oat_signal,200,5,calendar exceeds lr reference AP,250,0.000608720387283,5.9663353706255e-05,holds,
+signal015_K5,oat_signal,200,5,lr: pooled CV coverage below 95%,250,0.1219999999999999,0.0239155139444862,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+signal015_K5,oat_signal,200,5,lgbm: positive apparent AUROC optimism,250,0.3988610882424766,0.00339303461407,holds,
+signal015_K5,oat_signal,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2833720966755621,0.0060771272221241,holds,
+signal015_K5,oat_signal,200,5,calendar exceeds lgbm reference AUROC,250,0.0827191116801187,0.0057336314882539,holds,
+signal015_K5,oat_signal,200,5,calendar exceeds lgbm reference AP,250,0.0013038858505229,5.70884518670695e-05,holds,
+signal015_K5,oat_signal,200,5,lgbm: pooled CV coverage below 95%,250,0.1259999999999999,0.0241334975254571,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+signal015_K5,oat_signal,200,5,CUSUM exceeds lr reference sensitivity (native),250,-0.0029031758326878,0.0058054623651961,within 2 MCSE,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.035867 (MCSE 0.020479); false alarms -0.037798 (MCSE 0.020430); no burden screen
+signal015_K5,oat_signal,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.0129914794732765,0.0068557094788642,within 2 MCSE,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.013581 (MCSE 0.025743); false alarms 0.011544 (MCSE 0.025675); no burden screen
+signal015_K5,oat_signal,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.0342463206816421,0.0029133348440151,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.039795 (MCSE 0.008981); false alarms -0.042214 (MCSE 0.008957); no burden screen
+signal015_K20,oat_signal,200,20,lr: positive apparent AUROC optimism,250,0.0916320125596089,0.0029096316071393,holds,
+signal015_K20,oat_signal,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0341445917731667,0.0042590544448111,holds,
+signal015_K20,oat_signal,200,20,calendar exceeds lr reference AUROC,250,0.0302887025494727,0.0014186180651729,holds,
+signal015_K20,oat_signal,200,20,calendar exceeds lr reference AP,250,0.000394966287094,0.0001352967759179,holds,
+signal015_K20,oat_signal,200,20,lr: pooled CV coverage below 95%,250,0.0419999999999999,0.0183162753794296,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+signal015_K20,oat_signal,200,20,lgbm: positive apparent AUROC optimism,250,0.3025944793291095,0.0022166512073011,holds,
+signal015_K20,oat_signal,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2388188485668332,0.0034936794548709,holds,
+signal015_K20,oat_signal,200,20,calendar exceeds lgbm reference AUROC,250,0.0614545630843368,0.00210385138012,holds,
+signal015_K20,oat_signal,200,20,calendar exceeds lgbm reference AP,250,0.0033763687507337,0.0001483875296899,holds,
+signal015_K20,oat_signal,200,20,lgbm: pooled CV coverage below 95%,250,0.1179999999999999,0.0236928132054925,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+signal015_K20,oat_signal,200,20,CUSUM exceeds lr reference sensitivity (native),250,-0.0192959999999999,0.0030121114628321,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.031752 (MCSE 0.011160); false alarms -0.036166 (MCSE 0.011031); no burden screen
+signal015_K20,oat_signal,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,-0.0104479999999999,0.0051563493161746,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.050545 (MCSE 0.020769); false alarms -0.055502 (MCSE 0.020521); no burden screen
+signal015_K20,oat_signal,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.019816,0.0023645031587761,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.041688 (MCSE 0.007468); false alarms 0.034814 (MCSE 0.007337); no burden screen
+signal050_K5,oat_signal,200,5,lr: positive apparent AUROC optimism,250,0.2009076796336165,0.0053697129250151,holds,
+signal050_K5,oat_signal,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.0764242805444597,0.0085482299625276,holds,
+signal050_K5,oat_signal,200,5,calendar exceeds lr reference AUROC,250,0.0299793701721136,0.0055251588045138,holds,
+signal050_K5,oat_signal,200,5,calendar exceeds lr reference AP,250,-0.0039580613533073,0.0003540229786674,reverses,
+signal050_K5,oat_signal,200,5,lr: pooled CV coverage below 95%,250,0.1299999999999999,0.0243468906502935,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+signal050_K5,oat_signal,200,5,lgbm: positive apparent AUROC optimism,250,0.3822750212767586,0.0033142409581712,holds,
+signal050_K5,oat_signal,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2686753069025641,0.0059798397377323,holds,
+signal050_K5,oat_signal,200,5,calendar exceeds lgbm reference AUROC,250,0.0661826869828007,0.0057748328895557,holds,
+signal050_K5,oat_signal,200,5,calendar exceeds lgbm reference AP,250,0.0004387561224086,0.000101421853162,holds,
+signal050_K5,oat_signal,200,5,lgbm: pooled CV coverage below 95%,250,0.1459999999999999,0.0251568573132559,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+signal050_K5,oat_signal,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.166559256390395,0.0100602591647545,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.025822 (MCSE 0.020800); false alarms -0.034871 (MCSE 0.020736); no burden screen
+signal050_K5,oat_signal,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.1801518202943455,0.011684634843933,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.000625 (MCSE 0.025378); false alarms -0.009809 (MCSE 0.025271); no burden screen
+signal050_K5,oat_signal,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.2647188226181255,0.0067423810191956,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.044970 (MCSE 0.008719); false alarms -0.056589 (MCSE 0.008696); no burden screen
+signal050_K20,oat_signal,200,20,lr: positive apparent AUROC optimism,250,0.0826928644974995,0.003069848114196,holds,
+signal050_K20,oat_signal,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.028548065107023,0.0041386183317937,holds,
+signal050_K20,oat_signal,200,20,calendar exceeds lr reference AUROC,250,0.017548548921645,0.0012807779284363,holds,
+signal050_K20,oat_signal,200,20,calendar exceeds lr reference AP,250,-0.017277664908042,0.0007057689388409,reverses,
+signal050_K20,oat_signal,200,20,lr: pooled CV coverage below 95%,250,0.0339999999999999,0.0175787385267763,within 2 MCSE,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+signal050_K20,oat_signal,200,20,lgbm: positive apparent AUROC optimism,250,0.2822601960272641,0.0019728301432597,holds,
+signal050_K20,oat_signal,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2198766164489123,0.0033946441824002,holds,
+signal050_K20,oat_signal,200,20,calendar exceeds lgbm reference AUROC,250,0.0403098734871917,0.0018827347279778,holds,
+signal050_K20,oat_signal,200,20,calendar exceeds lgbm reference AP,250,-0.008041969542773,0.0004691334169331,reverses,
+signal050_K20,oat_signal,200,20,lgbm: pooled CV coverage below 95%,250,0.1139999999999999,0.0234652610020767,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+signal050_K20,oat_signal,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.0666213333333333,0.0054007465357337,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.047896 (MCSE 0.010324); false alarms -0.070534 (MCSE 0.010242); no burden screen
+signal050_K20,oat_signal,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.0917973333333333,0.0073478755147995,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.067641 (MCSE 0.022118); false alarms -0.093452 (MCSE 0.021894); no burden screen
+signal050_K20,oat_signal,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.10488,0.0053080003436672,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.028516 (MCSE 0.006101); false alarms 0.002612 (MCSE 0.005925); no burden screen
+noise005_K5,oat_noise,200,5,lr: positive apparent AUROC optimism,250,0.2043346085657612,0.0053369043357054,holds,
+noise005_K5,oat_noise,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.0804784086597987,0.0086264326173193,holds,
+noise005_K5,oat_noise,200,5,calendar exceeds lr reference AUROC,250,0.0328105803087492,0.0054822488321576,holds,
+noise005_K5,oat_noise,200,5,calendar exceeds lr reference AP,250,-0.000959086622756,0.0001309327286985,reverses,
+noise005_K5,oat_noise,200,5,lr: pooled CV coverage below 95%,250,0.1299999999999999,0.0243468906502935,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+noise005_K5,oat_noise,200,5,lgbm: positive apparent AUROC optimism,250,0.3870486523614888,0.0033456325058481,holds,
+noise005_K5,oat_noise,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2737187430826693,0.0059718270138101,holds,
+noise005_K5,oat_noise,200,5,calendar exceeds lgbm reference AUROC,250,0.0708882287845761,0.0057669923850666,holds,
+noise005_K5,oat_noise,200,5,calendar exceeds lgbm reference AP,250,0.0008213723612125,7.478231048608224e-05,holds,
+noise005_K5,oat_noise,200,5,lgbm: pooled CV coverage below 95%,250,0.1099999999999999,0.0232327147820606,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+noise005_K5,oat_noise,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.1425127807900852,0.0092570173847993,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.034614 (MCSE 0.021109); false alarms -0.042414 (MCSE 0.021041); no burden screen
+noise005_K5,oat_noise,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.1684244771494965,0.0108464945226993,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.015210 (MCSE 0.028094); false alarms -0.023493 (MCSE 0.027996); no burden screen
+noise005_K5,oat_noise,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.225982958946553,0.0055914493415409,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.054578 (MCSE 0.008646); false alarms -0.064479 (MCSE 0.008624); no burden screen
+noise005_K20,oat_noise,200,20,lr: positive apparent AUROC optimism,250,0.0855624506722766,0.0030226961614206,holds,
+noise005_K20,oat_noise,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0306989814039592,0.0041615574839203,holds,
+noise005_K20,oat_noise,200,20,calendar exceeds lr reference AUROC,250,0.0195955214308355,0.001262958942162,holds,
+noise005_K20,oat_noise,200,20,calendar exceeds lr reference AP,250,-0.0076211810825198,0.0003336768910242,reverses,
+noise005_K20,oat_noise,200,20,lr: pooled CV coverage below 95%,250,0.0379999999999999,0.0179530847770528,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+noise005_K20,oat_noise,200,20,lgbm: positive apparent AUROC optimism,250,0.2880491369923851,0.0020777909847206,holds,
+noise005_K20,oat_noise,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2271814493635146,0.0034401522825649,holds,
+noise005_K20,oat_noise,200,20,calendar exceeds lgbm reference AUROC,250,0.0453470803344688,0.0019211220615765,holds,
+noise005_K20,oat_noise,200,20,calendar exceeds lgbm reference AP,250,-0.0024662164573051,0.0002780558290713,reverses,
+noise005_K20,oat_noise,200,20,lgbm: pooled CV coverage below 95%,250,0.0899999999999999,0.0219894096452402,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+noise005_K20,oat_noise,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.063352,0.0055087787982711,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.038704 (MCSE 0.010400); false alarms -0.058992 (MCSE 0.010224); no burden screen
+noise005_K20,oat_noise,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.092968,0.0078332099675266,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.076640 (MCSE 0.023354); false alarms -0.100783 (MCSE 0.023065); no burden screen
+noise005_K20,oat_noise,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.1109946666666666,0.0052781877841446,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.036409 (MCSE 0.006635); false alarms 0.011932 (MCSE 0.006402); no burden screen
+noise010_K5,oat_noise,200,5,lr: positive apparent AUROC optimism,250,0.2136069207342029,0.0053160060861567,holds,
+noise010_K5,oat_noise,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.0909828191091215,0.0086785754004257,holds,
+noise010_K5,oat_noise,200,5,calendar exceeds lr reference AUROC,250,0.0424535369070185,0.0053451641547701,holds,
+noise010_K5,oat_noise,200,5,calendar exceeds lr reference AP,250,0.0003541631069575,6.901372638300901e-05,holds,
+noise010_K5,oat_noise,200,5,lr: pooled CV coverage below 95%,250,0.1179999999999999,0.0236928132054925,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+noise010_K5,oat_noise,200,5,lgbm: positive apparent AUROC optimism,250,0.3958188337866043,0.0034215971137603,holds,
+noise010_K5,oat_noise,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2826206713567243,0.0061464442518159,holds,
+noise010_K5,oat_noise,200,5,calendar exceeds lgbm reference AUROC,250,0.0798693247861069,0.0057320757416411,holds,
+noise010_K5,oat_noise,200,5,calendar exceeds lgbm reference AP,250,0.0012198980700478,5.832227696518828e-05,holds,
+noise010_K5,oat_noise,200,5,lgbm: pooled CV coverage below 95%,250,0.1259999999999999,0.0241334975254571,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+noise010_K5,oat_noise,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.0596034082106893,0.0062446025122865,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.024166 (MCSE 0.020041); false alarms -0.028230 (MCSE 0.019987); no burden screen
+noise010_K5,oat_noise,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.0741595662277304,0.0072750352968317,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.018005 (MCSE 0.024514); false alarms 0.013806 (MCSE 0.024437); no burden screen
+noise010_K5,oat_noise,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.0995848179705654,0.0034351786709937,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.048757 (MCSE 0.008724); false alarms -0.053530 (MCSE 0.008695); no burden screen
+noise010_K20,oat_noise,200,20,lr: positive apparent AUROC optimism,250,0.0900579746579414,0.0029188999021101,holds,
+noise010_K20,oat_noise,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0331401894489619,0.0042285648009737,holds,
+noise010_K20,oat_noise,200,20,calendar exceeds lr reference AUROC,250,0.0280572585203917,0.0013949872391516,holds,
+noise010_K20,oat_noise,200,20,calendar exceeds lr reference AP,250,-0.0005794344541002,0.0001536441196426,reverses,
+noise010_K20,oat_noise,200,20,lr: pooled CV coverage below 95%,250,0.0579999999999999,0.0196695593815687,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+noise010_K20,oat_noise,200,20,lgbm: positive apparent AUROC optimism,250,0.2986992245684561,0.0021888264531262,holds,
+noise010_K20,oat_noise,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2368360999377653,0.0033573824877319,holds,
+noise010_K20,oat_noise,200,20,calendar exceeds lgbm reference AUROC,250,0.0577856983766455,0.0020569695840932,holds,
+noise010_K20,oat_noise,200,20,calendar exceeds lgbm reference AP,250,0.0027451226484058,0.0001582077720174,holds,
+noise010_K20,oat_noise,200,20,lgbm: pooled CV coverage below 95%,250,0.1099999999999999,0.0232327147820606,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+noise010_K20,oat_noise,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.024576,0.0036686511616434,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.031235 (MCSE 0.011237); false alarms -0.041846 (MCSE 0.011068); no burden screen
+noise010_K20,oat_noise,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.03032,0.0063494053240958,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.080394 (MCSE 0.023648); false alarms -0.091990 (MCSE 0.023322); no burden screen
+noise010_K20,oat_noise,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.0672346666666666,0.003167978477248,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.039481 (MCSE 0.007265); false alarms 0.025646 (MCSE 0.007069); no burden screen
+missing000_K5,oat_missing,200,5,lr: positive apparent AUROC optimism,250,0.1962009183276767,0.0055704187118771,holds,
+missing000_K5,oat_missing,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.0698379136639378,0.0090491457376703,holds,
+missing000_K5,oat_missing,200,5,calendar exceeds lr reference AUROC,250,0.0283804663147677,0.0049052721644069,holds,
+missing000_K5,oat_missing,200,5,calendar exceeds lr reference AP,250,-0.0003780488586833,9.024014869337204e-05,reverses,
+missing000_K5,oat_missing,200,5,lr: pooled CV coverage below 95%,250,0.1699999999999999,0.0262517928246057,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+missing000_K5,oat_missing,200,5,lgbm: positive apparent AUROC optimism,250,0.388249023347134,0.0033464612589257,holds,
+missing000_K5,oat_missing,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2778270582522522,0.0062691429195418,holds,
+missing000_K5,oat_missing,200,5,calendar exceeds lgbm reference AUROC,250,0.0719719375194879,0.0058343903635343,holds,
+missing000_K5,oat_missing,200,5,calendar exceeds lgbm reference AP,250,0.0009955446987231,6.307252480080368e-05,holds,
+missing000_K5,oat_missing,200,5,lgbm: pooled CV coverage below 95%,250,0.1859999999999999,0.0269093375949538,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+missing000_K5,oat_missing,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.1195879163439194,0.0085559533546268,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.065351 (MCSE 0.021074); false alarms -0.071996 (MCSE 0.020993); no burden screen
+missing000_K5,oat_missing,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.1656762199845081,0.009795990939207,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.020645 (MCSE 0.026723); false alarms 0.013167 (MCSE 0.026624); no burden screen
+missing000_K5,oat_missing,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.1981378776142525,0.0045493747795202,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.054973 (MCSE 0.009423); false alarms -0.063343 (MCSE 0.009377); no burden screen
+missing000_K20,oat_missing,200,20,lr: positive apparent AUROC optimism,250,0.0798741443834872,0.0029324591557745,holds,
+missing000_K20,oat_missing,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0252665382518498,0.0042683953204808,holds,
+missing000_K20,oat_missing,200,20,calendar exceeds lr reference AUROC,250,0.0161845967258536,0.0011780078322157,holds,
+missing000_K20,oat_missing,200,20,calendar exceeds lr reference AP,250,-0.0062746090323451,0.0003034682921778,reverses,
+missing000_K20,oat_missing,200,20,lr: pooled CV coverage below 95%,250,0.0419999999999999,0.0183162753794296,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+missing000_K20,oat_missing,200,20,lgbm: positive apparent AUROC optimism,250,0.2857547165366468,0.0020921972741503,holds,
+missing000_K20,oat_missing,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2246246678991267,0.0034119399118094,holds,
+missing000_K20,oat_missing,200,20,calendar exceeds lgbm reference AUROC,250,0.047028109754877,0.0019647701576592,holds,
+missing000_K20,oat_missing,200,20,calendar exceeds lgbm reference AP,250,-0.0001091380293111,0.0002291077638198,within 2 MCSE,
+missing000_K20,oat_missing,200,20,lgbm: pooled CV coverage below 95%,250,0.0699999999999999,0.0205936005968399,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+missing000_K20,oat_missing,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.0538346666666666,0.0052716910431342,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.021619 (MCSE 0.013295); false alarms -0.038370 (MCSE 0.013078); no burden screen
+missing000_K20,oat_missing,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.0878133333333333,0.0068823137771584,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.052101 (MCSE 0.023357); false alarms -0.072680 (MCSE 0.023075); no burden screen
+missing000_K20,oat_missing,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.1050693333333333,0.0046452380810876,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.058008 (MCSE 0.006366); false alarms 0.036677 (MCSE 0.006163); no burden screen
+missing030_K5,oat_missing,200,5,lr: positive apparent AUROC optimism,250,0.2298116688229156,0.0052632817584269,holds,
+missing030_K5,oat_missing,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.1069625005305492,0.0086573918860723,holds,
+missing030_K5,oat_missing,200,5,calendar exceeds lr reference AUROC,250,0.0566517165866682,0.0053281812762565,holds,
+missing030_K5,oat_missing,200,5,calendar exceeds lr reference AP,250,0.000237722992504,7.723048493707404e-05,holds,
+missing030_K5,oat_missing,200,5,lr: pooled CV coverage below 95%,250,0.1539999999999999,0.0255371215745481,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+missing030_K5,oat_missing,200,5,lgbm: positive apparent AUROC optimism,250,0.40434598439129,0.0033764840695944,holds,
+missing030_K5,oat_missing,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2889327229683156,0.0063788148810584,holds,
+missing030_K5,oat_missing,200,5,calendar exceeds lgbm reference AUROC,250,0.0879957262903062,0.0056670319240427,holds,
+missing030_K5,oat_missing,200,5,calendar exceeds lgbm reference AP,250,0.0012864157539916,5.8456574394695874e-05,holds,
+missing030_K5,oat_missing,200,5,lgbm: pooled CV coverage below 95%,250,0.1219999999999999,0.0239155139444862,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+missing030_K5,oat_missing,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.1105344694035631,0.0067989930186922,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.039378 (MCSE 0.019086); false alarms -0.045263 (MCSE 0.019029); no burden screen
+missing030_K5,oat_missing,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.1195879163439194,0.0080211719585673,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.030961 (MCSE 0.025144); false alarms -0.036925 (MCSE 0.025068); no burden screen
+missing030_K5,oat_missing,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.1634763749031758,0.0042388579868332,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.070079 (MCSE 0.009020); false alarms -0.077082 (MCSE 0.008986); no burden screen
+missing030_K20,oat_missing,200,20,lr: positive apparent AUROC optimism,250,0.0951697689143393,0.0025997844968377,holds,
+missing030_K20,oat_missing,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0448445827139233,0.0040056936964411,holds,
+missing030_K20,oat_missing,200,20,calendar exceeds lr reference AUROC,250,0.0336231626622121,0.0014978459332366,holds,
+missing030_K20,oat_missing,200,20,calendar exceeds lr reference AP,250,-0.0017232314357248,0.0002181330417465,reverses,
+missing030_K20,oat_missing,200,20,lr: pooled CV coverage below 95%,250,0.0339999999999999,0.0175787385267763,within 2 MCSE,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+missing030_K20,oat_missing,200,20,lgbm: positive apparent AUROC optimism,250,0.2990787588938423,0.0021559722316464,holds,
+missing030_K20,oat_missing,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2399122135026647,0.0034979418984158,holds,
+missing030_K20,oat_missing,200,20,calendar exceeds lgbm reference AUROC,250,0.0566284350824389,0.0020467179337126,holds,
+missing030_K20,oat_missing,200,20,calendar exceeds lgbm reference AP,250,0.0020272694970394,0.0001803463809163,holds,
+missing030_K20,oat_missing,200,20,lgbm: pooled CV coverage below 95%,250,0.0779999999999999,0.0211720813363365,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+missing030_K20,oat_missing,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.0550853333333333,0.0045073389737982,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.025029 (MCSE 0.010390); false alarms -0.040736 (MCSE 0.010306); no burden screen
+missing030_K20,oat_missing,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.056824,0.0070369829829906,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.034603 (MCSE 0.021248); false alarms -0.050391 (MCSE 0.020892); no burden screen
+missing030_K20,oat_missing,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.1067173333333333,0.0036402112967098,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.065581 (MCSE 0.007004); false alarms 0.045716 (MCSE 0.006869); no burden screen
+freqsparse_K5,oat_frequency,200,5,lr: positive apparent AUROC optimism,250,0.2349308323270235,0.0050779416635116,holds,
+freqsparse_K5,oat_frequency,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.1104951418719337,0.0091767418195472,holds,
+freqsparse_K5,oat_frequency,200,5,calendar exceeds lr reference AUROC,250,0.0642236836088403,0.0051242158825394,holds,
+freqsparse_K5,oat_frequency,200,5,calendar exceeds lr reference AP,250,0.0008059596663043,6.198260402296786e-05,holds,
+freqsparse_K5,oat_frequency,200,5,lr: pooled CV coverage below 95%,250,0.1139999999999999,0.0234652610020767,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+freqsparse_K5,oat_frequency,200,5,lgbm: positive apparent AUROC optimism,250,0.4075185043407563,0.0034096328177849,holds,
+freqsparse_K5,oat_frequency,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2977290106679606,0.0057027144989231,holds,
+freqsparse_K5,oat_frequency,200,5,calendar exceeds lgbm reference AUROC,250,0.0921362791114338,0.0056287857850653,holds,
+freqsparse_K5,oat_frequency,200,5,calendar exceeds lgbm reference AP,250,0.0014075236673492,5.574803593097373e-05,holds,
+freqsparse_K5,oat_frequency,200,5,lgbm: pooled CV coverage below 95%,250,0.0619999999999999,0.0199855369391714,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+freqsparse_K5,oat_frequency,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.0601301316808675,0.0043682704562059,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.043358 (MCSE 0.013362); false alarms -0.046897 (MCSE 0.013328); no burden screen
+freqsparse_K5,oat_frequency,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.0620821068938807,0.0053537276282812,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.031636 (MCSE 0.021854); false alarms -0.035231 (MCSE 0.021819); no burden screen
+freqsparse_K5,oat_frequency,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.0867203718048024,0.002716013971806,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.101960 (MCSE 0.008627); false alarms -0.106252 (MCSE 0.008612); no burden screen
+freqsparse_K20,oat_frequency,200,20,lr: positive apparent AUROC optimism,250,0.1060340415420273,0.0027504620380117,holds,
+freqsparse_K20,oat_frequency,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0490138625119319,0.0042456427767901,holds,
+freqsparse_K20,oat_frequency,200,20,calendar exceeds lr reference AUROC,250,0.0473206501309339,0.0014732776564797,holds,
+freqsparse_K20,oat_frequency,200,20,calendar exceeds lr reference AP,250,0.0018798486929566,0.0001145937005469,holds,
+freqsparse_K20,oat_frequency,200,20,lr: pooled CV coverage below 95%,250,0.0579999999999999,0.0196695593815687,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+freqsparse_K20,oat_frequency,200,20,lgbm: positive apparent AUROC optimism,250,0.3119448674099505,0.0021565187065338,holds,
+freqsparse_K20,oat_frequency,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2519023769382393,0.0031489937622927,holds,
+freqsparse_K20,oat_frequency,200,20,calendar exceeds lgbm reference AUROC,250,0.0690046604090737,0.0021904978231895,holds,
+freqsparse_K20,oat_frequency,200,20,calendar exceeds lgbm reference AP,250,0.0037946834770818,0.000141362543021,holds,
+freqsparse_K20,oat_frequency,200,20,lgbm: pooled CV coverage below 95%,250,0.0619999999999999,0.0199855369391714,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+freqsparse_K20,oat_frequency,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.0299173333333333,0.0030248250340127,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.043320 (MCSE 0.007179); false alarms -0.053486 (MCSE 0.007073); no burden screen
+freqsparse_K20,oat_frequency,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.0268266666666666,0.0043851549500266,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.062376 (MCSE 0.016452); false alarms -0.072022 (MCSE 0.016292); no burden screen
+freqsparse_K20,oat_frequency,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.0591946666666666,0.0024853501099685,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.003954 (MCSE 0.006121); false alarms -0.008708 (MCSE 0.006038); no burden screen
+freqintensive_K5,oat_frequency,200,5,lr: positive apparent AUROC optimism,250,0.1986008711401931,0.0054474574710193,holds,
+freqintensive_K5,oat_frequency,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.075668423548443,0.0092377133635661,holds,
+freqintensive_K5,oat_frequency,200,5,calendar exceeds lr reference AUROC,250,0.0241168435352446,0.0051672055591516,holds,
+freqintensive_K5,oat_frequency,200,5,calendar exceeds lr reference AP,250,-0.0013492775753185,0.0001374289772457,reverses,
+freqintensive_K5,oat_frequency,200,5,lr: pooled CV coverage below 95%,250,0.1579999999999999,0.0257213989014163,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+freqintensive_K5,oat_frequency,200,5,lgbm: positive apparent AUROC optimism,250,0.3784485090603746,0.0033852461826522,holds,
+freqintensive_K5,oat_frequency,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2651115772715564,0.0061470539890178,holds,
+freqintensive_K5,oat_frequency,200,5,calendar exceeds lgbm reference AUROC,250,0.0625364300239513,0.0058257951544855,holds,
+freqintensive_K5,oat_frequency,200,5,calendar exceeds lgbm reference AP,250,0.0005568047073877,7.653525463123245e-05,holds,
+freqintensive_K5,oat_frequency,200,5,lgbm: pooled CV coverage below 95%,250,0.1459999999999999,0.0251568573132559,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+freqintensive_K5,oat_frequency,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.1301006971340046,0.0105207388262548,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.083115 (MCSE 0.030891); false alarms -0.090590 (MCSE 0.030733); no burden screen
+freqintensive_K5,oat_frequency,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.1552594887683965,0.0106271082482093,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.103821 (MCSE 0.039759); false alarms -0.111839 (MCSE 0.039621); no burden screen
+freqintensive_K5,oat_frequency,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.193989155693261,0.0054301534652798,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.050205 (MCSE 0.009266); false alarms -0.059200 (MCSE 0.009176); no burden screen
+freqintensive_K20,oat_frequency,200,20,lr: positive apparent AUROC optimism,250,0.0755026772031684,0.00294862925915,holds,
+freqintensive_K20,oat_frequency,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0252422873144835,0.0043962770862404,holds,
+freqintensive_K20,oat_frequency,200,20,calendar exceeds lr reference AUROC,250,0.0063639769340437,0.0012222370356436,holds,
+freqintensive_K20,oat_frequency,200,20,calendar exceeds lr reference AP,250,-0.0114675743866447,0.000362333753023,reverses,
+freqintensive_K20,oat_frequency,200,20,lr: pooled CV coverage below 95%,250,0.0259999999999999,0.0167935730678596,within 2 MCSE,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+freqintensive_K20,oat_frequency,200,20,lgbm: positive apparent AUROC optimism,250,0.2709220299292552,0.0019426500981292,holds,
+freqintensive_K20,oat_frequency,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2146529021972977,0.0034174743625385,holds,
+freqintensive_K20,oat_frequency,200,20,calendar exceeds lgbm reference AUROC,250,0.0324263232331426,0.0018372130286437,holds,
+freqintensive_K20,oat_frequency,200,20,calendar exceeds lgbm reference AP,250,-0.0055332457429373,0.0003436395729242,reverses,
+freqintensive_K20,oat_frequency,200,20,lgbm: pooled CV coverage below 95%,250,0.0539999999999999,0.0193451009748439,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+freqintensive_K20,oat_frequency,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.0621679999999999,0.006659759272463,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.041188 (MCSE 0.019801); false alarms -0.059289 (MCSE 0.019365); no burden screen
+freqintensive_K20,oat_frequency,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.1238666666666666,0.008290586803139,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.036825 (MCSE 0.028325); false alarms -0.061735 (MCSE 0.027698); no burden screen
+freqintensive_K20,oat_frequency,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.0778239999999999,0.0052762694053676,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.030199 (MCSE 0.007885); false alarms 0.011195 (MCSE 0.007560); no burden screen
+N100_K10,n_fixed_events,100,10,lr: positive apparent AUROC optimism,250,0.134340956084586,0.0037714090337601,holds,
+N100_K10,n_fixed_events,100,10,lr: CV reduces absolute AUROC error vs apparent,250,0.0549762411983809,0.0064076245305842,holds,
+N100_K10,n_fixed_events,100,10,calendar exceeds lr reference AUROC,250,0.031267809100981,0.0030084084646535,holds,
+N100_K10,n_fixed_events,100,10,calendar exceeds lr reference AP,250,-0.0017169795918616,0.0002749463606694,reverses,
+N100_K10,n_fixed_events,100,10,lr: pooled CV coverage below 95%,250,0.0779999999999999,0.0211720813363365,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N100_K10,n_fixed_events,100,10,lgbm: positive apparent AUROC optimism,250,0.3583046700136004,0.0025800260797576,holds,
+N100_K10,n_fixed_events,100,10,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2728044756427435,0.0048759965448381,holds,
+N100_K10,n_fixed_events,100,10,calendar exceeds lgbm reference AUROC,250,0.0716419981450498,0.0034531165665197,holds,
+N100_K10,n_fixed_events,100,10,calendar exceeds lgbm reference AP,250,0.0032611017978048,0.0002137869578793,holds,
+N100_K10,n_fixed_events,100,10,lgbm: pooled CV coverage below 95%,250,0.1179999999999999,0.0236928132054925,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N100_K10,n_fixed_events,100,10,CUSUM exceeds lr reference sensitivity (native),250,0.0714986666666666,0.0061110605565877,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.046859 (MCSE 0.016402); false alarms -0.066029 (MCSE 0.016147); no burden screen
+N100_K10,n_fixed_events,100,10,CUSUM exceeds hybrid reference sensitivity (native),250,0.0914186666666666,0.0083844108138925,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.041924 (MCSE 0.027362); false alarms -0.063282 (MCSE 0.026987); no burden screen
+N100_K10,n_fixed_events,100,10,CUSUM exceeds lgbm reference sensitivity (native),250,0.1452746666666666,0.0045309089225491,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.009930 (MCSE 0.009682); false alarms -0.016188 (MCSE 0.009445); no burden screen
+N400_K10,n_fixed_events,400,10,lr: positive apparent AUROC optimism,250,0.1308052359756928,0.0036107711941631,holds,
+N400_K10,n_fixed_events,400,10,lr: CV reduces absolute AUROC error vs apparent,250,0.0521273655915774,0.0061409937954143,holds,
+N400_K10,n_fixed_events,400,10,calendar exceeds lr reference AUROC,250,0.034852661929897,0.0026499469839584,holds,
+N400_K10,n_fixed_events,400,10,calendar exceeds lr reference AP,250,-0.0006575475141827,8.23548223604731e-05,reverses,
+N400_K10,n_fixed_events,400,10,lr: pooled CV coverage below 95%,250,0.0819999999999999,0.0214509808240381,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N400_K10,n_fixed_events,400,10,lgbm: positive apparent AUROC optimism,250,0.3476027451451163,0.0026881094570864,holds,
+N400_K10,n_fixed_events,400,10,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2636889770187747,0.0047751416023631,holds,
+N400_K10,n_fixed_events,400,10,calendar exceeds lgbm reference AUROC,250,0.0734839364140262,0.0031614081433559,holds,
+N400_K10,n_fixed_events,400,10,calendar exceeds lgbm reference AP,250,0.0007432891878809,5.513657270981839e-05,holds,
+N400_K10,n_fixed_events,400,10,lgbm: pooled CV coverage below 95%,250,0.1059999999999999,0.0229950230340686,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N400_K10,n_fixed_events,400,10,CUSUM exceeds lr reference sensitivity (native),250,0.0811061192873741,0.0060991664391567,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.044774 (MCSE 0.014172); false alarms -0.050000 (MCSE 0.014122); no burden screen
+N400_K10,n_fixed_events,400,10,CUSUM exceeds hybrid reference sensitivity (native),250,0.1058590240123934,0.0084216007376515,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.022748 (MCSE 0.023300); false alarms -0.028479 (MCSE 0.023197); no burden screen
+N400_K10,n_fixed_events,400,10,CUSUM exceeds lgbm reference sensitivity (native),250,0.1532362509682416,0.0042257656849567,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.010117 (MCSE 0.005762); false alarms 0.003490 (MCSE 0.005732); no burden screen
+N1000_K10,n_fixed_events,1000,10,lr: positive apparent AUROC optimism,250,0.116698515215374,0.0042363828088139,holds,
+N1000_K10,n_fixed_events,1000,10,lr: CV reduces absolute AUROC error vs apparent,250,0.0269056255157557,0.0070217888699678,holds,
+N1000_K10,n_fixed_events,1000,10,calendar exceeds lr reference AUROC,250,0.0444331879335615,0.0027809958756937,holds,
+N1000_K10,n_fixed_events,1000,10,calendar exceeds lr reference AP,250,-0.0003500142813879,5.206911131863672e-05,reverses,
+N1000_K10,n_fixed_events,1000,10,lr: pooled CV coverage below 95%,250,0.1179999999999999,0.0236928132054925,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N1000_K10,n_fixed_events,1000,10,lgbm: positive apparent AUROC optimism,250,0.3488436431841325,0.0028590466388972,holds,
+N1000_K10,n_fixed_events,1000,10,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2617023291934026,0.0048871866726077,holds,
+N1000_K10,n_fixed_events,1000,10,calendar exceeds lgbm reference AUROC,250,0.0888006969151372,0.0031629308499699,holds,
+N1000_K10,n_fixed_events,1000,10,calendar exceeds lgbm reference AP,250,0.0003134059573432,3.028023441275041e-05,holds,
+N1000_K10,n_fixed_events,1000,10,lgbm: pooled CV coverage below 95%,250,0.1179999999999999,0.0236928132054925,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N1000_K10,n_fixed_events,1000,10,CUSUM exceeds lr reference sensitivity (native),250,0.090592885375494,0.0069262288741333,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.067162 (MCSE 0.015826); false alarms -0.069102 (MCSE 0.015798); no burden screen
+N1000_K10,n_fixed_events,1000,10,CUSUM exceeds hybrid reference sensitivity (native),250,0.1288458498023715,0.0083076765975537,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.048845 (MCSE 0.024600); false alarms -0.051139 (MCSE 0.024566); no burden screen
+N1000_K10,n_fixed_events,1000,10,CUSUM exceeds lgbm reference sensitivity (native),250,0.1677154150197628,0.0048509708030145,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.027395 (MCSE 0.004263); false alarms 0.024863 (MCSE 0.004251); no burden screen
+N100_K5,n_fixed_prevalence,100,5,lr: positive apparent AUROC optimism,250,0.2198189900478047,0.0056206034967499,holds,
+N100_K5,n_fixed_prevalence,100,5,lr: CV reduces absolute AUROC error vs apparent,250,0.087616249377917,0.0091749737835458,holds,
+N100_K5,n_fixed_prevalence,100,5,calendar exceeds lr reference AUROC,250,0.0460739247407416,0.0050442621843794,holds,
+N100_K5,n_fixed_prevalence,100,5,calendar exceeds lr reference AP,250,0.000227270382947,0.0001635681044846,within 2 MCSE,
+N100_K5,n_fixed_prevalence,100,5,lr: pooled CV coverage below 95%,250,0.198,0.0273674975048635,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N100_K5,n_fixed_prevalence,100,5,lgbm: positive apparent AUROC optimism,250,0.3976059561273036,0.0034398458693092,holds,
+N100_K5,n_fixed_prevalence,100,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.273707707880627,0.0069295980487319,holds,
+N100_K5,n_fixed_prevalence,100,5,calendar exceeds lgbm reference AUROC,250,0.0851004620271391,0.0054072217783953,holds,
+N100_K5,n_fixed_prevalence,100,5,calendar exceeds lgbm reference AP,250,0.0023926158674249,0.0001156091060169,holds,
+N100_K5,n_fixed_prevalence,100,5,lgbm: pooled CV coverage below 95%,250,0.1459999999999999,0.0251568573132559,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N100_K5,n_fixed_prevalence,100,5,CUSUM exceeds lr reference sensitivity (native),250,0.1180506666666667,0.0075747934731346,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.022879 (MCSE 0.020255); false alarms -0.035264 (MCSE 0.020091); no burden screen
+N100_K5,n_fixed_prevalence,100,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.12992,0.0094285562807143,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.019598 (MCSE 0.028704); false alarms -0.032458 (MCSE 0.028531); no burden screen
+N100_K5,n_fixed_prevalence,100,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.16776,0.0048324823882784,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.060056 (MCSE 0.012383); false alarms -0.074610 (MCSE 0.012271); no burden screen
+N400_K20,n_fixed_prevalence,400,20,lr: positive apparent AUROC optimism,250,0.0820184075227124,0.0029757131886409,holds,
+N400_K20,n_fixed_prevalence,400,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0248360364412416,0.0045498827491966,holds,
+N400_K20,n_fixed_prevalence,400,20,calendar exceeds lr reference AUROC,250,0.0254685542021187,0.0016323037319249,holds,
+N400_K20,n_fixed_prevalence,400,20,calendar exceeds lr reference AP,250,-0.0018802593987049,0.0001423641108652,reverses,
+N400_K20,n_fixed_prevalence,400,20,lr: pooled CV coverage below 95%,250,0.0499999999999999,0.0190117275157343,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N400_K20,n_fixed_prevalence,400,20,lgbm: positive apparent AUROC optimism,250,0.2891045457613413,0.0022654442434358,holds,
+N400_K20,n_fixed_prevalence,400,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2351663191617767,0.0034785170804232,holds,
+N400_K20,n_fixed_prevalence,400,20,calendar exceeds lgbm reference AUROC,250,0.0539416622839864,0.002166463926928,holds,
+N400_K20,n_fixed_prevalence,400,20,calendar exceeds lgbm reference AP,250,0.0004427722783788,0.0001149097350675,holds,
+N400_K20,n_fixed_prevalence,400,20,lgbm: pooled CV coverage below 95%,250,0.0619999999999999,0.0199855369391714,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N400_K20,n_fixed_prevalence,400,20,CUSUM exceeds lr reference sensitivity (native),250,0.061528,0.0048793469135268,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.059133 (MCSE 0.011013); false alarms -0.067646 (MCSE 0.010938); no burden screen
+N400_K20,n_fixed_prevalence,400,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.0989466666666667,0.0071455599155016,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.025725 (MCSE 0.023394); false alarms -0.035990 (MCSE 0.023238); no burden screen
+N400_K20,n_fixed_prevalence,400,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.1134586666666667,0.0041667879299087,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.028981 (MCSE 0.004929); false alarms 0.018513 (MCSE 0.004862); no burden screen
+N1000_K50,n_fixed_prevalence,1000,50,lr: positive apparent AUROC optimism,250,0.0343834990954205,0.0018507887896885,holds,
+N1000_K50,n_fixed_prevalence,1000,50,lr: CV reduces absolute AUROC error vs apparent,250,0.0053198032148381,0.0025545759123544,holds,
+N1000_K50,n_fixed_prevalence,1000,50,calendar exceeds lr reference AUROC,250,0.0076056773568983,0.0005724137442904,holds,
+N1000_K50,n_fixed_prevalence,1000,50,calendar exceeds lr reference AP,250,-0.0029751155756996,0.0001017347044655,reverses,
+N1000_K50,n_fixed_prevalence,1000,50,lr: pooled CV coverage below 95%,250,0.0539999999999999,0.0193451009748439,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N1000_K50,n_fixed_prevalence,1000,50,lgbm: positive apparent AUROC optimism,250,0.1683460736772823,0.0014401147598533,holds,
+N1000_K50,n_fixed_prevalence,1000,50,lgbm: CV reduces absolute AUROC error vs apparent,250,0.1287188661340047,0.0025879699606971,holds,
+N1000_K50,n_fixed_prevalence,1000,50,calendar exceeds lgbm reference AUROC,250,0.0170867946933186,0.0009730780982327,holds,
+N1000_K50,n_fixed_prevalence,1000,50,calendar exceeds lgbm reference AP,250,-0.0025632446656014,0.0001180184694939,reverses,
+N1000_K50,n_fixed_prevalence,1000,50,lgbm: pooled CV coverage below 95%,250,0.1019999999999999,0.0227520244917654,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+N1000_K50,n_fixed_prevalence,1000,50,CUSUM exceeds lr reference sensitivity (native),250,0.052944,0.0033146256678788,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.036531 (MCSE 0.006814); false alarms -0.044047 (MCSE 0.006793); no burden screen
+N1000_K50,n_fixed_prevalence,1000,50,CUSUM exceeds hybrid reference sensitivity (native),250,0.0687866666666667,0.0049550006472801,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.071482 (MCSE 0.016787); false alarms -0.079750 (MCSE 0.016683); no burden screen
+N1000_K50,n_fixed_prevalence,1000,50,CUSUM exceeds lgbm reference sensitivity (native),250,0.0410453333333333,0.003202566289124,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.034178 (MCSE 0.003895); false alarms 0.028099 (MCSE 0.003852); no burden screen
+ipvnull_K5,realism_ipv,200,5,lr: positive apparent AUROC optimism,250,0.2174460274631814,0.0052701157747354,holds,
+ipvnull_K5,realism_ipv,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.097458213945411,0.0084494503206456,holds,
+ipvnull_K5,realism_ipv,200,5,calendar exceeds lr reference AUROC,250,0.055028715129305,0.0041525709295529,holds,
+ipvnull_K5,realism_ipv,200,5,calendar exceeds lr reference AP,250,0.000202198097936,8.77960968781033e-05,holds,
+ipvnull_K5,realism_ipv,200,5,lr: pooled CV coverage below 95%,250,0.1299999999999999,0.0243468906502935,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+ipvnull_K5,realism_ipv,200,5,lgbm: positive apparent AUROC optimism,250,0.4015229722279806,0.0031625206758394,holds,
+ipvnull_K5,realism_ipv,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2976688160586544,0.0054435219209232,holds,
+ipvnull_K5,realism_ipv,200,5,calendar exceeds lgbm reference AUROC,250,0.0972433625141314,0.0046456818938905,holds,
+ipvnull_K5,realism_ipv,200,5,calendar exceeds lgbm reference AP,250,0.001448530457785,5.038179299903119e-05,holds,
+ipvnull_K5,realism_ipv,200,5,lgbm: pooled CV coverage below 95%,250,0.1139999999999999,0.0234652610020767,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+ipvnull_K5,realism_ipv,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.1382523364485981,0.0075700059543676,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.036893 (MCSE 0.021084); false alarms -0.043275 (MCSE 0.021023); no burden screen
+ipvnull_K5,realism_ipv,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.1700623052959501,0.0089254386128118,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.043196 (MCSE 0.031451); false alarms -0.050279 (MCSE 0.031382); no burden screen
+ipvnull_K5,realism_ipv,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.1950467289719626,0.0042266264306641,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.090846 (MCSE 0.008281); false alarms -0.098673 (MCSE 0.008241); no burden screen
+ipvnull_K20,realism_ipv,200,20,lr: positive apparent AUROC optimism,250,0.0830012802308811,0.0027168375272202,holds,
+ipvnull_K20,realism_ipv,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0271346924040343,0.0045792488296897,holds,
+ipvnull_K20,realism_ipv,200,20,calendar exceeds lr reference AUROC,250,0.0302162576292432,0.0014718085444361,holds,
+ipvnull_K20,realism_ipv,200,20,calendar exceeds lr reference AP,250,-0.0022342096340828,0.0002475119552473,reverses,
+ipvnull_K20,realism_ipv,200,20,lr: pooled CV coverage below 95%,250,0.0619999999999999,0.0199855369391714,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+ipvnull_K20,realism_ipv,200,20,lgbm: positive apparent AUROC optimism,250,0.3028353687633723,0.002327610046421,holds,
+ipvnull_K20,realism_ipv,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2433073003618349,0.0037318378961615,holds,
+ipvnull_K20,realism_ipv,200,20,calendar exceeds lgbm reference AUROC,250,0.0622512863430218,0.0021263948146262,holds,
+ipvnull_K20,realism_ipv,200,20,calendar exceeds lgbm reference AP,250,0.0022236831411249,0.0001774131583179,holds,
+ipvnull_K20,realism_ipv,200,20,lgbm: pooled CV coverage below 95%,250,0.0579999999999999,0.0196695593815687,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+ipvnull_K20,realism_ipv,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.0796186666666667,0.0053811625118995,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.085433 (MCSE 0.014048); false alarms -0.103100 (MCSE 0.013845); no burden screen
+ipvnull_K20,realism_ipv,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.1123973333333333,0.0077990359458693,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.063492 (MCSE 0.024855); false alarms -0.084056 (MCSE 0.024425); no burden screen
+ipvnull_K20,realism_ipv,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.1248773333333333,0.0045036892297613,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.029566 (MCSE 0.006993); false alarms 0.007993 (MCSE 0.006771); no burden screen
+excursion02_K5,realism_excursion,200,5,lr: positive apparent AUROC optimism,250,0.21050954673451,0.0052678818492482,holds,
+excursion02_K5,realism_excursion,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.0864971713758441,0.0086504775560703,holds,
+excursion02_K5,realism_excursion,200,5,calendar exceeds lr reference AUROC,250,0.0385437068866654,0.0054427235297714,holds,
+excursion02_K5,realism_excursion,200,5,calendar exceeds lr reference AP,250,-6.494525623169397e-05,8.575393860500422e-05,within 2 MCSE,
+excursion02_K5,realism_excursion,200,5,lr: pooled CV coverage below 95%,250,0.1259999999999999,0.0241334975254571,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+excursion02_K5,realism_excursion,200,5,lgbm: positive apparent AUROC optimism,250,0.391736417135232,0.0033689285623999,holds,
+excursion02_K5,realism_excursion,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2780358072077912,0.0060565818421355,holds,
+excursion02_K5,realism_excursion,200,5,calendar exceeds lgbm reference AUROC,250,0.0756128756751388,0.0056860055862575,holds,
+excursion02_K5,realism_excursion,200,5,calendar exceeds lgbm reference AP,250,0.0010560749362478,6.308401234366196e-05,holds,
+excursion02_K5,realism_excursion,200,5,lgbm: pooled CV coverage below 95%,250,0.1219999999999999,0.0239155139444862,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+excursion02_K5,realism_excursion,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.1192687838884585,0.0077127269438647,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.005200 (MCSE 0.021517); false alarms -0.011644 (MCSE 0.021446); no burden screen
+excursion02_K5,realism_excursion,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.1388071262587141,0.0092035856925862,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.028333 (MCSE 0.025927); false alarms 0.021561 (MCSE 0.025827); no burden screen
+excursion02_K5,realism_excursion,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.1750673896204492,0.004298413804909,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.034189 (MCSE 0.009324); false alarms -0.041896 (MCSE 0.009301); no burden screen
+excursion02_K20,realism_excursion,200,20,lr: positive apparent AUROC optimism,250,0.0875183982228838,0.0029476866914771,holds,
+excursion02_K20,realism_excursion,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0313202887134115,0.0042029847986648,holds,
+excursion02_K20,realism_excursion,200,20,calendar exceeds lr reference AUROC,250,0.0238695279433941,0.0013570347706611,holds,
+excursion02_K20,realism_excursion,200,20,calendar exceeds lr reference AP,250,-0.0032194083702145,0.0002326944067403,reverses,
+excursion02_K20,realism_excursion,200,20,lr: pooled CV coverage below 95%,250,0.0379999999999999,0.0179530847770528,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+excursion02_K20,realism_excursion,200,20,lgbm: positive apparent AUROC optimism,250,0.2938366616362171,0.0021146000517092,holds,
+excursion02_K20,realism_excursion,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2318961532224899,0.0034005769720927,holds,
+excursion02_K20,realism_excursion,200,20,calendar exceeds lgbm reference AUROC,250,0.0521049708800012,0.002011606180486,holds,
+excursion02_K20,realism_excursion,200,20,calendar exceeds lgbm reference AP,250,0.0007950885558584,0.0002137920365451,holds,
+excursion02_K20,realism_excursion,200,20,lgbm: pooled CV coverage below 95%,250,0.1019999999999999,0.0227520244917654,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+excursion02_K20,realism_excursion,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.0649146666666666,0.0049143906407533,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.047971 (MCSE 0.011046); false alarms -0.065612 (MCSE 0.010842); no burden screen
+excursion02_K20,realism_excursion,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.0809199999999999,0.0071393163363871,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.076514 (MCSE 0.022422); false alarms -0.096133 (MCSE 0.022087); no burden screen
+excursion02_K20,realism_excursion,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.1114133333333333,0.0045141450748019,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.033583 (MCSE 0.006736); false alarms 0.012067 (MCSE 0.006515); no burden screen
+excursion08_K5,realism_excursion,200,5,lr: positive apparent AUROC optimism,250,0.2099918226867557,0.0053325355925988,holds,
+excursion08_K5,realism_excursion,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.0897606916650033,0.0086975354929694,holds,
+excursion08_K5,realism_excursion,200,5,calendar exceeds lr reference AUROC,250,0.0386889654215792,0.0054500249951451,holds,
+excursion08_K5,realism_excursion,200,5,calendar exceeds lr reference AP,250,6.745737313773118e-05,7.924314348050385e-05,within 2 MCSE,
+excursion08_K5,realism_excursion,200,5,lr: pooled CV coverage below 95%,250,0.1099999999999999,0.0232327147820606,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+excursion08_K5,realism_excursion,200,5,lgbm: positive apparent AUROC optimism,250,0.3921653764459527,0.0033571748599276,holds,
+excursion08_K5,realism_excursion,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2778192527146021,0.006055528911844,holds,
+excursion08_K5,realism_excursion,200,5,calendar exceeds lgbm reference AUROC,250,0.0759302042765968,0.0057031212460992,holds,
+excursion08_K5,realism_excursion,200,5,calendar exceeds lgbm reference AP,250,0.0010815534529562,6.140005366527925e-05,holds,
+excursion08_K5,realism_excursion,200,5,lgbm: pooled CV coverage below 95%,250,0.1419999999999999,0.0249606919891719,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+excursion08_K5,realism_excursion,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.104272656855151,0.0072892710248574,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.033980 (MCSE 0.021387); false alarms -0.039898 (MCSE 0.021328); no burden screen
+excursion08_K5,realism_excursion,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.1307451587916343,0.008601432870937,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.026752 (MCSE 0.024551); false alarms 0.020394 (MCSE 0.024465); no burden screen
+excursion08_K5,realism_excursion,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.1608830364058869,0.0042385158469911,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.048835 (MCSE 0.009987); false alarms -0.055968 (MCSE 0.009959); no burden screen
+excursion08_K20,realism_excursion,200,20,lr: positive apparent AUROC optimism,250,0.0893546559491328,0.0029332207509725,holds,
+excursion08_K20,realism_excursion,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0333333242651043,0.0041003577059141,holds,
+excursion08_K20,realism_excursion,200,20,calendar exceeds lr reference AUROC,250,0.0256907690189814,0.0013794569905053,holds,
+excursion08_K20,realism_excursion,200,20,calendar exceeds lr reference AP,250,-0.0021638510487031,0.0001898803009853,reverses,
+excursion08_K20,realism_excursion,200,20,lr: pooled CV coverage below 95%,250,0.0419999999999999,0.0183162753794296,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+excursion08_K20,realism_excursion,200,20,lgbm: positive apparent AUROC optimism,250,0.2959850690371862,0.0021476090418778,holds,
+excursion08_K20,realism_excursion,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.234250739457196,0.0033744865947128,holds,
+excursion08_K20,realism_excursion,200,20,calendar exceeds lgbm reference AUROC,250,0.054286927423952,0.002012131362973,holds,
+excursion08_K20,realism_excursion,200,20,calendar exceeds lgbm reference AP,250,0.0015910009620151,0.0001868505846789,holds,
+excursion08_K20,realism_excursion,200,20,lgbm: pooled CV coverage below 95%,250,0.1019999999999999,0.0227520244917654,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+excursion08_K20,realism_excursion,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.0533919999999999,0.0045932026405439,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.029505 (MCSE 0.010894); false alarms -0.044703 (MCSE 0.010708); no burden screen
+excursion08_K20,realism_excursion,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.0708453333333333,0.0067041969280294,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.051504 (MCSE 0.022098); false alarms -0.068597 (MCSE 0.021778); no burden screen
+excursion08_K20,realism_excursion,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.1036586666666666,0.0042073745537366,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.044092 (MCSE 0.006737); false alarms 0.024603 (MCSE 0.006515); no burden screen
+retest_K5,realism_retest,200,5,lr: positive apparent AUROC optimism,250,0.2133513855939334,0.0052620116992036,holds,
+retest_K5,realism_retest,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.090556773981825,0.0088268096345642,holds,
+retest_K5,realism_retest,200,5,calendar exceeds lr reference AUROC,250,0.0398753294104638,0.005367928911082,holds,
+retest_K5,realism_retest,200,5,calendar exceeds lr reference AP,250,-0.00038582167708,0.0001134589740306,reverses,
+retest_K5,realism_retest,200,5,lr: pooled CV coverage below 95%,250,0.1459999999999999,0.0251568573132559,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+retest_K5,realism_retest,200,5,lgbm: positive apparent AUROC optimism,250,0.3941128211885829,0.0033829744998947,holds,
+retest_K5,realism_retest,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2800521625920786,0.0058535468804901,holds,
+retest_K5,realism_retest,200,5,calendar exceeds lgbm reference AUROC,250,0.0777361459222149,0.0058630174973967,holds,
+retest_K5,realism_retest,200,5,calendar exceeds lgbm reference AP,250,0.0010713423276567,6.501905884663916e-05,holds,
+retest_K5,realism_retest,200,5,lgbm: pooled CV coverage below 95%,250,0.1459999999999999,0.0251568573132559,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+retest_K5,realism_retest,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.1114453911696359,0.0078525803523179,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.020167 (MCSE 0.020559); false alarms -0.027871 (MCSE 0.020477); no burden screen
+retest_K5,realism_retest,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.1164523625096824,0.0094019558221534,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.039096 (MCSE 0.027799); false alarms -0.046902 (MCSE 0.027685); no burden screen
+retest_K5,realism_retest,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.1641704105344694,0.0045821954877327,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.064806 (MCSE 0.009397); false alarms -0.073747 (MCSE 0.009366); no burden screen
+retest_K20,realism_retest,200,20,lr: positive apparent AUROC optimism,250,0.0886954677073267,0.002804656889926,holds,
+retest_K20,realism_retest,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0335956559805075,0.0044180791710717,holds,
+retest_K20,realism_retest,200,20,calendar exceeds lr reference AUROC,250,0.0236299212628303,0.0012876694771631,holds,
+retest_K20,realism_retest,200,20,calendar exceeds lr reference AP,250,-0.00370277840954,0.0002541972713999,reverses,
+retest_K20,realism_retest,200,20,lr: pooled CV coverage below 95%,250,0.0579999999999999,0.0196695593815687,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+retest_K20,realism_retest,200,20,lgbm: positive apparent AUROC optimism,250,0.292543275003404,0.0022191039786488,holds,
+retest_K20,realism_retest,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2312173880243843,0.0035434652082702,holds,
+retest_K20,realism_retest,200,20,calendar exceeds lgbm reference AUROC,250,0.0504886312449821,0.0020542675055902,holds,
+retest_K20,realism_retest,200,20,calendar exceeds lgbm reference AP,250,0.0003600975778147,0.0002320242037761,within 2 MCSE,
+retest_K20,realism_retest,200,20,lgbm: pooled CV coverage below 95%,250,0.0899999999999999,0.0219894096452402,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+retest_K20,realism_retest,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.0557813333333333,0.0048508617976888,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.040738 (MCSE 0.011773); false alarms -0.064862 (MCSE 0.011567); no burden screen
+retest_K20,realism_retest,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.0683066666666666,0.0072048474435282,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.070434 (MCSE 0.024354); false alarms -0.096006 (MCSE 0.023981); no burden screen
+retest_K20,realism_retest,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.0874426666666666,0.0046543668668073,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.029712 (MCSE 0.006644); false alarms 0.003992 (MCSE 0.006383); no burden screen
+subclinical025_K5,realism_subclinical,200,5,lr: positive apparent AUROC optimism,250,0.213905938872965,0.0052895222888561,holds,
+subclinical025_K5,realism_subclinical,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.0885080953823489,0.0086624847273908,holds,
+subclinical025_K5,realism_subclinical,200,5,calendar exceeds lr reference AUROC,250,0.0425846506581576,0.0053266308474132,holds,
+subclinical025_K5,realism_subclinical,200,5,calendar exceeds lr reference AP,250,0.0003349680943143,6.825853601071748e-05,holds,
+subclinical025_K5,realism_subclinical,200,5,lr: pooled CV coverage below 95%,250,0.1179999999999999,0.0236928132054925,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+subclinical025_K5,realism_subclinical,200,5,lgbm: positive apparent AUROC optimism,250,0.3961091407242688,0.0033635272245118,holds,
+subclinical025_K5,realism_subclinical,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2810358971061769,0.0060753237677161,holds,
+subclinical025_K5,realism_subclinical,200,5,calendar exceeds lgbm reference AUROC,250,0.0799984967091307,0.0057045745393642,holds,
+subclinical025_K5,realism_subclinical,200,5,calendar exceeds lgbm reference AP,250,0.0012096044840982,5.9363588523129285e-05,holds,
+subclinical025_K5,realism_subclinical,200,5,lgbm: pooled CV coverage below 95%,250,0.1339999999999999,0.0245558129942225,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+subclinical025_K5,realism_subclinical,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.0689573973663826,0.0064447597440598,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.025160 (MCSE 0.020328); false alarms -0.029717 (MCSE 0.020278); no burden screen
+subclinical025_K5,realism_subclinical,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.0890844306738962,0.0074699295631174,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.038211 (MCSE 0.024674); false alarms 0.033492 (MCSE 0.024600); no burden screen
+subclinical025_K5,realism_subclinical,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.1131928737412858,0.0034034147400279,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.054101 (MCSE 0.009511); false alarms -0.059472 (MCSE 0.009490); no burden screen
+subclinical025_K20,realism_subclinical,200,20,lr: positive apparent AUROC optimism,250,0.0906413516880348,0.0029433580401629,holds,
+subclinical025_K20,realism_subclinical,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0335765534270392,0.0042405583629457,holds,
+subclinical025_K20,realism_subclinical,200,20,calendar exceeds lr reference AUROC,250,0.0286906880803845,0.0014090628241529,holds,
+subclinical025_K20,realism_subclinical,200,20,calendar exceeds lr reference AP,250,-0.0010237383057683,0.0001730339741182,reverses,
+subclinical025_K20,realism_subclinical,200,20,lr: pooled CV coverage below 95%,250,0.0419999999999999,0.0183162753794296,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+subclinical025_K20,realism_subclinical,200,20,lgbm: positive apparent AUROC optimism,250,0.2989197436010598,0.0021905922270953,holds,
+subclinical025_K20,realism_subclinical,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.235809222655036,0.0035351985861903,holds,
+subclinical025_K20,realism_subclinical,200,20,calendar exceeds lgbm reference AUROC,250,0.0578502682532878,0.0020643416728618,holds,
+subclinical025_K20,realism_subclinical,200,20,calendar exceeds lgbm reference AP,250,0.0025014552096521,0.0001652732905849,holds,
+subclinical025_K20,realism_subclinical,200,20,lgbm: pooled CV coverage below 95%,250,0.1179999999999999,0.0236928132054925,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+subclinical025_K20,realism_subclinical,200,20,CUSUM exceeds lr reference sensitivity (native),250,0.042192,0.0036781980183514,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.034957 (MCSE 0.010669); false alarms -0.049408 (MCSE 0.010555); no burden screen
+subclinical025_K20,realism_subclinical,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,0.0544186666666666,0.0060560584563537,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.073547 (MCSE 0.022729); false alarms -0.089319 (MCSE 0.022460); no burden screen
+subclinical025_K20,realism_subclinical,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,0.0852213333333333,0.003395789653894,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.040616 (MCSE 0.006900); false alarms 0.023087 (MCSE 0.006739); no burden screen
+easy_K5,bracket_easy,200,5,lr: positive apparent AUROC optimism,250,0.0713889717477774,0.0036008528750325,holds,
+easy_K5,bracket_easy,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.0034942018398581,0.0050337087803796,within 2 MCSE,
+easy_K5,bracket_easy,200,5,calendar exceeds lr reference AUROC,250,-0.1601274099234374,0.0061718497202902,reverses,
+easy_K5,bracket_easy,200,5,calendar exceeds lr reference AP,250,-0.1634428769500577,0.0020429190789377,reverses,
+easy_K5,bracket_easy,200,5,lr: pooled CV coverage below 95%,250,0.0779999999999999,0.0211720813363365,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+easy_K5,bracket_easy,200,5,lgbm: positive apparent AUROC optimism,250,0.1883504737450073,0.0014706706960291,holds,
+easy_K5,bracket_easy,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.1119578651940243,0.0040344989860675,holds,
+easy_K5,bracket_easy,200,5,calendar exceeds lgbm reference AUROC,250,-0.1280389334643831,0.006358865731739,reverses,
+easy_K5,bracket_easy,200,5,calendar exceeds lgbm reference AP,250,-0.1005378840995158,0.0025619301454339,reverses,
+easy_K5,bracket_easy,200,5,lgbm: pooled CV coverage below 95%,250,0.0619999999999999,0.0199855369391714,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+easy_K5,bracket_easy,200,5,CUSUM exceeds lr reference sensitivity (native),250,0.003408210689388,0.0032181993904976,within 2 MCSE,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.031220 (MCSE 0.015113); false alarms -0.067884 (MCSE 0.015076); no burden screen
+easy_K5,bracket_easy,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,0.0201425251742835,0.0043128146399705,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.063316 (MCSE 0.019695); false alarms -0.099896 (MCSE 0.019663); no burden screen
+easy_K5,bracket_easy,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,0.1041859024012393,0.0082221236531748,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.028612 (MCSE 0.007413); false alarms -0.068012 (MCSE 0.007300); no burden screen
+easy_K10,bracket_easy,200,10,lr: positive apparent AUROC optimism,250,0.0424277101604042,0.0030870764487398,holds,
+easy_K10,bracket_easy,200,10,lr: CV reduces absolute AUROC error vs apparent,250,0.0010486898101441,0.003395996174185,within 2 MCSE,
+easy_K10,bracket_easy,200,10,calendar exceeds lr reference AUROC,250,-0.1545393497353866,0.0038816816770227,reverses,
+easy_K10,bracket_easy,200,10,calendar exceeds lr reference AP,250,-0.2451578399349009,0.001634958873919,reverses,
+easy_K10,bracket_easy,200,10,lr: pooled CV coverage below 95%,250,0.0819999999999999,0.0214509808240381,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+easy_K10,bracket_easy,200,10,lgbm: positive apparent AUROC optimism,250,0.1548128895282811,0.0011686783865263,holds,
+easy_K10,bracket_easy,200,10,lgbm: CV reduces absolute AUROC error vs apparent,250,0.093007744703341,0.0033987413592775,holds,
+easy_K10,bracket_easy,200,10,calendar exceeds lgbm reference AUROC,250,-0.134720996722939,0.0037869324370755,reverses,
+easy_K10,bracket_easy,200,10,calendar exceeds lgbm reference AP,250,-0.2036323049652551,0.002407686232629,reverses,
+easy_K10,bracket_easy,200,10,lgbm: pooled CV coverage below 95%,250,0.0659999999999999,0.0202934298030838,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+easy_K10,bracket_easy,200,10,CUSUM exceeds lr reference sensitivity (native),250,-0.0089173333333333,0.002135384984001,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.019995 (MCSE 0.013764); false alarms -0.085996 (MCSE 0.013641); no burden screen
+easy_K10,bracket_easy,200,10,CUSUM exceeds hybrid reference sensitivity (native),250,0.0031333333333333,0.0025248282510809,within 2 MCSE,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.012377 (MCSE 0.010790); false alarms -0.077218 (MCSE 0.010664); no burden screen
+easy_K10,bracket_easy,200,10,CUSUM exceeds lgbm reference sensitivity (native),250,0.0440053333333333,0.0051354952828416,holds,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.027326 (MCSE 0.005894); false alarms -0.041044 (MCSE 0.005612); no burden screen
+easy_K20,bracket_easy,200,20,lr: positive apparent AUROC optimism,250,0.0318215628590847,0.0021599635346004,holds,
+easy_K20,bracket_easy,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0062230246435615,0.0019695963686681,holds,
+easy_K20,bracket_easy,200,20,calendar exceeds lr reference AUROC,250,-0.1499084519298414,0.0003714413595038,reverses,
+easy_K20,bracket_easy,200,20,calendar exceeds lr reference AP,250,-0.3577549173845996,0.0009791478179462,reverses,
+easy_K20,bracket_easy,200,20,lr: pooled CV coverage below 95%,250,0.0459999999999999,0.0186689614194771,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+easy_K20,bracket_easy,200,20,lgbm: positive apparent AUROC optimism,250,0.1259018006168733,0.0009176584211814,holds,
+easy_K20,bracket_easy,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.0860466851602335,0.0022083904672012,holds,
+easy_K20,bracket_easy,200,20,calendar exceeds lgbm reference AUROC,250,-0.1395482882543651,0.0006396912636676,reverses,
+easy_K20,bracket_easy,200,20,calendar exceeds lgbm reference AP,250,-0.3396309000535705,0.0015372519442649,reverses,
+easy_K20,bracket_easy,200,20,lgbm: pooled CV coverage below 95%,250,0.0619999999999999,0.0199855369391714,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+easy_K20,bracket_easy,200,20,CUSUM exceeds lr reference sensitivity (native),250,-0.0471946666666666,0.0017152619568288,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.011982 (MCSE 0.009882); false alarms -0.099767 (MCSE 0.009575); no burden screen
+easy_K20,bracket_easy,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,-0.0332719999999999,0.0019390201806696,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.000958 (MCSE 0.006145); false alarms -0.108420 (MCSE 0.005925); no burden screen
+easy_K20,bracket_easy,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,-0.0246586666666666,0.0033340753808586,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.025909 (MCSE 0.004964); false alarms -0.087502 (MCSE 0.004409); no burden screen
+easy_K40,bracket_easy,200,40,lr: positive apparent AUROC optimism,250,0.019899778006938,0.001652598815875,holds,
+easy_K40,bracket_easy,200,40,lr: CV reduces absolute AUROC error vs apparent,250,0.0051108041398262,0.0012519075386396,holds,
+easy_K40,bracket_easy,200,40,calendar exceeds lr reference AUROC,250,-0.1677189520793294,0.0002657870344083,reverses,
+easy_K40,bracket_easy,200,40,calendar exceeds lr reference AP,250,-0.4344390533710457,0.0005574425739628,reverses,
+easy_K40,bracket_easy,200,40,lr: pooled CV coverage below 95%,250,0.0339999999999999,0.0175787385267763,within 2 MCSE,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+easy_K40,bracket_easy,200,40,lgbm: positive apparent AUROC optimism,250,0.0915433075104561,0.0009188445255514,holds,
+easy_K40,bracket_easy,200,40,lgbm: CV reduces absolute AUROC error vs apparent,250,0.0662446300300853,0.0016871418525592,holds,
+easy_K40,bracket_easy,200,40,calendar exceeds lgbm reference AUROC,250,-0.1640206802884558,0.0004812216588007,reverses,
+easy_K40,bracket_easy,200,40,calendar exceeds lgbm reference AP,250,-0.4297360935505502,0.0008280909018683,reverses,
+easy_K40,bracket_easy,200,40,lgbm: pooled CV coverage below 95%,250,0.0499999999999999,0.0190117275157343,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+easy_K40,bracket_easy,200,40,CUSUM exceeds lr reference sensitivity (native),250,-0.1259413333333333,0.0019614309886985,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.003053 (MCSE 0.006426); false alarms -0.099036 (MCSE 0.005895); no burden screen
+easy_K40,bracket_easy,200,40,CUSUM exceeds hybrid reference sensitivity (native),250,-0.1095759999999999,0.0019754420441938,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.018366 (MCSE 0.004638); false alarms -0.081153 (MCSE 0.003978); no burden screen
+easy_K40,bracket_easy,200,40,CUSUM exceeds lgbm reference sensitivity (native),250,-0.1143813333333333,0.0030166637647445,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.017351 (MCSE 0.004191); false alarms -0.084587 (MCSE 0.002808); no burden screen
+hard_K5,bracket_hard,200,5,lr: positive apparent AUROC optimism,250,0.2484291859660012,0.0050577554350181,holds,
+hard_K5,bracket_hard,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.1179818206638377,0.0086342618633017,holds,
+hard_K5,bracket_hard,200,5,calendar exceeds lr reference AUROC,250,0.0760682298893728,0.005198620137284,holds,
+hard_K5,bracket_hard,200,5,calendar exceeds lr reference AP,250,0.0011678233852476,5.036706981839093e-05,holds,
+hard_K5,bracket_hard,200,5,lr: pooled CV coverage below 95%,250,0.1819999999999999,0.0267500703748652,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+hard_K5,bracket_hard,200,5,lgbm: positive apparent AUROC optimism,250,0.4118306093569685,0.0034035911367275,holds,
+hard_K5,bracket_hard,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.3021170464753279,0.0059838711203246,holds,
+hard_K5,bracket_hard,200,5,calendar exceeds lgbm reference AUROC,250,0.0965573826366931,0.0055736561144066,holds,
+hard_K5,bracket_hard,200,5,calendar exceeds lgbm reference AP,250,0.0015199440250134,5.35800593371297e-05,holds,
+hard_K5,bracket_hard,200,5,lgbm: pooled CV coverage below 95%,250,0.0939999999999999,0.0222494077354502,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+hard_K5,bracket_hard,200,5,CUSUM exceeds lr reference sensitivity (native),250,-0.0102122385747482,0.0016227692718182,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.025945 (MCSE 0.010205); false alarms -0.026208 (MCSE 0.010191); no burden screen
+hard_K5,bracket_hard,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,-0.0104384198295894,0.0019356565784914,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.026366 (MCSE 0.016119); false alarms -0.026645 (MCSE 0.016103); no burden screen
+hard_K5,bracket_hard,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,-0.0049883810999225,0.0011749939477928,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.088683 (MCSE 0.009253); false alarms -0.089093 (MCSE 0.009246); no burden screen
+hard_K10,bracket_hard,200,10,lr: positive apparent AUROC optimism,250,0.1705061773099787,0.0040093576348376,holds,
+hard_K10,bracket_hard,200,10,lr: CV reduces absolute AUROC error vs apparent,250,0.0799707790876912,0.0068219379397848,holds,
+hard_K10,bracket_hard,200,10,calendar exceeds lr reference AUROC,250,0.0698301442386966,0.0036287056359935,holds,
+hard_K10,bracket_hard,200,10,calendar exceeds lr reference AP,250,0.0020561796228326,7.574363526783131e-05,holds,
+hard_K10,bracket_hard,200,10,lr: pooled CV coverage below 95%,250,0.1019999999999999,0.0227520244917654,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+hard_K10,bracket_hard,200,10,lgbm: positive apparent AUROC optimism,250,0.3787677148910727,0.0029896025903965,holds,
+hard_K10,bracket_hard,200,10,lgbm: CV reduces absolute AUROC error vs apparent,250,0.287065977003946,0.0050948778563967,holds,
+hard_K10,bracket_hard,200,10,calendar exceeds lgbm reference AUROC,250,0.0935980091263446,0.0040591879509921,holds,
+hard_K10,bracket_hard,200,10,calendar exceeds lgbm reference AP,250,0.002852641039539,8.460499793477508e-05,holds,
+hard_K10,bracket_hard,200,10,lgbm: pooled CV coverage below 95%,250,0.1259999999999999,0.0241334975254571,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+hard_K10,bracket_hard,200,10,CUSUM exceeds lr reference sensitivity (native),250,-0.0173306666666666,0.0011704802722929,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.049284 (MCSE 0.008239); false alarms -0.049564 (MCSE 0.008220); no burden screen
+hard_K10,bracket_hard,200,10,CUSUM exceeds hybrid reference sensitivity (native),250,-0.0178479999999999,0.0014683646104368,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.041484 (MCSE 0.013314); false alarms -0.041729 (MCSE 0.013290); no burden screen
+hard_K10,bracket_hard,200,10,CUSUM exceeds lgbm reference sensitivity (native),250,-0.0062453333333333,0.000914454871838,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.022576 (MCSE 0.006810); false alarms -0.023131 (MCSE 0.006800); no burden screen
+hard_K20,bracket_hard,200,20,lr: positive apparent AUROC optimism,250,0.1185966585600581,0.0027770890777116,holds,
+hard_K20,bracket_hard,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0596286382992649,0.0044658016980523,holds,
+hard_K20,bracket_hard,200,20,calendar exceeds lr reference AUROC,250,0.0569236645657454,0.0015791678142154,holds,
+hard_K20,bracket_hard,200,20,calendar exceeds lr reference AP,250,0.0033856552021403,9.870177378996116e-05,holds,
+hard_K20,bracket_hard,200,20,lr: pooled CV coverage below 95%,250,0.0419999999999999,0.0183162753794296,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+hard_K20,bracket_hard,200,20,lgbm: positive apparent AUROC optimism,250,0.3161643303445369,0.0023658513898731,holds,
+hard_K20,bracket_hard,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.25732808632603,0.0037806049596227,holds,
+hard_K20,bracket_hard,200,20,calendar exceeds lgbm reference AUROC,250,0.0742953574116036,0.0022388781707552,holds,
+hard_K20,bracket_hard,200,20,calendar exceeds lgbm reference AP,250,0.0046656614913239,0.000127026648577,holds,
+hard_K20,bracket_hard,200,20,lgbm: pooled CV coverage below 95%,250,0.0779999999999999,0.0211720813363365,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+hard_K20,bracket_hard,200,20,CUSUM exceeds lr reference sensitivity (native),250,-0.0236346666666666,0.0010686926008239,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.012143 (MCSE 0.007261); false alarms 0.013103 (MCSE 0.007227); no burden screen
+hard_K20,bracket_hard,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,-0.0281706666666666,0.0015494320843538,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.025448 (MCSE 0.012022); false alarms -0.024152 (MCSE 0.011946); no burden screen
+hard_K20,bracket_hard,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,-0.0126346666666666,0.0009411166153631,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.031524 (MCSE 0.006497); false alarms 0.031649 (MCSE 0.006463); no burden screen
+hard_K40,bracket_hard,200,40,lr: positive apparent AUROC optimism,250,0.0751649470767457,0.0021198098983456,holds,
+hard_K40,bracket_hard,200,40,lr: CV reduces absolute AUROC error vs apparent,250,0.0320868502398433,0.0033677135621254,holds,
+hard_K40,bracket_hard,200,40,calendar exceeds lr reference AUROC,250,0.0346100759946974,0.0010434265177548,holds,
+hard_K40,bracket_hard,200,40,calendar exceeds lr reference AP,250,0.0027885502714952,0.00014397290228,holds,
+hard_K40,bracket_hard,200,40,lr: pooled CV coverage below 95%,250,0.0779999999999999,0.0211720813363365,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+hard_K40,bracket_hard,200,40,lgbm: positive apparent AUROC optimism,250,0.2438784100719633,0.0016592398661241,holds,
+hard_K40,bracket_hard,200,40,lgbm: CV reduces absolute AUROC error vs apparent,250,0.1993386536767312,0.0030017705468417,holds,
+hard_K40,bracket_hard,200,40,calendar exceeds lgbm reference AUROC,250,0.0462631914280873,0.0014029326409685,holds,
+hard_K40,bracket_hard,200,40,calendar exceeds lgbm reference AP,250,0.0056750887724456,0.0001791266066405,holds,
+hard_K40,bracket_hard,200,40,lgbm: pooled CV coverage below 95%,250,0.1139999999999999,0.0234652610020767,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+hard_K40,bracket_hard,200,40,CUSUM exceeds lr reference sensitivity (native),250,-0.018552,0.0007921236725026,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.009395 (MCSE 0.006369); false alarms -0.008099 (MCSE 0.006302); no burden screen
+hard_K40,bracket_hard,200,40,CUSUM exceeds hybrid reference sensitivity (native),250,-0.0232826666666666,0.00107896377479,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.050728 (MCSE 0.009323); false alarms -0.048349 (MCSE 0.009214); no burden screen
+hard_K40,bracket_hard,200,40,CUSUM exceeds lgbm reference sensitivity (native),250,-0.0104453333333333,0.0008357365892351,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.025528 (MCSE 0.006938); false alarms 0.025181 (MCSE 0.006855); no burden screen
+nullsignal_K5,control_null_signal,200,5,lr: positive apparent AUROC optimism,250,0.2196037149623988,0.0053804732210584,holds,
+nullsignal_K5,control_null_signal,200,5,lr: CV reduces absolute AUROC error vs apparent,250,0.0943244956695123,0.0088226775379277,holds,
+nullsignal_K5,control_null_signal,200,5,calendar exceeds lr reference AUROC,250,0.049123271776376,0.0051938648110873,holds,
+nullsignal_K5,control_null_signal,200,5,calendar exceeds lr reference AP,250,0.000787239026837,5.581817380802547e-05,holds,
+nullsignal_K5,control_null_signal,200,5,lr: pooled CV coverage below 95%,250,0.1139999999999999,0.0234652610020767,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+nullsignal_K5,control_null_signal,200,5,lgbm: positive apparent AUROC optimism,250,0.4031067177427749,0.0034213734078772,holds,
+nullsignal_K5,control_null_signal,200,5,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2862804249524306,0.0059591673358571,holds,
+nullsignal_K5,control_null_signal,200,5,calendar exceeds lgbm reference AUROC,250,0.0869161214728179,0.0056829461193179,holds,
+nullsignal_K5,control_null_signal,200,5,calendar exceeds lgbm reference AP,250,0.0013835741219847,5.505458543878953e-05,holds,
+nullsignal_K5,control_null_signal,200,5,lgbm: pooled CV coverage below 95%,250,0.1459999999999999,0.0251568573132559,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+nullsignal_K5,control_null_signal,200,5,CUSUM exceeds lr reference sensitivity (native),250,-0.0902277304415181,0.0051919403567319,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.030941 (MCSE 0.020195); false alarms -0.030016 (MCSE 0.020159); no burden screen
+nullsignal_K5,control_null_signal,200,5,CUSUM exceeds hybrid reference sensitivity (native),250,-0.0719628195197521,0.0063238009117316,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.033271 (MCSE 0.026018); false alarms 0.034091 (MCSE 0.025965); no burden screen
+nullsignal_K5,control_null_signal,200,5,CUSUM exceeds lgbm reference sensitivity (native),250,-0.0636498838109992,0.0022285100600579,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.044745 (MCSE 0.009454); false alarms -0.043943 (MCSE 0.009443); no burden screen
+nullsignal_K20,control_null_signal,200,20,lr: positive apparent AUROC optimism,250,0.0935126039825045,0.0029318204767269,holds,
+nullsignal_K20,control_null_signal,200,20,lr: CV reduces absolute AUROC error vs apparent,250,0.0357729650679214,0.004431264237265,holds,
+nullsignal_K20,control_null_signal,200,20,calendar exceeds lr reference AUROC,250,0.0333363737939384,0.0014282823882763,holds,
+nullsignal_K20,control_null_signal,200,20,calendar exceeds lr reference AP,250,0.0011545302173678,0.0001265971729314,holds,
+nullsignal_K20,control_null_signal,200,20,lr: pooled CV coverage below 95%,250,0.0499999999999999,0.0190117275157343,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+nullsignal_K20,control_null_signal,200,20,lgbm: positive apparent AUROC optimism,250,0.3068948033396149,0.0022403036993921,holds,
+nullsignal_K20,control_null_signal,200,20,lgbm: CV reduces absolute AUROC error vs apparent,250,0.2431123483439556,0.0034554398332749,holds,
+nullsignal_K20,control_null_signal,200,20,calendar exceeds lgbm reference AUROC,250,0.0652821159268996,0.0021160298622846,holds,
+nullsignal_K20,control_null_signal,200,20,calendar exceeds lgbm reference AP,250,0.0038545178820742,0.0001414741728147,holds,
+nullsignal_K20,control_null_signal,200,20,lgbm: pooled CV coverage below 95%,250,0.1019999999999999,0.0227520244917654,holds,Coverage conditional on defined interval; MCSE not a clinical confidence interval
+nullsignal_K20,control_null_signal,200,20,CUSUM exceeds lr reference sensitivity (native),250,-0.093792,0.0027854734594991,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.041215 (MCSE 0.011857); false alarms -0.036179 (MCSE 0.011775); no burden screen
+nullsignal_K20,control_null_signal,200,20,CUSUM exceeds hybrid reference sensitivity (native),250,-0.086512,0.0047201604462251,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden -0.047658 (MCSE 0.020617); false alarms -0.042528 (MCSE 0.020413); no burden screen
+nullsignal_K20,control_null_signal,200,20,CUSUM exceeds lgbm reference sensitivity (native),250,-0.0575893333333333,0.0017492934987465,reverses,native reset-each CUSUM; paired CUSUM minus comparison: total burden 0.043467 (MCSE 0.007319); false alarms 0.047221 (MCSE 0.007279); no burden screen

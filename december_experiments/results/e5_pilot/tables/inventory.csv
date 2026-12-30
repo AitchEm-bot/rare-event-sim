@@ -1,0 +1,8 @@
+scenario,n_replicates
+core_K10,10
+core_K20,10
+core_K40,10
+core_K5,10
+nullsignal_K20,10
+nullsignal_K40,10
+nullsignal_K5,10

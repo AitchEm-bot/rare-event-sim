@@ -1,0 +1,7 @@
+scenario,completed_valid,target,missing,raw_files
+e6_core_N1600_K160,99,250,151,99
+e6_core_N400_K40,250,250,0,250
+e6_core_N800_K80,250,250,0,250
+e6_null_N1600_K160,50,250,200,50
+e6_null_N400_K40,50,250,200,50
+e6_null_N800_K80,50,250,200,50

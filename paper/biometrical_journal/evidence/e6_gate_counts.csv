@@ -1,0 +1,9 @@
+stage,no_creatinine_signal,metric,cells,correct_decision_80_point,correct_decision_80_lower95,paired_bias_mcse_le_001,mean_burden_gate,coverage_min,coverage_max,max_bias_mcse
+E6_all250,False,auroc,18,0,0,18,NA,0.832,0.968,0.0031402593136569
+E6_all250,False,sensitivity,108,0,0,108,0,0.528,0.96,0.006531686257427
+E6_all250,True,auroc,18,0,0,18,NA,0.82,0.972,0.0032261075857831
+E6_all250,True,sensitivity,108,11,4,105,0,0.476,0.936,0.0112131730983876
+E6_new200,False,auroc,18,0,0,18,NA,0.83,0.965,0.0035758276785281
+E6_new200,False,sensitivity,108,0,0,108,0,0.55,0.97,0.0071115750088601
+E6_new200,True,auroc,18,0,0,18,NA,0.82,0.97,0.0035651304849059
+E6_new200,True,sensitivity,108,10,4,101,0,0.485,0.945,0.0122564571320332

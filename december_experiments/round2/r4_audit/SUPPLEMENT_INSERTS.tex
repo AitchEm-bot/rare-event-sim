@@ -1,0 +1,27 @@
+% Suggested supporting-information additions; insert after the paired decision experiments.
+\begin{table}[p]
+\centering\small
+\caption{Mean AUROC selection regret under point-based selection, interval-based selection and always retaining the comparator in the primary paired-comparison experiment (500 replicates per scenario). Positive policy differences indicate higher regret. Parentheses contain paired MCSEs.}\label{tab:regret-default}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{rlrrrrr}
+\toprule
+$K$ & Contrast & Point & Interval & Default & Interval--point (MCSE) & Default--point (MCSE) \\
+\midrule
+5 & LR--calendar & 0.0291 & 0.0148 & 0.0122 & $-0.0143$ (0.00238) & $-0.0169$ (0.00295) \\
+10 & LR--calendar & 0.0181 & 0.0051 & 0.0036 & $-0.0130$ (0.00181) & $-0.0145$ (0.00196) \\
+20 & LR--calendar & 0.0100 & 0.0005 & 0.00004 & $-0.0095$ (0.00080) & $-0.0099$ (0.00086) \\
+40 & LR--calendar & 0.0051 & 0.0032 & 0.0031 & $-0.0019$ (0.00037) & $-0.0019$ (0.00038) \\
+5 & Hybrid--LR & 0.0117 & 0.0120 & 0.0118 & $+0.0004$ (0.00065) & $+0.0002$ (0.00079) \\
+10 & Hybrid--LR & 0.0113 & 0.0112 & 0.0111 & $-0.0001$ (0.00053) & $-0.0001$ (0.00060) \\
+20 & Hybrid--LR & 0.0086 & 0.0116 & 0.0116 & $+0.0030$ (0.00038) & $+0.0030$ (0.00042) \\
+40 & Hybrid--LR & 0.0066 & 0.0101 & 0.0102 & $+0.0035$ (0.00030) & $+0.0035$ (0.00032) \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+% Copy riskset_prevalence_K20.pdf to figures before inserting.
+\begin{figure}[p]\centering
+\includegraphics[width=.90\textwidth]{figures/riskset_prevalence_K20.pdf}
+\caption{Weighted prevalence of 30-day rejection outcomes among eligible landmarks by day, with 20 development event patients in three independent synthetic reference-cohort timing mechanisms. This is a retrospective analysis of the reference risk sets, not a clinical estimate.}\label{fig:riskset}
+\end{figure}

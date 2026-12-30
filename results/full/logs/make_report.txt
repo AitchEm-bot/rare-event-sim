@@ -1,0 +1,128 @@
+summarised N1000_K10: 250 replicates
+summarised N1000_K50: 250 replicates
+summarised N100_K10: 250 replicates
+summarised N100_K5: 250 replicates
+summarised N400_K10: 250 replicates
+summarised N400_K20: 250 replicates
+summarised core_K10: 500 replicates
+summarised core_K20: 500 replicates
+summarised core_K40: 500 replicates
+summarised core_K5: 1000 replicates
+summarised easy_K10: 250 replicates
+summarised easy_K20: 250 replicates
+summarised easy_K40: 250 replicates
+summarised easy_K5: 250 replicates
+summarised excursion02_K20: 250 replicates
+summarised excursion02_K5: 250 replicates
+summarised excursion08_K20: 250 replicates
+summarised excursion08_K5: 250 replicates
+summarised freqintensive_K20: 250 replicates
+summarised freqintensive_K5: 250 replicates
+summarised freqsparse_K20: 250 replicates
+summarised freqsparse_K5: 250 replicates
+summarised hard_K10: 250 replicates
+summarised hard_K20: 250 replicates
+summarised hard_K40: 250 replicates
+summarised hard_K5: 250 replicates
+summarised ipvnull_K20: 250 replicates
+summarised ipvnull_K5: 250 replicates
+summarised missing000_K20: 250 replicates
+summarised missing000_K5: 250 replicates
+summarised missing030_K20: 250 replicates
+summarised missing030_K5: 250 replicates
+summarised noise005_K20: 250 replicates
+summarised noise005_K5: 250 replicates
+summarised noise010_K20: 250 replicates
+summarised noise010_K5: 250 replicates
+summarised nullsignal_K20: 250 replicates
+summarised nullsignal_K5: 250 replicates
+summarised prodrome28_K20: 250 replicates
+summarised prodrome28_K5: 250 replicates
+summarised prodrome7_K20: 250 replicates
+summarised prodrome7_K5: 250 replicates
+summarised retest_K20: 250 replicates
+summarised retest_K5: 250 replicates
+summarised signal015_K20: 250 replicates
+summarised signal015_K5: 250 replicates
+summarised signal050_K20: 250 replicates
+summarised signal050_K5: 250 replicates
+summarised subclinical025_K20: 250 replicates
+summarised subclinical025_K5: 250 replicates
+{
+ "replicates": {
+  "N1000_K10": 250,
+  "N1000_K50": 250,
+  "N100_K10": 250,
+  "N100_K5": 250,
+  "N400_K10": 250,
+  "N400_K20": 250,
+  "core_K10": 500,
+  "core_K20": 500,
+  "core_K40": 500,
+  "core_K5": 1000,
+  "easy_K10": 250,
+  "easy_K20": 250,
+  "easy_K40": 250,
+  "easy_K5": 250,
+  "excursion02_K20": 250,
+  "excursion02_K5": 250,
+  "excursion08_K20": 250,
+  "excursion08_K5": 250,
+  "freqintensive_K20": 250,
+  "freqintensive_K5": 250,
+  "freqsparse_K20": 250,
+  "freqsparse_K5": 250,
+  "hard_K10": 250,
+  "hard_K20": 250,
+  "hard_K40": 250,
+  "hard_K5": 250,
+  "ipvnull_K20": 250,
+  "ipvnull_K5": 250,
+  "missing000_K20": 250,
+  "missing000_K5": 250,
+  "missing030_K20": 250,
+  "missing030_K5": 250,
+  "noise005_K20": 250,
+  "noise005_K5": 250,
+  "noise010_K20": 250,
+  "noise010_K5": 250,
+  "nullsignal_K20": 250,
+  "nullsignal_K5": 250,
+  "prodrome28_K20": 250,
+  "prodrome28_K5": 250,
+  "prodrome7_K20": 250,
+  "prodrome7_K5": 250,
+  "retest_K20": 250,
+  "retest_K5": 250,
+  "signal015_K20": 250,
+  "signal015_K5": 250,
+  "signal050_K20": 250,
+  "signal050_K5": 250,
+  "subclinical025_K20": 250,
+  "subclinical025_K5": 250
+ },
+ "figures": [
+  "fig_optimism_vs_events",
+  "fig_optimism_vs_events({'metric': 'auprc'})",
+  "fig_optimism_vs_events({'metric': 'slope'})",
+  "fig_seed_variance",
+  "fig_amoc",
+  "fig_horizon",
+  "fig_coverage",
+  "fig_ranking",
+  "fig_arms",
+  "fig_monitoring_internal_vs_true",
+  "fig_n_arm",
+  "fig_optimism_vs_events({'prefix': 'easy_K', 'name': 'figS_optimism_easy_bracket'})",
+  "fig_optimism_vs_events({'prefix': 'hard_K', 'name': 'figS_optimism_hard_bracket'})"
+ ],
+ "tables": [
+  "table2_core_auroc_h30",
+  "table2b_core_auprc_h30",
+  "table3_calibration_h30",
+  "table4_monitoring",
+  "table5_ranking_h30",
+  "table6_fidelity",
+  "table1_scenarios"
+ ]
+}

@@ -1,0 +1,10 @@
+run,frozen_engine,raw_replicate_files,source_hashes_matched
+e5_full,paired,3500,20
+e6_pilot,paired,300,19
+e6_full,paired,1500,20
+e1_e2_e8_pilot,extensions,240,20
+new_monitor_pilot,extensions,130,21
+validation_pilot,extensions,20,20
+validation_pilot_extend,extensions,20,21
+calendar_ncv_pilot,extensions,40,21
+e4/pilot,fixed_grid,40,21

@@ -1,0 +1,32 @@
+\begin{tableorg}[htbp]
+\centering\scriptsize
+\caption{Uncertainty of internal (5-fold CV) estimates of monitoring performance (pre-specified; core grid, 0.5 alarm episodes per patient-year, study window $[E-30,E-1]$). Each CV estimate is compared with the same replicate's final method on the test cohort (in brackets: mean or SD of the test values). Exact CI: Clopper--Pearson 95\% interval for the estimated sensitivity $j/K$; coverage of the test value and mean width. Lead: RMSE (days) of the median lead over replicates with a detection in both. Selection: whether CV sensitivity picks the truly most sensitive of the four burden-matched monitors (ties broken at random), the share of replicates with tied CV sensitivities at the maximum, and the mean loss in test sensitivity from the CV choice.}\label{tab:monuncert}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}clrrrrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{5}{c}{Sensitivity} & \multicolumn{2}{c}{False alarms per patient-year} & Lead & \multicolumn{3}{c}{Selection of a monitor} \\
+\cmidrule(lr){3-7}\cmidrule(lr){8-9}\cmidrule(lr){11-13}
+$K$ & Method & CV mean (test) & CV SD (test) & RMSE & Exact CI cover. & Width & CV SD (test) & RMSE & RMSE & P(correct) & Ties & Regret \\
+\midrule
+\multirow{4}{*}{5} & LR & 0.14 (0.22) & 0.19 (0.12) & 0.21 & 0.96 & 0.62 & 0.01 (0.32) & 0.32 & 8.5 & \multirow{4}{*}{0.43} & \multirow{4}{*}{0.39} & \multirow{4}{*}{0.079} \\
+ & LightGBM & 0.14 (0.17) & 0.17 (0.07) & 0.16 & 0.99 & 0.63 & 0.00 (0.12) & 0.14 & 9.0 &  & &  \\
+ & Hybrid & 0.15 (0.21) & 0.19 (0.15) & 0.21 & 0.95 & 0.63 & 0.01 (0.44) & 0.44 & 8.4 &  & &  \\
+ & CUSUM & 0.33 (0.33) & 0.21 (0.02) & 0.21 & 0.99 & 0.73 & 0.02 (0.08) & 0.08 & 4.8 &  & &  \\
+\midrule
+\multirow{4}{*}{10} & LR & 0.17 (0.25) & 0.14 (0.11) & 0.16 & 0.96 & 0.48 & 0.01 (0.30) & 0.31 & 7.8 & \multirow{4}{*}{0.45} & \multirow{4}{*}{0.24} & \multirow{4}{*}{0.060} \\
+ & LightGBM & 0.15 (0.17) & 0.14 (0.07) & 0.13 & 0.99 & 0.46 & 0.01 (0.09) & 0.09 & 8.0 &  & &  \\
+ & Hybrid & 0.16 (0.22) & 0.15 (0.14) & 0.18 & 0.89 & 0.46 & 0.01 (0.42) & 0.42 & 8.3 &  & &  \\
+ & CUSUM & 0.31 (0.32) & 0.14 (0.02) & 0.14 & 0.98 & 0.57 & 0.02 (0.08) & 0.08 & 3.3 &  & &  \\
+\midrule
+\multirow{4}{*}{20} & LR & 0.21 (0.26) & 0.11 (0.07) & 0.11 & 0.94 & 0.37 & 0.01 (0.17) & 0.18 & 6.9 & \multirow{4}{*}{0.45} & \multirow{4}{*}{0.22} & \multirow{4}{*}{0.044} \\
+ & LightGBM & 0.19 (0.20) & 0.11 (0.07) & 0.10 & 0.95 & 0.35 & 0.01 (0.08) & 0.09 & 6.8 &  & &  \\
+ & Hybrid & 0.19 (0.24) & 0.11 (0.12) & 0.14 & 0.83 & 0.35 & 0.01 (0.36) & 0.37 & 7.2 &  & &  \\
+ & CUSUM & 0.31 (0.31) & 0.10 (0.02) & 0.10 & 0.98 & 0.42 & 0.02 (0.07) & 0.07 & 2.3 &  & &  \\
+\midrule
+\multirow{4}{*}{40} & LR & 0.22 (0.26) & 0.08 (0.07) & 0.08 & 0.91 & 0.26 & 0.02 (0.11) & 0.12 & 5.1 & \multirow{4}{*}{0.49} & \multirow{4}{*}{0.17} & \multirow{4}{*}{0.027} \\
+ & LightGBM & 0.22 (0.25) & 0.09 (0.07) & 0.08 & 0.94 & 0.27 & 0.03 (0.08) & 0.10 & 4.5 &  & &  \\
+ & Hybrid & 0.20 (0.24) & 0.09 (0.10) & 0.11 & 0.80 & 0.26 & 0.03 (0.28) & 0.28 & 5.4 &  & &  \\
+ & CUSUM & 0.29 (0.32) & 0.07 (0.03) & 0.08 & 0.94 & 0.29 & 0.03 (0.07) & 0.07 & 1.7 &  & &  \\
+\botrule
+\end{tabular}}
+\end{tableorg}

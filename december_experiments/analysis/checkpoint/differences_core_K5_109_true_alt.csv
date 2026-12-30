@@ -1,0 +1,4 @@
+scenario,rep,horizon,method,strategy,metric,true_alt_old,true_alt_new
+core_K5,109,30,calendar,split,citl,0.066438609218244,0.06643860916721804
+core_K5,109,30,hybrid,split,auroc,0.6201448910050726,0.6201448884975236
+core_K5,109,30,hybrid,split,auprc,0.0037115664128153504,0.003711566704091942

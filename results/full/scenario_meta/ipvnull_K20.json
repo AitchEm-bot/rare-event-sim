@@ -1,0 +1,47 @@
+{
+ "scenario": {
+  "name": "ipvnull_K20",
+  "block": "realism_ipv",
+  "n_sim": 250,
+  "horizons": [
+   30
+  ]
+ },
+ "config_digest": "cd3b63e960c9",
+ "oracle": {
+  "oracle_auroc_h30": 0.7585354205959918,
+  "oracle_auprc_h30": 0.27103647612651083,
+  "prevalence_h30": 0.010555535999396659
+ },
+ "fidelity": {
+  "F1_resid_sd": 0.06981791469055372,
+  "F1_sigma_hat_robust": 0.07098064823101684,
+  "F2_draws_per_nonevent_patient": 19.488500000000005,
+  "F3_baseline_egfr_q25": 43.518751566131634,
+  "F3_baseline_egfr_median": 55.028015178045315,
+  "F3_baseline_egfr_q75": 68.50293998114353,
+  "F3_baseline_creatinine_median": 1.3968584884775495,
+  "F4_ipv_bin_shares": [
+   0.145,
+   0.3282,
+   0.2643,
+   0.1795,
+   0.0831
+  ],
+  "F4_observed_trough_cv_median": 0.26032492879338603,
+  "F4_trough_median_d0_41": 8.8,
+  "F4_trough_median_d42_180": 6.4,
+  "F4_trough_median_d181_400": 4.9,
+  "F5_prevalence_weighted": 0.10105999999999998,
+  "F6_event_day_q25": 88.0,
+  "F6_event_day_median": 123.0,
+  "F6_event_day_q75": 181.25,
+  "F6_share_events_by_day180": 0.744,
+  "F7_observed_ratio_last_predx_median": 1.1187745214230862,
+  "F7_true_rise_median": 0.30247421528028484,
+  "F7_share_ratio_ge_1.2": 0.3052345343303875,
+  "F8_nonevent_any_draw_ge_1.2x_baseline": 0.19775000000000004,
+  "F8_nonevent_rcv_rule_alarm_share": 0.07125000000000001,
+  "F9_egfr_recompute_max_abs_diff": 0.0
+ }
+}

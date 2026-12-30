@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering\scriptsize
+\caption{Monitoring at a matched alarm burden (thresholds calibrated without labels to 0.5 episodes per patient-year on development data; core grid). Test: final method on the independent test cohort. Sensitivity is the share of events with an alarm in the prodrome-locked \emph{true} window $[E-L_i-7,E-1]$ or the \emph{study} window $[E-30,E-1]$. Apparent and CV columns are internal estimates of study-window sensitivity. Lead: median over replicates of the median lead time (days). The RCV rule uses its fixed clinical threshold, so its burden is not matched.}\label{tab:monitoring}
+\begin{tabular}{@{}clrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Test, per patient-year} & \multicolumn{2}{c}{Test sensitivity} & \multicolumn{2}{c}{Internal sensitivity} & \multicolumn{2}{c}{Test lead (d)} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+$K$ & Method & Burden & False alarms & True win. & Study win. & Apparent & CV & True win. & Study win. \\
+\midrule
+\multirow{5}{*}{5} & LR & 0.54 & 0.54 & 0.22 & 0.24 & 0.50 & 0.16 & 9 & 12 \\
+ & LightGBM & 0.54 & 0.54 & 0.15 & 0.16 & 0.94 & 0.12 & 10 & 14 \\
+ & Hybrid & 0.57 & 0.56 & 0.20 & 0.22 & 0.41 & 0.16 & 10 & 13 \\
+ & CUSUM & 0.52 & 0.51 & 0.32 & 0.33 & 0.30 & 0.31 & 4 & 4 \\
+ & RCV rule & 0.10 & 0.10 & 0.08 & 0.08 & 0.08 & 0.08 & 3 & 3 \\
+\midrule
+\midrule
+\midrule
+\multirow{5}{*}{40} & LR & 0.53 & 0.48 & 0.26 & 0.27 & 0.30 & 0.22 & 7 & 8 \\
+ & LightGBM & 0.45 & 0.40 & 0.24 & 0.25 & 0.50 & 0.23 & 6 & 7 \\
+ & Hybrid & 0.53 & 0.48 & 0.23 & 0.24 & 0.26 & 0.20 & 7 & 9 \\
+ & CUSUM & 0.51 & 0.42 & 0.31 & 0.32 & 0.30 & 0.30 & 5 & 5 \\
+ & RCV rule & 0.13 & 0.11 & 0.09 & 0.09 & 0.09 & 0.09 & 3 & 3 \\
+\botrule
+\end{tabular}
+\end{table}

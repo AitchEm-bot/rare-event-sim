@@ -1,0 +1,27 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Fidelity diagnostics of the synthetic test cohorts against literature targets.}
+\label{tab:fidelity}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Check & Quantity & Target & core\_K10 & noise010\_K5 & missing030\_K5 & freqsparse\_K5 & excursion08\_K5 & retest\_K5 & subclinical025\_K5 \\
+\midrule
+F1 & Within-patient SD of log-creatinine (pure noise) & 0.05-0.10 (CV 5-10\%) & 0.070 & 0.100 & 0.070 & 0.070 & 0.070 & 0.070 & 0.070 \\
+F1 & Robust pooled within-patient SD (estimator) & close to sigma\_w & 0.071 & 0.100 & 0.071 & 0.071 & 0.072 & 0.071 & 0.071 \\
+F2 & Draws per non-event patient (d30-365) & ~23 x (1 - m) minus spacing & 19.483 & 19.481 & 16.079 & 11.018 & 19.481 & 19.752 & 19.481 \\
+F3 & Median baseline eGFR (CKD-EPI 2021) & plausible first-year (flag only) & 54.739 & 54.727 & 54.727 & 54.727 & 54.727 & 54.727 & 54.727 \\
+F3 & Median baseline creatinine (mg/dL) & 1.2-1.6 (assumption) & 1.388 & 1.401 & 1.401 & 1.401 & 1.401 & 1.401 & 1.401 \\
+F4 & Median observed tacrolimus CV & ~0.2-0.3 (Benning 2026 bins) & 0.267 & 0.266 & 0.266 & 0.255 & 0.266 & 0.271 & 0.266 \\
+F5 & Event prevalence (weighted) & design K/N & 0.050 & 0.026 & 0.026 & 0.026 & 0.026 & 0.026 & 0.026 \\
+F6 & Median event day & early (most within 6 months) & 121.000 & 122.000 & 122.000 & 122.000 & 122.000 & 122.000 & 122.000 \\
+F6 & Share of events by day 180 & majority & 0.755 & 0.749 & 0.749 & 0.749 & 0.749 & 0.749 & 0.749 \\
+F7 & Median true rise at diagnosis & 0.30 default & 0.302 & 0.305 & 0.305 & 0.305 & 0.305 & 0.305 & 0.266 \\
+F7 & Median observed last pre-diagnosis ratio to baseline & mostly >= 1.2 & 1.121 & 1.121 & 1.096 & 1.060 & 1.120 & 1.116 & 1.084 \\
+F7 & Share of events with last pre-diagnosis ratio >= 1.2 & majority at default & 0.310 & 0.333 & 0.272 & 0.184 & 0.310 & 0.285 & 0.226 \\
+F8 & Non-event patients with any draw >= 1.2 x baseline & ~0.2-0.4 (flag) & 0.208 & 0.486 & 0.176 & 0.126 & 0.256 & 0.210 & 0.210 \\
+F8 & Non-event patients with an RCV-rule alarm & (reported) & 0.079 & 0.217 & 0.063 & 0.042 & 0.084 & 0.088 & 0.073 \\
+F9 & eGFR recomputation max abs. difference & 0 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

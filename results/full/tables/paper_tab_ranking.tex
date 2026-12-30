@@ -1,0 +1,17 @@
+\begin{tableorg}[htbp]
+\centering\scriptsize
+\caption{Stability of method selection (AUROC, $H=30$ days, core grid). P(correct): probability that the method with the highest estimated AUROC (pooled out-of-fold CV predictions, the mean of the five fold-wise CV estimates, or the 70/30 split) is the method with the highest true AUROC in that replicate; regret: loss in true AUROC from that choice. Always calendar: regret of choosing the calendar model whatever the data, a default a study could declare in advance but whose merit here is known only in hindsight. $\tau$, reversals and the last two columns refer to pooled CV: $\tau$ is Kendall's rank correlation of CV and true orderings of the six methods; reversal is the probability that CV orders the pair wrongly.}\label{tab:ranking}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}crrrrrrrrrll@{}}
+\toprule
+ & \multicolumn{3}{c}{P(correct)} & \multicolumn{3}{c}{Regret} & & \multicolumn{2}{c}{Reversal} & & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){9-10}
+$K$ & Pooled CV & Fold-mean CV & Split & Pooled CV & Fold-mean CV & Always calendar & $\tau$ & LightGBM vs LR & LR vs calendar & Most often truly best & Most often chosen by CV \\
+\midrule
+5 & 0.33 & 0.46 & 0.29 & 0.070 & 0.048 & 0.013 & 0.23 & 0.45 & 0.36 & Calendar (0.86) & Calendar (0.37) \\
+10 & 0.34 & 0.46 & 0.32 & 0.048 & 0.034 & 0.005 & 0.38 & 0.39 & 0.33 & Calendar (0.87) & Calendar (0.42) \\
+20 & 0.36 & 0.42 & 0.33 & 0.021 & 0.016 & 0.002 & 0.57 & 0.32 & 0.36 & Calendar (0.73) & Calendar (0.45) \\
+40 & 0.31 & 0.30 & 0.30 & 0.011 & 0.011 & 0.010 & 0.62 & 0.35 & 0.57 & Hybrid (0.74) & Calendar (0.40) \\
+\botrule
+\end{tabular}}
+\end{tableorg}

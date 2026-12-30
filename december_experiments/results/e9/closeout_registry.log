@@ -1,0 +1,21 @@
+OK e1_e2_e8_pilot/reactivity_summary.csv {'K': 5, 'family': 'reactive'} density_ratio_mean 0.9035714285714284
+OK e1_e2_e8_pilot/reactivity_summary.csv {'K': 10, 'family': 'reactive'} density_ratio_mean 0.7958665101238631
+OK e1_e2_e8_pilot/reactivity_summary.csv {'K': 20, 'family': 'reactive'} density_ratio_mean 0.9164014789132436
+OK e1_e2_e8_pilot/reactivity_summary.csv {'K': 40, 'family': 'reactive'} density_ratio_mean 0.8668940619370105
+OK e4/pilot/tables/summary_estimates.csv {'scenario': 'bj_e4_K5', 'horizon': 30, 'strategy': 'cv', 'metric': 'auroc', 'method': 'lr'} bias -0.0429111221041413
+OK e4/pilot/tables/summary_estimates.csv {'scenario': 'bj_e4_K10', 'horizon': 30, 'strategy': 'cv', 'metric': 'auroc', 'method': 'lr'} bias -0.0581287866764241
+OK e4/pilot/tables/summary_estimates.csv {'scenario': 'bj_e4_K20', 'horizon': 30, 'strategy': 'cv', 'metric': 'auroc', 'method': 'lr'} bias 0.0040964152431438
+OK e4/pilot/tables/summary_estimates.csv {'scenario': 'bj_e4_K40', 'horizon': 30, 'strategy': 'cv', 'metric': 'auroc', 'method': 'lr'} bias 0.0001244843077871
+OK validation_combined/pilot_summary.csv {'K': 5, 'method': 'lr'} ncv_covered_mean 0.9
+OK validation_combined/pilot_summary.csv {'K': 5, 'method': 'lr'} naive_covered_mean 0.9
+OK validation_combined/pilot_summary.csv {'K': 10, 'method': 'lr'} ncv_covered_mean 1.0
+OK validation_combined/pilot_summary.csv {'K': 10, 'method': 'lr'} naive_covered_mean 1.0
+OK validation_combined/pilot_summary.csv {'K': 20, 'method': 'lr'} ncv_covered_mean 1.0
+OK validation_combined/pilot_summary.csv {'K': 20, 'method': 'lr'} naive_covered_mean 1.0
+OK validation_combined/pilot_summary.csv {'K': 40, 'method': 'lr'} ncv_covered_mean 1.0
+OK validation_combined/pilot_summary.csv {'K': 40, 'method': 'lr'} naive_covered_mean 1.0
+OK validation_combined/pilot_summary.csv {'K': 5, 'method': 'lr'} auc632plus_error_mean 0.0209707488524943
+OK validation_combined/pilot_summary.csv {'K': 10, 'method': 'lr'} auc632plus_error_mean 0.0112810287017375
+OK validation_combined/pilot_summary.csv {'K': 20, 'method': 'lr'} auc632plus_error_mean 0.0337970016744751
+OK validation_combined/pilot_summary.csv {'K': 40, 'method': 'lr'} auc632plus_error_mean 0.0132271533816293
+20/20 candidate pilot values match; final manuscript manifest remains pending.

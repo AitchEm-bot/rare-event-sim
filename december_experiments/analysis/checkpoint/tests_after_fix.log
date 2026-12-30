@@ -1,0 +1,10 @@
+........................................................................ [ 77%]
+.....................                                                    [100%]
+=============================== warnings summary ===============================
+tests/test_models.py::test_fastlr_constant_and_all_missing_columns
+tests/test_models.py::test_fastlr_constant_and_all_missing_columns
+  /workspace/scratch/de9763500498/bj_work/.venv311/lib/python3.11/site-packages/sklearn/impute/_base.py:647: UserWarning: Skipping features without any observed values: [2]. At least one non-missing value is needed for imputation with strategy='median'.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+93 passed, 2 warnings in 33.63s

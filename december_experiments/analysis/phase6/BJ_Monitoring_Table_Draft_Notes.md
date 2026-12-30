@@ -1,0 +1,7 @@
+# Monitoring table draft (23 December 2026)
+
+Panel A: original harmonised archive, common consecutive-run episode definition, target 0.5 total episodes/patient-year, prodrome-locked window. 20 scenario-method cells (4 event counts × 5 original monitors). Includes actual total burden, false-alarm rate, sensitivity, conditional lead with MCSE. Do not treat the target and realised rates as identical.
+
+Panel B: E5 completed 500-replicate core CV experiment, common consecutive-run rule, independent full-refit reference, study window, direct LR detector compared with CUSUM. Two development calibration protocols: fitted or out-of-fold scores; both are kept visible. Paired reference differences and MCSE, actual mean total burden, per-replicate in-range proportions, estimated difference and interval coverage are included. The two K5 cells fail CUSUM's mean burden gate. The other six pass the mean gate but not necessarily per-replicate matching. This is not a universal claim of superiority and not clinical evidence. The relevant paired sign is detector minus CUSUM.
+
+The panels are not interchangeable: different detector, calibration details and window. E6, new comparators and E8 still require separate evidence/approval. All values are drawn from completed source CSVs, not from incomplete E6 results. Draft figure (if saved) depicts only Panel B, with 2 MCSE error bars, not confidence intervals for clinical performance.

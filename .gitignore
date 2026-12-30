@@ -1,0 +1,33 @@
+# test-cohort caches: 50,000-patient cohorts, ~4.4 GB, rebuilt from the config seeds
+# when missing (src/restest/data.py: test_bundle)
+results/*/cache/
+
+# python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# half-written replicate files
+*.tmp
+
+# LaTeX build output
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# output of single-scenario and smoke runs
+results/single/

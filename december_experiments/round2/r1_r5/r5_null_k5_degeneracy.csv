@@ -1,0 +1,9 @@
+rule,zero_width,reference,n,hits,coverage,estimates
+native,False,reference,83,45,0.5421686746987951,-0.5:34; 0:1; 0.5:48
+native,False,reference_split,83,72,0.8674698795180723,-0.5:34; 0:1; 0.5:48
+native,True,reference,417,0,0.0,-1:1; 0:378; 1:38
+native,True,reference_split,417,0,0.0,-1:1; 0:378; 1:38
+run,False,reference,85,45,0.5294117647058824,-0.5:36; 0:1; 0.5:48
+run,False,reference_split,85,74,0.8705882352941177,-0.5:36; 0:1; 0.5:48
+run,True,reference,415,0,0.0,-1:3; 0:375; 1:37
+run,True,reference_split,415,0,0.0,-1:3; 0:375; 1:37

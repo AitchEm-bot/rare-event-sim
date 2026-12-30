@@ -1,0 +1,28 @@
+{
+  "B": 30,
+  "R": 3,
+  "reps": 5,
+  "smoke": false,
+  "sha256": {
+    "src/restest/__init__.py": "e4256759868cabc0bff529993496f07087e3636042c2c622aa59e84c0fe4a05a",
+    "src/restest/config.py": "0cf2ecac39255e5cf037eef79a23a236f5b325bb07ba80a968dfe99ac412d1ba",
+    "src/restest/cusum.py": "e70ad62fcc2b614598f1435afec046314e7723a5c2067b888e8ff417392a4a0a",
+    "src/restest/data.py": "d1943b98c909922f5d207fa3ed6b711db4b4ee8d2617e7d0acb91373655277ab",
+    "src/restest/detectors.py": "da0bc12d4e5c96f9be09512715472ac57ca65ff42760982b1da56f26caa30dd9",
+    "src/restest/e5_calibration.py": "f5234fb0db3264688c09f4833a85fb1b7a5e033ae617fd5744f84d6ce9ceede1",
+    "src/restest/e5_full.py": "beb53a170a1ff8fec14f4c73e939b78bfe30842b800d800175abf727915239d2",
+    "src/restest/evaluation.py": "600cd637b68bb4678c3acd49d430d264e6515d929e104043dfc50756fbf520c1",
+    "src/restest/features.py": "75f832abf12a2e088571dc9a61724dba92d28f7024c97a00283e4b97e85145a4",
+    "src/restest/generator.py": "963de73143a2702f117362e93a8d6b7db412762240465eeda0c013e58d67e8a2",
+    "src/restest/grid.py": "4e728f4ec227a944f0cc8274667c8ee5f8c286bfc8f3ded499e9f2448ea77816",
+    "src/restest/methods.py": "49ec6d5f1e81a5b8a398ab8898544132a8bd91ded382d8abf50b7d07a099722c",
+    "src/restest/metrics.py": "3180210bd32f3c4ece07e4bb244f9145b7e409b69c02ce3e63970277fb56dba9",
+    "src/restest/models.py": "17ff65a02819ef7b02e5889809ff9c657f58a810132798dfa05ff23b4791c06b",
+    "src/restest/monitoring.py": "1ac70e7d7c4afddf74b64f5fe25a48cd92d6f05fbba856e3974d206c5a49d3fb",
+    "src/restest/paired_e5.py": "82584df7965ec678cd2ddb95a9ce0132371cefcdaaef171e9f2017e0752d91f2",
+    "src/restest/report.py": "8ed88d23eb089319c59a7ca3d53ca52b4b83d1adad7c763977047fd54505f42c",
+    "src/restest/runner.py": "d67c68f62da32b4d3ff02bf9dbea651aab423ce71a3a92e0276edaa9275ccb7a",
+    "scripts/bj_validation_pilot.py": "badb459ca02de8a4fb5094a1c6ca7a70158379f7780136901669f2fc19f5e586",
+    "configs/base.yaml": "e72fbc1cbc6baf52ca6fab232441bbf5c4d05cb5ad827e3822fc9f6167ca0f9f"
+  }
+}

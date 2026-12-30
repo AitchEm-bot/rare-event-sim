@@ -1,0 +1,274 @@
+[
+  {
+    "file": "e1_e2_e8_pilot/reactivity_summary.csv",
+    "filters": {
+      "K": 5,
+      "family": "reactive"
+    },
+    "column": "density_ratio_mean",
+    "expected": 0.904,
+    "abs_tol": 0.0005,
+    "claim": "Reactive fitted pilot density ratio fails >1",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "e1_e2_e8_pilot/reactivity_summary.csv",
+    "filters": {
+      "K": 10,
+      "family": "reactive"
+    },
+    "column": "density_ratio_mean",
+    "expected": 0.796,
+    "abs_tol": 0.0005,
+    "claim": "Reactive fitted pilot density ratio fails >1",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "e1_e2_e8_pilot/reactivity_summary.csv",
+    "filters": {
+      "K": 20,
+      "family": "reactive"
+    },
+    "column": "density_ratio_mean",
+    "expected": 0.916,
+    "abs_tol": 0.0005,
+    "claim": "Reactive fitted pilot density ratio fails >1",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "e1_e2_e8_pilot/reactivity_summary.csv",
+    "filters": {
+      "K": 40,
+      "family": "reactive"
+    },
+    "column": "density_ratio_mean",
+    "expected": 0.867,
+    "abs_tol": 0.0005,
+    "claim": "Reactive fitted pilot density ratio fails >1",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "e4/pilot/tables/summary_estimates.csv",
+    "filters": {
+      "scenario": "bj_e4_K5",
+      "horizon": 30,
+      "strategy": "cv",
+      "metric": "auroc",
+      "method": "lr"
+    },
+    "column": "bias",
+    "expected": -0.042911,
+    "abs_tol": 6e-07,
+    "claim": "LR CV AUROC bias, common grid H30",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "e4/pilot/tables/summary_estimates.csv",
+    "filters": {
+      "scenario": "bj_e4_K10",
+      "horizon": 30,
+      "strategy": "cv",
+      "metric": "auroc",
+      "method": "lr"
+    },
+    "column": "bias",
+    "expected": -0.058129,
+    "abs_tol": 6e-07,
+    "claim": "LR CV AUROC bias, common grid H30",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "e4/pilot/tables/summary_estimates.csv",
+    "filters": {
+      "scenario": "bj_e4_K20",
+      "horizon": 30,
+      "strategy": "cv",
+      "metric": "auroc",
+      "method": "lr"
+    },
+    "column": "bias",
+    "expected": 0.004096,
+    "abs_tol": 6e-07,
+    "claim": "LR CV AUROC bias, common grid H30",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "e4/pilot/tables/summary_estimates.csv",
+    "filters": {
+      "scenario": "bj_e4_K40",
+      "horizon": 30,
+      "strategy": "cv",
+      "metric": "auroc",
+      "method": "lr"
+    },
+    "column": "bias",
+    "expected": 0.000124,
+    "abs_tol": 6e-07,
+    "claim": "LR CV AUROC bias, common grid H30",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "validation_combined/pilot_summary.csv",
+    "filters": {
+      "K": 5,
+      "method": "lr"
+    },
+    "column": "ncv_covered_mean",
+    "expected": 0.9,
+    "abs_tol": 1e-12,
+    "claim": "LR patient-average Brier coverage in ten-replicate pilot",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "validation_combined/pilot_summary.csv",
+    "filters": {
+      "K": 5,
+      "method": "lr"
+    },
+    "column": "naive_covered_mean",
+    "expected": 0.9,
+    "abs_tol": 1e-12,
+    "claim": "LR patient-average Brier coverage in ten-replicate pilot",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "validation_combined/pilot_summary.csv",
+    "filters": {
+      "K": 10,
+      "method": "lr"
+    },
+    "column": "ncv_covered_mean",
+    "expected": 1,
+    "abs_tol": 1e-12,
+    "claim": "LR patient-average Brier coverage in ten-replicate pilot",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "validation_combined/pilot_summary.csv",
+    "filters": {
+      "K": 10,
+      "method": "lr"
+    },
+    "column": "naive_covered_mean",
+    "expected": 1,
+    "abs_tol": 1e-12,
+    "claim": "LR patient-average Brier coverage in ten-replicate pilot",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "validation_combined/pilot_summary.csv",
+    "filters": {
+      "K": 20,
+      "method": "lr"
+    },
+    "column": "ncv_covered_mean",
+    "expected": 1,
+    "abs_tol": 1e-12,
+    "claim": "LR patient-average Brier coverage in ten-replicate pilot",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "validation_combined/pilot_summary.csv",
+    "filters": {
+      "K": 20,
+      "method": "lr"
+    },
+    "column": "naive_covered_mean",
+    "expected": 1,
+    "abs_tol": 1e-12,
+    "claim": "LR patient-average Brier coverage in ten-replicate pilot",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "validation_combined/pilot_summary.csv",
+    "filters": {
+      "K": 40,
+      "method": "lr"
+    },
+    "column": "ncv_covered_mean",
+    "expected": 1,
+    "abs_tol": 1e-12,
+    "claim": "LR patient-average Brier coverage in ten-replicate pilot",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "validation_combined/pilot_summary.csv",
+    "filters": {
+      "K": 40,
+      "method": "lr"
+    },
+    "column": "naive_covered_mean",
+    "expected": 1,
+    "abs_tol": 1e-12,
+    "claim": "LR patient-average Brier coverage in ten-replicate pilot",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "validation_combined/pilot_summary.csv",
+    "filters": {
+      "K": 5,
+      "method": "lr"
+    },
+    "column": "auc632plus_error_mean",
+    "expected": 0.020971,
+    "abs_tol": 6e-07,
+    "claim": ".632+ LR AUROC error; ten-replicate pilot",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "validation_combined/pilot_summary.csv",
+    "filters": {
+      "K": 10,
+      "method": "lr"
+    },
+    "column": "auc632plus_error_mean",
+    "expected": 0.011281,
+    "abs_tol": 6e-07,
+    "claim": ".632+ LR AUROC error; ten-replicate pilot",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "validation_combined/pilot_summary.csv",
+    "filters": {
+      "K": 20,
+      "method": "lr"
+    },
+    "column": "auc632plus_error_mean",
+    "expected": 0.033797,
+    "abs_tol": 6e-07,
+    "claim": ".632+ LR AUROC error; ten-replicate pilot",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  },
+  {
+    "file": "validation_combined/pilot_summary.csv",
+    "filters": {
+      "K": 40,
+      "method": "lr"
+    },
+    "column": "auc632plus_error_mean",
+    "expected": 0.013227,
+    "abs_tol": 6e-07,
+    "claim": ".632+ LR AUROC error; ten-replicate pilot",
+    "status": "DERIVED",
+    "use": "pilot author review only"
+  }
+]

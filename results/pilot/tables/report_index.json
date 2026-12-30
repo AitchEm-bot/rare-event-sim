@@ -1,0 +1,29 @@
+{
+ "replicates": {
+  "core_K40": 50,
+  "core_K5": 50,
+  "prodrome7_K5": 50
+ },
+ "figures": [
+  "fig_optimism_vs_events",
+  "fig_optimism_vs_events({'metric': 'auprc'})",
+  "fig_optimism_vs_events({'metric': 'slope'})",
+  "fig_seed_variance",
+  "fig_amoc",
+  "fig_horizon",
+  "fig_coverage",
+  "fig_ranking",
+  "fig_arms",
+  "fig_monitoring_internal_vs_true",
+  "fig_n_arm"
+ ],
+ "tables": [
+  "table2_core_auroc_h30",
+  "table2b_core_auprc_h30",
+  "table3_calibration_h30",
+  "table4_monitoring",
+  "table5_ranking_h30",
+  "table6_fidelity",
+  "table1_scenarios"
+ ]
+}

@@ -1,0 +1,2 @@
+scenario,rep,horizon,method,strategy,metric,ci_lo_old,ci_lo_new
+N400_K20,242,30,calendar,cv_fold,slope,-0.28082806777010827,-0.2808280673288872

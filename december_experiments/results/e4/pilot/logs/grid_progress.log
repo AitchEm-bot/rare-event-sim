@@ -1,0 +1,20 @@
+2026-12-23 00:04:12 building 4 test cohorts
+2026-12-23 00:04:14 test cohort bj_e4_K5: 1.6s; oracle {'oracle_auroc_h14': 0.8164242541688352, 'oracle_auprc_h14': 0.4529650056685892, 'prevalence_h14': 0.0013849484190059447, 'oracle_auroc_h30': 0.7709027208059671, 'oracle_auprc_h30': 0.25095771673603556, 'prevalence_h30': 0.0027501199328037263, 'oracle_auroc_h60': 0.7498096148495841, 'oracle_auprc_h60': 0.1543774668472791, 'prevalence_h60': 0.004800702475672994}
+2026-12-23 00:04:15 test cohort bj_e4_K10: 1.1s; oracle {'oracle_auroc_h14': 0.8231438087225986, 'oracle_auprc_h14': 0.4693682932155283, 'prevalence_h14': 0.0027244868968217526, 'oracle_auroc_h30': 0.7771884918097995, 'oracle_auprc_h30': 0.27173866784736955, 'prevalence_h30': 0.0054374456403424275, 'oracle_auroc_h60': 0.7561182763933461, 'oracle_auprc_h60': 0.17735277516121628, 'prevalence_h60': 0.009450203668559797}
+2026-12-23 00:04:16 test cohort bj_e4_K20: 1.0s; oracle {'oracle_auroc_h14': 0.8191101290063322, 'oracle_auprc_h14': 0.48111671158579494, 'prevalence_h14': 0.005732058826152458, 'oracle_auroc_h30': 0.7729405766147722, 'oracle_auprc_h30': 0.2912506990002173, 'prevalence_h30': 0.01143585107126718, 'oracle_auroc_h60': 0.7512258289889567, 'oracle_auprc_h60': 0.2086288732528805, 'prevalence_h60': 0.019851216054501925}
+2026-12-23 00:04:20 test cohort bj_e4_K40: 3.5s; oracle {'oracle_auroc_h14': 0.8171785932455563, 'oracle_auprc_h14': 0.4963784748985275, 'prevalence_h14': 0.011845637411457461, 'oracle_auroc_h30': 0.7673587165458619, 'oracle_auprc_h30': 0.32125414478359815, 'prevalence_h30': 0.023729120309852483, 'oracle_auroc_h60': 0.7446821595472116, 'oracle_auprc_h60': 0.2591883522807622, 'prevalence_h60': 0.04132727173581964}
+2026-12-23 00:04:20 40 replicate jobs to run with 1 workers
+2026-12-23 12:01:28 30 replicate jobs to run with 1 workers
+2026-12-23 12:39:14 28 replicate jobs to run with 1 workers
+2026-12-23 13:30:48 25 replicate jobs to run with 1 workers
+2026-12-23 14:18:53 22 replicate jobs to run with 1 workers
+2026-12-23 15:52:45 19 replicate jobs to run with 1 workers
+2026-12-23 16:23:12 16 replicate jobs to run with 1 workers
+2026-12-23 17:25:20 15 replicate jobs to run with 1 workers
+2026-12-23 17:56:03 13 replicate jobs to run with 1 workers
+2026-12-23 18:23:14 13 replicate jobs to run with 1 workers
+2026-12-23 19:00:18 10 replicate jobs to run with 1 workers
+2026-12-23 19:24:40 7 replicate jobs to run with 1 workers
+2026-12-23 19:50:05 4 replicate jobs to run with 1 workers
+2026-12-23 20:25:13 2 replicate jobs to run with 1 workers
+2026-12-23 20:36:25 progress 2/2 (0 failed) elapsed 0.19h eta 0.00h last bj_e4_K40 rep 10 295.0s

@@ -1,0 +1,34 @@
+\begin{tableorg}[htbp]
+\centering\scriptsize
+\caption{Overall accuracy and calibration-in-the-large of the probabilistic methods (core grid, $N=200$, $H=30$ days). True values are those of the final model on the test cohort. Brier score: mean ($\times 10^{3}$); scaled Brier score: mean (SD) over replicates and mean optimism of its internal estimates; calibration-in-the-large (CITL, positive = under-prediction) and observed/expected ratio (O/E): median [IQR] over replicates, and median internal estimate. Apparent CITL is zero by construction for logistic models. The optimism bootstrap was run for calendar and LR only.}\label{tab:accuracy}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}cl rr rrr lr rrr@{}}
+\toprule
+ & & \multicolumn{5}{c}{Brier score} & \multicolumn{5}{c}{Calibration-in-the-large} \\
+\cmidrule(lr){3-7}\cmidrule(lr){8-12}
+ & & True & True scaled & \multicolumn{3}{c}{Scaled: optimism} & True CITL & True & \multicolumn{3}{c}{CITL: internal estimate} \\
+\cmidrule(lr){5-7}\cmidrule(lr){10-12}
+$K$ & Method & ($\times 10^{3}$) & mean (SD) & Apparent & CV pooled & Bootstrap & median [IQR] & O/E & Apparent & CV pooled & Split \\
+\midrule
+\multirow{4}{*}{5} & Calendar & 2.51 & +0.001 (0.001) & +0.001 & 0.000 & -0.001 & 0.00 [-0.06, +0.10] & 1.00 & 0.00 & 0.00 & +0.45 \\
+ & LR & 2.52 & -0.003 (0.014) & +0.012 & -0.003 & -0.013 & +0.01 [-0.06, +0.10] & 1.01 & 0.00 & 0.00 & +0.46 \\
+ & LightGBM & 2.56 & -0.019 (0.018) & +0.341 & -0.006 & -- & +0.20 [+0.09, +0.32] & 1.22 & +0.06 & +0.27 & +0.92 \\
+ & Hybrid & 2.54 & -0.008 (0.031) & +0.015 & -0.004 & -- & 0.00 [-0.07, +0.09] & 1.00 & 0.00 & 0.00 & +0.44 \\
+\midrule
+\multirow{4}{*}{10} & Calendar & 4.97 & +0.002 (0.001) & +0.001 & -0.001 & -0.001 & -0.01 [-0.06, +0.05] & 0.99 & 0.00 & 0.00 & +0.01 \\
+ & LR & 4.98 & -0.001 (0.010) & +0.010 & 0.000 & -0.003 & 0.00 [-0.06, +0.05] & 1.00 & 0.00 & -0.01 & 0.00 \\
+ & LightGBM & 5.05 & -0.014 (0.012) & +0.189 & -0.005 & -- & +0.05 [-0.02, +0.12] & 1.05 & +0.03 & +0.08 & +0.10 \\
+ & Hybrid & 4.99 & -0.003 (0.017) & +0.012 & -0.004 & -- & -0.01 [-0.07, +0.05] & 0.99 & 0.00 & -0.01 & +0.02 \\
+\midrule
+\multirow{4}{*}{20} & Calendar & 10.37 & +0.004 (0.001) & +0.001 & 0.000 & -0.001 & +0.02 [-0.03, +0.06] & 1.02 & 0.00 & 0.00 & 0.00 \\
+ & LR & 10.38 & +0.004 (0.005) & +0.011 & 0.000 & -0.001 & +0.01 [-0.03, +0.06] & 1.01 & 0.00 & -0.01 & -0.01 \\
+ & LightGBM & 10.50 & -0.008 (0.010) & +0.128 & -0.005 & -- & +0.02 [-0.03, +0.07] & 1.02 & +0.02 & 0.00 & 0.00 \\
+ & Hybrid & 10.42 & 0.000 (0.018) & +0.013 & -0.003 & -- & 0.00 [-0.04, +0.05] & 1.00 & 0.00 & -0.01 & -0.01 \\
+\midrule
+\multirow{4}{*}{40} & Calendar & 21.38 & +0.008 (0.001) & +0.001 & 0.000 & -0.001 & -0.01 [-0.04, +0.01] & 0.99 & 0.00 & 0.00 & 0.00 \\
+ & LR & 21.32 & +0.011 (0.004) & +0.010 & -0.002 & -0.002 & -0.02 [-0.05, +0.01] & 0.98 & 0.00 & -0.01 & -0.01 \\
+ & LightGBM & 21.48 & +0.003 (0.007) & +0.094 & -0.007 & -- & -0.03 [-0.07, +0.01] & 0.97 & +0.01 & -0.03 & -0.03 \\
+ & Hybrid & 21.38 & +0.008 (0.011) & +0.012 & -0.003 & -- & -0.02 [-0.05, +0.01] & 0.98 & 0.00 & -0.01 & 0.00 \\
+\botrule
+\end{tabular}}
+\end{tableorg}

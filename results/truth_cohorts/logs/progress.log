@@ -1,0 +1,37 @@
+2026-10-14 18:25:03 test cohort core_K5 #1: 0.5s
+2026-10-14 18:25:03 test cohort core_K5 #2: 0.5s
+2026-10-14 18:25:04 test cohort core_K5 #3: 0.7s
+2026-10-14 18:25:04 test cohort core_K5 #4: 0.7s
+2026-10-14 18:25:04 test cohort core_K10 #1: 0.6s
+2026-10-14 18:25:04 test cohort core_K10 #2: 0.5s
+2026-10-14 18:25:05 test cohort core_K10 #3: 0.6s
+2026-10-14 18:25:05 test cohort core_K10 #4: 0.5s
+2026-10-14 18:25:05 test cohort core_K20 #1: 0.5s
+2026-10-14 18:25:05 test cohort core_K20 #2: 0.5s
+2026-10-14 18:25:06 test cohort core_K20 #3: 0.5s
+2026-10-14 18:25:06 test cohort core_K40 #1: 0.1s
+2026-10-14 18:25:06 test cohort core_K40 #2: 0.1s
+2026-10-14 18:25:06 test cohort core_K40 #3: 0.1s
+2026-10-14 18:25:06 test cohort core_K40 #4: 0.0s
+2026-10-14 18:25:06 test cohort core_K20 #4: 0.5s
+2026-10-14 18:25:06 400 jobs with 2 workers
+2026-10-14 18:27:37 progress 20/400 (0 failed) elapsed 0.04h eta 0.79h
+2026-10-14 18:29:49 progress 40/400 (0 failed) elapsed 0.08h eta 0.71h
+2026-10-14 18:32:03 progress 60/400 (0 failed) elapsed 0.12h eta 0.66h
+2026-10-14 18:34:13 progress 80/400 (0 failed) elapsed 0.15h eta 0.61h
+2026-10-14 18:36:25 progress 100/400 (0 failed) elapsed 0.19h eta 0.57h
+2026-10-14 18:38:41 progress 120/400 (0 failed) elapsed 0.23h eta 0.53h
+2026-10-14 18:40:56 progress 140/400 (0 failed) elapsed 0.26h eta 0.49h
+2026-10-14 18:43:15 progress 160/400 (0 failed) elapsed 0.30h eta 0.45h
+2026-10-14 18:45:29 progress 180/400 (0 failed) elapsed 0.34h eta 0.42h
+2026-10-14 18:47:45 progress 200/400 (0 failed) elapsed 0.38h eta 0.38h
+2026-10-14 18:49:59 progress 220/400 (0 failed) elapsed 0.41h eta 0.34h
+2026-10-14 18:52:22 progress 240/400 (0 failed) elapsed 0.45h eta 0.30h
+2026-10-14 18:54:36 progress 260/400 (0 failed) elapsed 0.49h eta 0.26h
+2026-10-14 18:56:54 progress 280/400 (0 failed) elapsed 0.53h eta 0.23h
+2026-10-14 18:59:10 progress 300/400 (0 failed) elapsed 0.57h eta 0.19h
+2026-10-14 19:01:29 progress 320/400 (0 failed) elapsed 0.61h eta 0.15h
+2026-10-14 19:03:43 progress 340/400 (0 failed) elapsed 0.64h eta 0.11h
+2026-10-14 19:06:01 progress 360/400 (0 failed) elapsed 0.68h eta 0.08h
+2026-10-14 19:08:16 progress 380/400 (0 failed) elapsed 0.72h eta 0.04h
+2026-10-14 19:10:32 progress 400/400 (0 failed) elapsed 0.76h eta 0.00h

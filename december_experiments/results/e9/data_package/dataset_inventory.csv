@@ -1,0 +1,14 @@
+dataset,files_at_scan,example_rows,verification_scope
+digital_twin_kidney-main/results/full/raw,14000,446,representative schema
+phase2/e5_full/raw,3500,28,representative schema
+phase2/e6_full/raw,612,28,representative schema
+phase2/e1_e2_e8_pilot/raw,41,578,representative schema
+phase2/e1_e2_e8_pilot/diagnostics,41,1,representative schema
+phase2/e1_e2_e8_pilot/events,39,30817,representative schema
+phase2/e1_e2_e8_pilot/monitor,41,120,representative schema
+phase2/e4/pilot/raw,8,1074,representative schema
+phase2/new_monitor_pilot/raw,130,30,representative schema
+phase2/validation_pilot/raw,6,3,representative schema
+phase2/calendar_ncv_pilot/raw,40,1,representative schema
+phase2/e5_full/raw,3500,28,"ALL listed files: key uniqueness, count, identity; failed=0"
+phase2/e6_full/raw,629,28,"ALL listed files: key uniqueness, count, identity; failed=0"

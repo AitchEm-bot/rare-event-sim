@@ -1,0 +1,14 @@
+claim,holds,reverses,within 2 MCSE
+CUSUM exceeds hybrid reference sensitivity (native),39,9,2
+CUSUM exceeds lgbm reference sensitivity (native),42,8,0
+CUSUM exceeds lr reference sensitivity (native),37,10,3
+calendar exceeds lgbm reference AP,37,11,2
+calendar exceeds lgbm reference AUROC,45,5,0
+calendar exceeds lr reference AP,16,31,3
+calendar exceeds lr reference AUROC,44,6,0
+lgbm: CV reduces absolute AUROC error vs apparent,50,0,0
+lgbm: pooled CV coverage below 95%,50,0,0
+lgbm: positive apparent AUROC optimism,50,0,0
+lr: CV reduces absolute AUROC error vs apparent,48,0,2
+lr: pooled CV coverage below 95%,46,0,4
+lr: positive apparent AUROC optimism,50,0,0

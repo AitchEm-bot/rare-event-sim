@@ -1,0 +1,40 @@
+\begin{tableorg}[htbp]
+\centering\scriptsize
+\caption{Coverage (\%) of the final model's true AUROC by nominal 95\% intervals, and mean interval width (core grid, $H=30$ days). Split: patient-cluster bootstrap on the 30\% test part; CV pooled: cluster bootstrap of pooled out-of-fold predictions; CV fold-mean: $t$ interval of the five fold estimates. Last column: coverage of the split model's own true AUROC. MCSE of a coverage near 95\% is about 1 percentage point.}\label{tab:coverage}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}clrrrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{Split} & \multicolumn{2}{c}{CV pooled} & \multicolumn{2}{c}{CV fold-mean} & Split \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+$K$ & Method & Cov. & Width & Cov. & Width & Cov. & Width & own model \\
+\midrule
+\multirow{6}{*}{5} & Calendar & 46 & 0.27 & 79 & 0.47 & 83 & 0.55 & 48 \\
+ & LR & 56 & 0.33 & 82 & 0.46 & 83 & 0.54 & 57 \\
+ & LightGBM & 56 & 0.34 & 83 & 0.46 & 84 & 0.54 & 56 \\
+ & Hybrid & 55 & 0.33 & 81 & 0.45 & 83 & 0.53 & 56 \\
+ & CUSUM & 52 & 0.25 & 81 & 0.31 & 88 & 0.43 & 52 \\
+ & RCV rule & 60 & 0.37 & 89 & 0.45 & 94 & 0.63 & 60 \\
+\midrule
+\multirow{6}{*}{10} & Calendar & 66 & 0.39 & 86 & 0.34 & 89 & 0.42 & 68 \\
+ & LR & 73 & 0.44 & 83 & 0.33 & 86 & 0.39 & 74 \\
+ & LightGBM & 78 & 0.46 & 83 & 0.32 & 85 & 0.38 & 76 \\
+ & Hybrid & 76 & 0.43 & 82 & 0.33 & 86 & 0.40 & 75 \\
+ & CUSUM & 77 & 0.33 & 90 & 0.23 & 93 & 0.31 & 76 \\
+ & RCV rule & 81 & 0.48 & 91 & 0.32 & 95 & 0.44 & 81 \\
+\midrule
+\multirow{6}{*}{20} & Calendar & 84 & 0.38 & 90 & 0.23 & 93 & 0.29 & 85 \\
+ & LR & 87 & 0.38 & 89 & 0.23 & 88 & 0.28 & 86 \\
+ & LightGBM & 87 & 0.39 & 83 & 0.23 & 86 & 0.27 & 87 \\
+ & Hybrid & 85 & 0.38 & 88 & 0.23 & 90 & 0.28 & 84 \\
+ & CUSUM & 87 & 0.29 & 91 & 0.16 & 95 & 0.22 & 87 \\
+ & RCV rule & 91 & 0.42 & 94 & 0.23 & 93 & 0.31 & 91 \\
+\midrule
+\multirow{6}{*}{40} & Calendar & 89 & 0.28 & 92 & 0.16 & 94 & 0.21 & 89 \\
+ & LR & 92 & 0.29 & 90 & 0.16 & 92 & 0.20 & 92 \\
+ & LightGBM & 92 & 0.29 & 86 & 0.16 & 85 & 0.19 & 92 \\
+ & Hybrid & 92 & 0.29 & 90 & 0.16 & 91 & 0.21 & 91 \\
+ & CUSUM & 89 & 0.21 & 92 & 0.12 & 93 & 0.16 & 89 \\
+ & RCV rule & 92 & 0.30 & 93 & 0.16 & 95 & 0.23 & 92 \\
+\botrule
+\end{tabular}}
+\end{tableorg}

@@ -1,0 +1,37 @@
+scenario  K            pair metric    n  mean_paired_difference     mcse  proportion_left_higher  proportion_tied
+ core_K5  5     lr-calendar  auroc 1000               -0.044640 0.002252                   0.053              0.0
+ core_K5  5     lr-calendar  auprc 1000                0.000138 0.000044                   0.536              0.0
+ core_K5  5     lr-calendar   lift 1000                0.054833 0.017363                   0.536              0.0
+ core_K5  5 hybrid-calendar  auroc 1000               -0.041423 0.002313                   0.137              0.0
+ core_K5  5 hybrid-calendar  auprc 1000               -0.000150 0.000040                   0.440              0.0
+ core_K5  5 hybrid-calendar   lift 1000               -0.059380 0.015902                   0.440              0.0
+ core_K5  5       hybrid-lr  auroc 1000                0.003218 0.000840                   0.556              0.0
+ core_K5  5       hybrid-lr  auprc 1000               -0.000288 0.000032                   0.401              0.0
+ core_K5  5       hybrid-lr   lift 1000               -0.114214 0.012587                   0.401              0.0
+core_K10 10     lr-calendar  auroc  500               -0.036808 0.002197                   0.024              0.0
+core_K10 10     lr-calendar  auprc  500                0.000850 0.000114                   0.622              0.0
+core_K10 10     lr-calendar   lift  500                0.170014 0.022767                   0.622              0.0
+core_K10 10 hybrid-calendar  auroc  500               -0.029877 0.002262                   0.124              0.0
+core_K10 10 hybrid-calendar  auprc  500                0.000342 0.000101                   0.524              0.0
+core_K10 10 hybrid-calendar   lift  500                0.068408 0.020226                   0.524              0.0
+core_K10 10       hybrid-lr  auroc  500                0.006931 0.000918                   0.656              0.0
+core_K10 10       hybrid-lr  auprc  500               -0.000508 0.000083                   0.390              0.0
+core_K10 10       hybrid-lr   lift  500               -0.101606 0.016560                   0.390              0.0
+core_K20 20     lr-calendar  auroc  500               -0.023862 0.000894                   0.020              0.0
+core_K20 20     lr-calendar  auprc  500                0.002924 0.000155                   0.792              0.0
+core_K20 20     lr-calendar   lift  500                0.277602 0.014743                   0.792              0.0
+core_K20 20 hybrid-calendar  auroc  500               -0.013231 0.000954                   0.264              0.0
+core_K20 20 hybrid-calendar  auprc  500                0.002966 0.000154                   0.818              0.0
+core_K20 20 hybrid-calendar   lift  500                0.281605 0.014579                   0.818              0.0
+core_K20 20       hybrid-lr  auroc  500                0.010631 0.000609                   0.834              0.0
+core_K20 20       hybrid-lr  auprc  500                0.000042 0.000116                   0.528              0.0
+core_K20 20       hybrid-lr   lift  500                0.004003 0.011055                   0.528              0.0
+core_K40 40     lr-calendar  auroc  500               -0.003024 0.000577                   0.494              0.0
+core_K40 40     lr-calendar  auprc  500                0.010795 0.000288                   0.956              0.0
+core_K40 40     lr-calendar   lift  500                0.489785 0.013058                   0.956              0.0
+core_K40 40 hybrid-calendar  auroc  500                0.006619 0.000573                   0.794              0.0
+core_K40 40 hybrid-calendar  auprc  500                0.009948 0.000231                   0.968              0.0
+core_K40 40 hybrid-calendar   lift  500                0.451358 0.010481                   0.968              0.0
+core_K40 40       hybrid-lr  auroc  500                0.009643 0.000420                   0.884              0.0
+core_K40 40       hybrid-lr  auprc  500               -0.000847 0.000217                   0.442              0.0
+core_K40 40       hybrid-lr   lift  500               -0.038427 0.009831                   0.442              0.0

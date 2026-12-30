@@ -1,0 +1,7 @@
+scenario,rep,horizon,method,strategy,metric,ci_lo_old,ci_lo_new
+core_K5,109,14,calendar,cv_fold,slope,-43.81381899274475,-43.813824229898046
+core_K5,109,30,calendar,cv_fold,slope,-35.94835085000112,-35.94835473746395
+core_K5,109,30,calendar,cv_fold,oe,0.4421604766639128,0.44216047659279134
+core_K5,109,60,calendar,cv_fold,sbrier,-0.02215163285083424,-0.0221516328572399
+core_K5,109,60,calendar,cv_fold,slope,-37.99133017214119,-37.99132627539701
+core_K5,109,60,calendar,cv_fold,oe,0.3363466520398737,0.3363466518963244

@@ -1,0 +1,13 @@
+--- a/src/restest/report.py
++++ b/src/restest/report.py
+@@ -807,6 +807,10 @@
+         made.append(fname)
+     info = scenario_info(S.get("meta", {}))
+     if not info.empty:
++        # A scenario's archived metadata can predate additional replicates
++        # (e.g. core_K5 was extended from 500 to 1000). Report observed counts.
++        observed = info["scenario"].map(S.get("reps", {}))
++        info["n_sim"] = observed.fillna(info["n_sim"]).astype(int)
+         info.to_csv(out_dir / "table1_scenarios.csv", index=False)
+         made.append("table1_scenarios")
+     return made

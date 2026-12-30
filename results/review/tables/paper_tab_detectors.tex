@@ -1,0 +1,33 @@
+\begin{tableorg}[htbp]
+\centering\scriptsize
+\caption{Supervised detectors against the label-free CUSUM (post hoc; core grid and negative control, $N=200$). Sensitivity in the prodrome-locked window on the test cohorts at 0.5 alarm episodes per patient-year, with every threshold calibrated without labels on out-of-fold development scores. Detectors are trained on every post-baseline draw with a detection label; \emph{no time}: without time since transplantation. \emph{Own rules}: consecutive alarmed draws form one episode (CUSUM: each reset alarm); \emph{30-day refractory}: a patient's alarms at most 30 days apart form one episode, for every method. No signal: rejections without any creatinine rise. MCSE $\leq 0.006$.}\label{tab:detectors}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{Own episode rules} & \multicolumn{4}{c}{30-day refractory rule} & \multicolumn{2}{c}{No signal} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(lr){10-11}
+Method & $K=5$ & 10 & 20 & 40 & $K=5$ & 10 & 20 & 40 & $K=20$ & 40 \\
+\midrule
+\multicolumn{11}{@{}l}{\emph{Label-free}} \\
+\quad CUSUM & 0.32 & 0.31 & 0.30 & 0.31 & 0.33 & 0.32 & 0.32 & 0.33 & 0.04 & 0.04 \\
+\multicolumn{11}{@{}l}{\emph{Landmark prediction models ($H=30$; main analysis)}} \\
+\quad LR & 0.21 & 0.23 & 0.24 & 0.25 & 0.23 & 0.26 & 0.27 & 0.27 & 0.13 & 0.12 \\
+\quad LightGBM & 0.15 & 0.15 & 0.19 & 0.24 & 0.16 & 0.17 & 0.21 & 0.26 & 0.09 & 0.09 \\
+\quad Hybrid & 0.20 & 0.20 & 0.22 & 0.23 & 0.21 & 0.22 & 0.24 & 0.25 & 0.12 & 0.12 \\
+\multicolumn{11}{@{}l}{\emph{Detectors, label: diagnosis within 14 days}} \\
+\quad LR & 0.29 & 0.33 & 0.34 & 0.36 & 0.30 & 0.34 & 0.35 & 0.37 & 0.10 & 0.12 \\
+\quad LR, no time & 0.28 & 0.33 & 0.34 & 0.36 & 0.29 & 0.34 & 0.35 & 0.37 & 0.10 & 0.12 \\
+\quad LightGBM & 0.24 & 0.28 & 0.31 & 0.34 & 0.25 & 0.29 & 0.32 & 0.35 & 0.08 & 0.08 \\
+\quad LightGBM, no time & 0.24 & 0.27 & 0.30 & 0.34 & 0.25 & 0.28 & 0.31 & 0.35 & 0.07 & 0.07 \\
+\quad Hybrid & 0.28 & 0.33 & 0.34 & 0.35 & 0.29 & 0.34 & 0.35 & 0.37 & 0.10 & 0.11 \\
+\quad Hybrid, no time & 0.26 & 0.32 & 0.33 & 0.36 & 0.26 & 0.32 & 0.33 & 0.36 & 0.09 & 0.11 \\
+\multicolumn{11}{@{}l}{\emph{Detectors, label: inside the simulated prodrome (not available in practice)}} \\
+\quad LR & 0.29 & 0.33 & 0.34 & 0.36 & 0.30 & 0.35 & 0.35 & 0.37 & 0.10 & 0.11 \\
+\quad LR, no time & 0.29 & 0.33 & 0.34 & 0.36 & 0.30 & 0.34 & 0.35 & 0.37 & 0.09 & 0.11 \\
+\quad LightGBM & 0.24 & 0.28 & 0.31 & 0.34 & 0.25 & 0.29 & 0.32 & 0.35 & 0.09 & 0.08 \\
+\quad LightGBM, no time & 0.24 & 0.27 & 0.30 & 0.34 & 0.24 & 0.28 & 0.31 & 0.35 & 0.08 & 0.07 \\
+\quad Hybrid & 0.28 & 0.33 & 0.34 & 0.35 & 0.29 & 0.35 & 0.35 & 0.37 & 0.11 & 0.12 \\
+\quad Hybrid, no time & 0.28 & 0.32 & 0.33 & 0.36 & 0.27 & 0.32 & 0.33 & 0.36 & 0.08 & 0.10 \\
+\botrule
+\end{tabular}}
+\end{tableorg}

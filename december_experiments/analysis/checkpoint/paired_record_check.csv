@@ -1,0 +1,6 @@
+scenario,replicates,records,missing,duplicate_keys,diff_value,diff_true,diff_true_alt,diff_ci_lo,diff_ci_hi
+core_K10,500,431500,0,0,0,0,0,0,0
+core_K20,500,431500,0,0,0,0,0,0,0
+core_K40,500,431500,0,0,0,0,0,0,0
+core_K5,1000,863000,0,0,0,0,0,0,0
+nullsignal_K20,250,109750,0,0,0,0,0,0,0

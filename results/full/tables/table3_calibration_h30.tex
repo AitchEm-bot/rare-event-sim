@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Calibration of probabilistic methods (H = 30 d).}
+\label{tab:calibration}
+\begin{tabular}{lrrrrrrr}
+\toprule
+K & Method & True slope, median [IQR] & True CITL, median & True scaled Brier, mean & Apparent slope, median & 5-fold CV (pooled) slope, median & Optimism bootstrap slope, median \\
+\midrule
+5 & Calendar & 0.94 [0.66, 1.51] & -0.00 & +0.0005 & 1.00 & 0.53 & 1.01 \\
+5 & LR & 1.29 [0.48, 1.73] & +0.01 & -0.0035 & 3.54 & 0.25 & 1.25 \\
+5 & LightGBM & 0.30 [0.21, 0.37] & +0.20 & -0.0192 & 2.62 & 0.20 & -- \\
+5 & Hybrid (CUSUM+LR) & 0.83 [0.54, 1.89] & -0.00 & -0.0085 & 2.25 & 0.22 & -- \\
+10 & Calendar & 1.00 [0.79, 1.40] & -0.01 & +0.0019 & 1.00 & 0.76 & 1.06 \\
+10 & LR & 1.25 [0.90, 1.50] & -0.00 & -0.0007 & 2.34 & 0.64 & 1.39 \\
+10 & LightGBM & 0.41 [0.34, 0.47] & +0.05 & -0.0142 & 2.36 & 0.29 & -- \\
+10 & Hybrid (CUSUM+LR) & 1.03 [0.66, 1.96] & -0.01 & -0.0034 & 1.99 & 0.55 & -- \\
+20 & Calendar & 1.00 [0.81, 1.28] & +0.02 & +0.0044 & 1.00 & 0.90 & 1.07 \\
+20 & LR & 1.06 [0.90, 1.26] & +0.01 & +0.0036 & 1.69 & 0.89 & 1.22 \\
+20 & LightGBM & 0.54 [0.48, 0.60] & +0.02 & -0.0080 & 2.07 & 0.47 & -- \\
+20 & Hybrid (CUSUM+LR) & 1.01 [0.69, 1.60] & +0.00 & +0.0001 & 1.57 & 0.78 & -- \\
+40 & Calendar & 1.00 [0.85, 1.17] & -0.01 & +0.0081 & 1.00 & 0.93 & 1.05 \\
+40 & LR & 1.04 [0.91, 1.17] & -0.02 & +0.0110 & 1.36 & 0.92 & 1.07 \\
+40 & LightGBM & 0.70 [0.64, 0.78] & -0.03 & +0.0034 & 1.91 & 0.59 & -- \\
+40 & Hybrid (CUSUM+LR) & 1.14 [0.82, 1.37] & -0.02 & +0.0079 & 1.43 & 0.90 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

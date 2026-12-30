@@ -1,0 +1,38 @@
+\begin{tableorg}[htbp]
+\centering\scriptsize
+\caption{Optimism of internal validation for AUROC (core grid, $N=200$, $H=30$ days). \emph{True}: mean (SD) over replicates of the final model's AUROC on the independent test cohort. Other columns: mean optimism, estimate minus true (largest Monte Carlo SE 0.007). Repeated CV was run for calendar, LR, CUSUM and hybrid; the optimism bootstrap for calendar and LR. CUSUM and the RCV rule have no parameters fitted to the outcome, so their apparent and true values agree in expectation.}\label{tab:core-auroc}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}cllrrrrrr@{}}
+\toprule
+$K$ & Method & True & Apparent & Split & CV pooled & CV fold-mean & Repeated CV & Bootstrap \\
+\midrule
+\multirow{6}{*}{5} & Calendar & 0.690 (0.089) & +0.017 & -0.027 & -0.077 & -0.001 & -0.077 & -0.024 \\
+ & LR & 0.645 (0.062) & +0.212 & -0.019 & -0.057 & +0.002 & -0.058 & +0.086 \\
+ & LightGBM & 0.605 (0.053) & +0.392 & -0.020 & -0.026 & +0.001 & -- & -- \\
+ & Hybrid & 0.648 (0.066) & +0.170 & -0.023 & -0.068 & -0.001 & -0.068 & -- \\
+ & CUSUM & 0.545 (0.001) & -0.003 & -0.001 & -0.003 & -0.002 & -0.003 & -- \\
+ & RCV rule & 0.532 (0.000) & -0.009 & -0.012 & -0.009 & -0.016 & -- & -- \\
+\midrule
+\multirow{6}{*}{10} & Calendar & 0.701 (0.055) & -0.002 & -0.001 & -0.054 & -0.009 & -0.053 & -0.018 \\
+ & LR & 0.664 (0.044) & +0.135 & -0.007 & -0.050 & -0.017 & -0.047 & +0.034 \\
+ & LightGBM & 0.627 (0.045) & +0.357 & -0.020 & -0.032 & -0.017 & -- & -- \\
+ & Hybrid & 0.671 (0.044) & +0.104 & -0.025 & -0.052 & -0.014 & -0.052 & -- \\
+ & CUSUM & 0.540 (0.000) & -0.005 & -0.003 & -0.005 & -0.006 & -0.005 & -- \\
+ & RCV rule & 0.516 (0.000) & +0.004 & +0.003 & +0.004 & +0.001 & -- & -- \\
+\midrule
+\multirow{6}{*}{20} & Calendar & 0.703 (0.000) & +0.000 & +0.004 & -0.022 & +0.002 & -0.022 & -0.003 \\
+ & LR & 0.679 (0.020) & +0.089 & +0.000 & -0.013 & +0.002 & -0.014 & +0.022 \\
+ & LightGBM & 0.652 (0.031) & +0.293 & -0.007 & -0.013 & -0.003 & -- & -- \\
+ & Hybrid & 0.690 (0.021) & +0.064 & -0.004 & -0.024 & -0.003 & -0.022 & -- \\
+ & CUSUM & 0.531 (0.001) & +0.006 & +0.003 & +0.005 & +0.005 & +0.006 & -- \\
+ & RCV rule & 0.522 (0.000) & -0.002 & -0.003 & -0.002 & -0.002 & -- & -- \\
+\midrule
+\multirow{6}{*}{40} & Calendar & 0.686 (0.000) & +0.004 & +0.005 & -0.008 & +0.004 & -0.008 & +0.004 \\
+ & LR & 0.683 (0.013) & +0.052 & -0.012 & -0.015 & -0.007 & -0.014 & +0.004 \\
+ & LightGBM & 0.667 (0.020) & +0.216 & -0.020 & -0.019 & -0.012 & -- & -- \\
+ & Hybrid & 0.692 (0.013) & +0.034 & -0.011 & -0.017 & -0.006 & -0.017 & -- \\
+ & CUSUM & 0.547 (0.001) & -0.009 & -0.011 & -0.009 & -0.009 & -0.009 & -- \\
+ & RCV rule & 0.532 (0.000) & -0.013 & -0.012 & -0.013 & -0.014 & -- & -- \\
+\botrule
+\end{tabular}}
+\end{tableorg}

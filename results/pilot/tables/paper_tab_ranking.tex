@@ -1,0 +1,13 @@
+\begin{table}[htbp]
+\centering\scriptsize
+\caption{Stability of method selection by 5-fold CV (AUROC, $H=30$ days, core grid). P(correct): probability that the method with the highest CV AUROC is the method with the highest true AUROC in that replicate; regret: loss in true AUROC from the CV choice; $\tau$: Kendall's rank correlation of CV and true orderings of the six methods; reversal: probability that CV orders the pair wrongly.}\label{tab:ranking}
+\begin{tabular}{@{}crrrrrll@{}}
+\toprule
+$K$ & P(correct) & Regret & $\tau$ & LightGBM vs LR & LR vs calendar & Most often truly best & Most often chosen by CV \\
+ & & & & reversal & reversal & & \\
+\midrule
+5 & 0.26 & 0.072 & 0.27 & 0.36 & 0.48 & Calendar (0.84) & Calendar (0.34) \\
+40 & 0.36 & 0.010 & 0.62 & 0.36 & 0.56 & Hybrid (0.76) & Calendar (0.38) \\
+\botrule
+\end{tabular}
+\end{table}

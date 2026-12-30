@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering\scriptsize
+\caption{Utility checks: parameter recovery (U3), known answers (U2) and learnability (U1). For U2 the supervised models were trained on development cohorts with permuted landmark labels.}\label{tab:utility}
+\begin{tabular}{@{}lp{0.42\textwidth}p{0.42\textwidth}@{}}
+\toprule
+Check & Quantity & Result \\
+\midrule
+U3 & $\hat\sigma$ recovers $\sigma_w=0.05$ & mean 0.0509 (relative bias +1.9\%) \\
+U3 & $\hat\sigma$ recovers $\sigma_w=0.07$ & mean 0.0710 (relative bias +1.4\%) \\
+U3 & $\hat\sigma$ recovers $\sigma_w=0.10$ & mean 0.1009 (relative bias +0.9\%) \\
+U2 & CUSUM alarm burden on new data (target 0.5/patient-year) & 0.517 (SD 0.090) \\
+U2 & Permuted labels, $K=5$: test / apparent / CV AUROC & LR 0.50 / 0.69 / 0.42; LightGBM 0.50 / 0.96 / 0.47 \\
+U2 & Permuted labels, $K=20$: test / apparent / CV AUROC & LR 0.51 / 0.61 / 0.48; LightGBM 0.51 / 0.83 / 0.49 \\
+U2 & Permuted labels, $K=40$: test / apparent / CV AUROC & LR 0.51 / 0.58 / 0.49; LightGBM 0.51 / 0.76 / 0.50 \\
+U1 & $N=20{,}000$ (1{,}000 events), test AUROC at $H=30$ & Calendar 0.708; LR 0.721; LightGBM 0.727; Hybrid 0.722; CUSUM 0.540; oracle 0.787 \\
+\botrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,9 @@
+Pilot copies verified: 300. Remaining new jobs: 46/1200. Total target: 1500.
+10/46 e6_null_N1600_K160 rep 214: 76.7s failures=0 elapsed=246.0s
+20/46 e6_null_N1600_K160 rep 224: 87.9s failures=0 elapsed=442.3s
+30/46 e6_null_N1600_K160 rep 235: 63.1s failures=0 elapsed=663.6s
+40/46 e6_null_N1600_K160 rep 243: 85.5s failures=0 elapsed=839.0s
+46/46 e6_null_N1600_K160 rep 250: 49.4s failures=0 elapsed=992.3s
+Elapsed 1016.3s; failures=0
+Wrote 798 grouped summaries, 42000 E6 records
+draft_E6_full: 32 verified source rows; separate core and no-signal figures. No clinical or sample-size claim.

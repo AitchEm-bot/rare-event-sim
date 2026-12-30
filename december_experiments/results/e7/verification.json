@@ -1,0 +1,12 @@
+{
+  "source_sha256": {
+    "summary_truth.csv": "5e47e66b8d721fa94faa9bc9fe60e555e7b4e33171eadb7f17042a4b25c8ba43",
+    "summary_estimates.csv": "f8750659c12f4d1539cb72e6fd63e2fb71c3cee5ceed41cc727df3cfb04e2861"
+  },
+  "rows": 300,
+  "scenarios": 50,
+  "horizon": 30,
+  "top_mean_changes": 30,
+  "reference_prevalence_constant": true,
+  "reference_only_lift": true
+}

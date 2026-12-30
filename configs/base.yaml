@@ -1,0 +1,132 @@
+# Default scenario. Every clinical number here is documented in notes/PARAMETERS.md
+# (SOURCED / RANGE-SOURCED / ASSUMPTION / DESIGN CHOICE). Scenarios in grid.yaml
+# override individual keys; nothing else changes between scenarios.
+
+seed: 20261004                 # root of the SeedSequence tree
+
+cohort:
+  n_patients: 200
+  n_events: 10                 # exact events in every development cohort
+
+patients:
+  age_mean: 52.0               # ASSUMPTION (only used for eGFR)
+  age_sd: 13.0
+  age_min: 18.0
+  age_max: 80.0
+  male_fraction: 0.62          # ASSUMPTION (only used for eGFR)
+  baseline_median: 1.40        # mg/dL; ASSUMPTION (fidelity check F3)
+  baseline_log_sd: 0.25
+  baseline_min: 0.70
+  baseline_max: 3.00
+  drift_sd_per_year: 0.05      # log-creatinine slope SD per year; ASSUMPTION
+  recovery_median: 0.0         # review arm: creatinine at day 30 this much above the settled level, decaying; ASSUMPTION
+  recovery_log_sd: 0.5
+  recovery_tau_days: 30.0
+
+measurement:
+  sigma_w: 0.07                # within-patient bio+analytical SD (log); RANGE-SOURCED 0.05-0.10
+  ar_fraction: 0.0             # review arm: share of the residual variance that is autocorrelated (OU); ASSUMPTION
+  ar_tau_days: 30.0            # correlation of that share between draws lag days apart: exp(-lag / tau)
+  t_df: 0                      # review arm: 0 = Gaussian residuals; > 2 = Student-t with this df, scaled to SD sigma_w
+  rounding_dp: 2
+
+schedule:
+  frequency: kdigo             # kdigo | intensive | sparse
+  segments:                    # [start_day, end_day, interval_days]
+    kdigo:     [[30, 90, 7.0], [91, 180, 14.0], [181, 365, 30.0]]   # KDIGO 8.3 (SOURCED)
+    intensive: [[30, 90, 3.5], [91, 180, 7.0],  [181, 365, 14.0]]   # ASSUMPTION
+    sparse:    [[30, 90, 14.0], [91, 180, 28.0], [181, 365, 60.0]]  # ASSUMPTION
+  jitter_days: 2
+  min_spacing_days: 2
+  missing_rate: 0.15           # MCAR per scheduled draw; ASSUMPTION
+  retest:
+    enabled: false             # arm R
+    ratio: 1.20
+    delay_min: 3
+    delay_max: 7
+
+tacrolimus:
+  draw_prob: 0.70              # trough drawn at a creatinine visit; ASSUMPTION
+  targets: [[0, 41, 9.0], [42, 180, 6.5], [181, 400, 5.0]]   # SOURCED (Benning 2026 protocol midpoints)
+  ipv_edges: [0.05, 0.10, 0.20, 0.30, 0.50, 0.80]            # SOURCED bins (upper edge 0.80 ASSUMPTION)
+  ipv_probs: [0.141, 0.322, 0.264, 0.186, 0.087]
+  high_ipv_threshold: 0.30
+  high_ipv_rr: 2.40            # SOURCED (HR, Benning 2026); arm F sets 1.0
+  rounding_dp: 1
+
+events:
+  window: [60, 365]            # DESIGN CHOICE (D2)
+  timing_scale_days: 100.0     # truncated exponential; ASSUMPTION (shape informed)
+  prodrome_median_days: 14.0   # ASSUMPTION; factor 7/14/28
+  prodrome_log_sd: 0.30
+  prodrome_min_days: 2.0
+  rise_median: 0.30            # relative creatinine rise at diagnosis; RANGE-SOURCED; factor 0.15/0.30/0.50
+  rise_log_sd: 0.30
+  subclinical_fraction: 0.0    # arm S: 0.25
+  diagnosis: exogenous         # exogenous | triggered (review arm: creatinine-triggered biopsy + protocol biopsy)
+  trigger_ratio: 1.20          # work-up when a draw is >= ratio x own baseline (mean of first 3 draws); ASSUMPTION
+  trigger_delay_min: 2         # days from the triggering draw to the diagnostic biopsy; ASSUMPTION
+  trigger_delay_max: 7
+  protocol_biopsy_day: 90      # protocol biopsy (triggered mode only); ASSUMPTION
+  protocol_biopsy_fraction: 0.5
+  presentation_factor: 2.0     # triggered mode: symptomatic presentation once the rejection has lasted 2 x L; ASSUMPTION
+
+excursions:
+  rate_per_year: 0.40          # ASSUMPTION; arm C 0.2/0.8
+  magnitude_median: 0.20
+  magnitude_log_sd: 0.40
+  duration_min: 5
+  duration_max: 21
+
+test_cohort:
+  n_patients: 50000
+  max_events_kept: 1500        # event patients kept for evaluation (rest weighted)
+  max_nonevents_kept: 4000     # non-event patients kept for evaluation (weighted)
+
+analysis:
+  landmark_start: 56
+  landmark_step: 7
+  horizons: [30]
+  primary_horizon: 30
+  baseline_draws: 3
+  feature_window: 30
+  tac_cv_window: 90
+  tac_rel_window: 60
+  cusum_k: 1.0
+  fa_target_per_year: 0.5
+  fa_targets_amoc: [0.1, 0.25, 0.5, 1.0, 2.0, 4.0]
+  study_window_days: 30
+  true_window_grace_days: 7
+  rcv_ratio: 1.15
+
+methods: [calendar, lr, lgbm, cusum, hybrid, rcv]
+
+validation:
+  outer_folds: 5
+  inner_folds: 3
+  split_test_fraction: 0.30
+  repeated_cv: 5
+  repeated_cv_methods: [calendar, lr, cusum, hybrid]
+  bootstrap_B: 100
+  bootstrap_methods: [calendar, lr]
+  ci_bootstrap_B: 1000
+  secondary_horizon_strategies: [apparent, split, cv]   # horizons other than the primary
+
+models:
+  lr:
+    C_grid: [0.01, 0.1, 1.0, 10.0]
+    max_iter: 2000
+  lgbm:
+    grid:
+      - {num_leaves: 3, n_estimators: 100}
+      - {num_leaves: 3, n_estimators: 300}
+      - {num_leaves: 7, n_estimators: 100}
+      - {num_leaves: 7, n_estimators: 300}
+    learning_rate: 0.05
+    min_child_samples: 20
+    subsample: 0.8
+    colsample_bytree: 0.8
+    reg_lambda: 1.0
+
+run:
+  n_sim: 250

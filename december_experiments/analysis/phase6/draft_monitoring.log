@@ -1,0 +1,10 @@
+Panel A 20 rows; B 8 rows; joint mean burden gate 6 of 8
+ K protocol  difference_detector_minus_cusum  difference_mcse  detector    cusum  both_mean_gate
+ 5   fitted                        -0.016347         0.003301  0.505161 0.513851           False
+ 5      oof                        -0.043954         0.006907  0.527532 0.513851           False
+10   fitted                         0.025856         0.001563  0.505917 0.498356            True
+10      oof                         0.017561         0.004352  0.546527 0.498356            True
+20   fitted                         0.034591         0.001065  0.501980 0.493431            True
+20      oof                         0.034796         0.002461  0.528183 0.493431            True
+40   fitted                         0.044012         0.001099  0.510537 0.506997            True
+40      oof                         0.041308         0.001680  0.512067 0.506997            True

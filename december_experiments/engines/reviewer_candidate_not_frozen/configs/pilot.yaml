@@ -1,0 +1,5 @@
+# Pilot: three real-size scenarios from grid.yaml with 50 replicates each.
+grid: configs/grid.yaml
+scenarios: [core_K5, core_K40, prodrome7_K5]
+n_sim: 50
+results_dir: results/pilot

@@ -1,0 +1,10 @@
+e5_full atomic raw records 3500 complete bundles 3500 target 3500 checked hashes 20
+e6_pilot atomic raw records 300 complete bundles 300 target 300 checked hashes 19
+e6_full atomic raw records 1353 complete bundles 1353 target 1500 checked hashes 20
+e1_e2_e8_pilot atomic raw records 240 complete bundles 240 target 240 checked hashes 20
+e4/pilot atomic raw records 40 complete bundles 40 target 40 checked hashes 21
+new_monitor_pilot atomic raw records 130 complete bundles 130 target 130 checked hashes 21
+validation_pilot atomic raw records 20 complete bundles 20 target 20 checked hashes 20
+calendar_ncv_pilot atomic raw records 40 complete bundles 40 target 40 checked hashes 21
+validation_pilot_extend atomic raw records 20 complete bundles 20 target 20 checked hashes 21
+Integrity errors: 0

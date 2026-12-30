@@ -1,0 +1,95 @@
+[
+  {
+    "file": "e3/U2_movement_summary.csv",
+    "filters": {
+      "K": 5
+    },
+    "column": "mean_original_positive_changed",
+    "expected": 0.9949874686716791,
+    "abs_tol": 1e-12,
+    "claim": "U2 original-positive label changed fraction",
+    "status": "DERIVED"
+  },
+  {
+    "file": "e3/U2_movement_summary.csv",
+    "filters": {
+      "K": 20
+    },
+    "column": "mean_original_positive_changed",
+    "expected": 0.9866469742302671,
+    "abs_tol": 1e-12,
+    "claim": "U2 original-positive label changed fraction",
+    "status": "DERIVED"
+  },
+  {
+    "file": "e3/U2_movement_summary.csv",
+    "filters": {
+      "K": 40
+    },
+    "column": "mean_original_positive_changed",
+    "expected": 0.980576997884436,
+    "abs_tol": 1e-12,
+    "claim": "U2 original-positive label changed fraction",
+    "status": "DERIVED"
+  },
+  {
+    "file": "new_monitor_pilot/cell_summary.csv",
+    "filters": {
+      "K": 5,
+      "family": "core",
+      "method": "cusum",
+      "episode_rule": "run",
+      "window": "true"
+    },
+    "column": "sens_mean",
+    "expected": 0.36677,
+    "abs_tol": 1e-06,
+    "claim": "Core comparator pilot mean sensitivity (rounded)",
+    "status": "DERIVED"
+  },
+  {
+    "file": "new_monitor_pilot/cell_summary.csv",
+    "filters": {
+      "K": 10,
+      "family": "core",
+      "method": "cusum",
+      "episode_rule": "run",
+      "window": "true"
+    },
+    "column": "sens_mean",
+    "expected": 0.349933,
+    "abs_tol": 1e-06,
+    "claim": "Core comparator pilot mean sensitivity (rounded)",
+    "status": "DERIVED"
+  },
+  {
+    "file": "new_monitor_pilot/cell_summary.csv",
+    "filters": {
+      "K": 20,
+      "family": "core",
+      "method": "cusum",
+      "episode_rule": "run",
+      "window": "true"
+    },
+    "column": "sens_mean",
+    "expected": 0.3414,
+    "abs_tol": 1e-06,
+    "claim": "Core comparator pilot mean sensitivity (rounded)",
+    "status": "DERIVED"
+  },
+  {
+    "file": "new_monitor_pilot/cell_summary.csv",
+    "filters": {
+      "K": 40,
+      "family": "core",
+      "method": "cusum",
+      "episode_rule": "run",
+      "window": "true"
+    },
+    "column": "sens_mean",
+    "expected": 0.341933,
+    "abs_tol": 1e-06,
+    "claim": "Core comparator pilot mean sensitivity (rounded)",
+    "status": "DERIVED"
+  }
+]

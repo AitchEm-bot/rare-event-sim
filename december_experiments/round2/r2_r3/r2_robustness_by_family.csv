@@ -1,0 +1,196 @@
+claim,family,holds,reverses,within 2 MCSE
+CUSUM exceeds hybrid reference sensitivity (native),bracket_easy,1,2,1
+CUSUM exceeds hybrid reference sensitivity (native),bracket_hard,0,4,0
+CUSUM exceeds hybrid reference sensitivity (native),control_null_signal,0,2,0
+CUSUM exceeds hybrid reference sensitivity (native),core,4,0,0
+CUSUM exceeds hybrid reference sensitivity (native),n_fixed_events,3,0,0
+CUSUM exceeds hybrid reference sensitivity (native),n_fixed_prevalence,3,0,0
+CUSUM exceeds hybrid reference sensitivity (native),oat_frequency,4,0,0
+CUSUM exceeds hybrid reference sensitivity (native),oat_missing,4,0,0
+CUSUM exceeds hybrid reference sensitivity (native),oat_noise,4,0,0
+CUSUM exceeds hybrid reference sensitivity (native),oat_prodrome,4,0,0
+CUSUM exceeds hybrid reference sensitivity (native),oat_signal,2,1,1
+CUSUM exceeds hybrid reference sensitivity (native),realism_excursion,4,0,0
+CUSUM exceeds hybrid reference sensitivity (native),realism_ipv,2,0,0
+CUSUM exceeds hybrid reference sensitivity (native),realism_retest,2,0,0
+CUSUM exceeds hybrid reference sensitivity (native),realism_subclinical,2,0,0
+CUSUM exceeds lgbm reference sensitivity (native),bracket_easy,2,2,0
+CUSUM exceeds lgbm reference sensitivity (native),bracket_hard,0,4,0
+CUSUM exceeds lgbm reference sensitivity (native),control_null_signal,0,2,0
+CUSUM exceeds lgbm reference sensitivity (native),core,4,0,0
+CUSUM exceeds lgbm reference sensitivity (native),n_fixed_events,3,0,0
+CUSUM exceeds lgbm reference sensitivity (native),n_fixed_prevalence,3,0,0
+CUSUM exceeds lgbm reference sensitivity (native),oat_frequency,4,0,0
+CUSUM exceeds lgbm reference sensitivity (native),oat_missing,4,0,0
+CUSUM exceeds lgbm reference sensitivity (native),oat_noise,4,0,0
+CUSUM exceeds lgbm reference sensitivity (native),oat_prodrome,4,0,0
+CUSUM exceeds lgbm reference sensitivity (native),oat_signal,4,0,0
+CUSUM exceeds lgbm reference sensitivity (native),realism_excursion,4,0,0
+CUSUM exceeds lgbm reference sensitivity (native),realism_ipv,2,0,0
+CUSUM exceeds lgbm reference sensitivity (native),realism_retest,2,0,0
+CUSUM exceeds lgbm reference sensitivity (native),realism_subclinical,2,0,0
+CUSUM exceeds lr reference sensitivity (native),bracket_easy,0,3,1
+CUSUM exceeds lr reference sensitivity (native),bracket_hard,0,4,0
+CUSUM exceeds lr reference sensitivity (native),control_null_signal,0,2,0
+CUSUM exceeds lr reference sensitivity (native),core,4,0,0
+CUSUM exceeds lr reference sensitivity (native),n_fixed_events,3,0,0
+CUSUM exceeds lr reference sensitivity (native),n_fixed_prevalence,3,0,0
+CUSUM exceeds lr reference sensitivity (native),oat_frequency,4,0,0
+CUSUM exceeds lr reference sensitivity (native),oat_missing,4,0,0
+CUSUM exceeds lr reference sensitivity (native),oat_noise,4,0,0
+CUSUM exceeds lr reference sensitivity (native),oat_prodrome,3,0,1
+CUSUM exceeds lr reference sensitivity (native),oat_signal,2,1,1
+CUSUM exceeds lr reference sensitivity (native),realism_excursion,4,0,0
+CUSUM exceeds lr reference sensitivity (native),realism_ipv,2,0,0
+CUSUM exceeds lr reference sensitivity (native),realism_retest,2,0,0
+CUSUM exceeds lr reference sensitivity (native),realism_subclinical,2,0,0
+calendar exceeds lgbm reference AP,bracket_easy,0,4,0
+calendar exceeds lgbm reference AP,bracket_hard,4,0,0
+calendar exceeds lgbm reference AP,control_null_signal,2,0,0
+calendar exceeds lgbm reference AP,core,3,1,0
+calendar exceeds lgbm reference AP,n_fixed_events,3,0,0
+calendar exceeds lgbm reference AP,n_fixed_prevalence,2,1,0
+calendar exceeds lgbm reference AP,oat_frequency,3,1,0
+calendar exceeds lgbm reference AP,oat_missing,3,0,1
+calendar exceeds lgbm reference AP,oat_noise,3,1,0
+calendar exceeds lgbm reference AP,oat_prodrome,2,2,0
+calendar exceeds lgbm reference AP,oat_signal,3,1,0
+calendar exceeds lgbm reference AP,realism_excursion,4,0,0
+calendar exceeds lgbm reference AP,realism_ipv,2,0,0
+calendar exceeds lgbm reference AP,realism_retest,1,0,1
+calendar exceeds lgbm reference AP,realism_subclinical,2,0,0
+calendar exceeds lgbm reference AUROC,bracket_easy,0,4,0
+calendar exceeds lgbm reference AUROC,bracket_hard,4,0,0
+calendar exceeds lgbm reference AUROC,control_null_signal,2,0,0
+calendar exceeds lgbm reference AUROC,core,4,0,0
+calendar exceeds lgbm reference AUROC,n_fixed_events,3,0,0
+calendar exceeds lgbm reference AUROC,n_fixed_prevalence,3,0,0
+calendar exceeds lgbm reference AUROC,oat_frequency,4,0,0
+calendar exceeds lgbm reference AUROC,oat_missing,4,0,0
+calendar exceeds lgbm reference AUROC,oat_noise,4,0,0
+calendar exceeds lgbm reference AUROC,oat_prodrome,3,1,0
+calendar exceeds lgbm reference AUROC,oat_signal,4,0,0
+calendar exceeds lgbm reference AUROC,realism_excursion,4,0,0
+calendar exceeds lgbm reference AUROC,realism_ipv,2,0,0
+calendar exceeds lgbm reference AUROC,realism_retest,2,0,0
+calendar exceeds lgbm reference AUROC,realism_subclinical,2,0,0
+calendar exceeds lr reference AP,bracket_easy,0,4,0
+calendar exceeds lr reference AP,bracket_hard,4,0,0
+calendar exceeds lr reference AP,control_null_signal,2,0,0
+calendar exceeds lr reference AP,core,0,4,0
+calendar exceeds lr reference AP,n_fixed_events,0,3,0
+calendar exceeds lr reference AP,n_fixed_prevalence,0,2,1
+calendar exceeds lr reference AP,oat_frequency,2,2,0
+calendar exceeds lr reference AP,oat_missing,1,3,0
+calendar exceeds lr reference AP,oat_noise,1,3,0
+calendar exceeds lr reference AP,oat_prodrome,2,2,0
+calendar exceeds lr reference AP,oat_signal,2,2,0
+calendar exceeds lr reference AP,realism_excursion,0,2,2
+calendar exceeds lr reference AP,realism_ipv,1,1,0
+calendar exceeds lr reference AP,realism_retest,0,2,0
+calendar exceeds lr reference AP,realism_subclinical,1,1,0
+calendar exceeds lr reference AUROC,bracket_easy,0,4,0
+calendar exceeds lr reference AUROC,bracket_hard,4,0,0
+calendar exceeds lr reference AUROC,control_null_signal,2,0,0
+calendar exceeds lr reference AUROC,core,4,0,0
+calendar exceeds lr reference AUROC,n_fixed_events,3,0,0
+calendar exceeds lr reference AUROC,n_fixed_prevalence,3,0,0
+calendar exceeds lr reference AUROC,oat_frequency,4,0,0
+calendar exceeds lr reference AUROC,oat_missing,4,0,0
+calendar exceeds lr reference AUROC,oat_noise,4,0,0
+calendar exceeds lr reference AUROC,oat_prodrome,2,2,0
+calendar exceeds lr reference AUROC,oat_signal,4,0,0
+calendar exceeds lr reference AUROC,realism_excursion,4,0,0
+calendar exceeds lr reference AUROC,realism_ipv,2,0,0
+calendar exceeds lr reference AUROC,realism_retest,2,0,0
+calendar exceeds lr reference AUROC,realism_subclinical,2,0,0
+lgbm: CV reduces absolute AUROC error vs apparent,bracket_easy,4,0,0
+lgbm: CV reduces absolute AUROC error vs apparent,bracket_hard,4,0,0
+lgbm: CV reduces absolute AUROC error vs apparent,control_null_signal,2,0,0
+lgbm: CV reduces absolute AUROC error vs apparent,core,4,0,0
+lgbm: CV reduces absolute AUROC error vs apparent,n_fixed_events,3,0,0
+lgbm: CV reduces absolute AUROC error vs apparent,n_fixed_prevalence,3,0,0
+lgbm: CV reduces absolute AUROC error vs apparent,oat_frequency,4,0,0
+lgbm: CV reduces absolute AUROC error vs apparent,oat_missing,4,0,0
+lgbm: CV reduces absolute AUROC error vs apparent,oat_noise,4,0,0
+lgbm: CV reduces absolute AUROC error vs apparent,oat_prodrome,4,0,0
+lgbm: CV reduces absolute AUROC error vs apparent,oat_signal,4,0,0
+lgbm: CV reduces absolute AUROC error vs apparent,realism_excursion,4,0,0
+lgbm: CV reduces absolute AUROC error vs apparent,realism_ipv,2,0,0
+lgbm: CV reduces absolute AUROC error vs apparent,realism_retest,2,0,0
+lgbm: CV reduces absolute AUROC error vs apparent,realism_subclinical,2,0,0
+lgbm: pooled CV coverage below 95%,bracket_easy,4,0,0
+lgbm: pooled CV coverage below 95%,bracket_hard,4,0,0
+lgbm: pooled CV coverage below 95%,control_null_signal,2,0,0
+lgbm: pooled CV coverage below 95%,core,4,0,0
+lgbm: pooled CV coverage below 95%,n_fixed_events,3,0,0
+lgbm: pooled CV coverage below 95%,n_fixed_prevalence,3,0,0
+lgbm: pooled CV coverage below 95%,oat_frequency,4,0,0
+lgbm: pooled CV coverage below 95%,oat_missing,4,0,0
+lgbm: pooled CV coverage below 95%,oat_noise,4,0,0
+lgbm: pooled CV coverage below 95%,oat_prodrome,4,0,0
+lgbm: pooled CV coverage below 95%,oat_signal,4,0,0
+lgbm: pooled CV coverage below 95%,realism_excursion,4,0,0
+lgbm: pooled CV coverage below 95%,realism_ipv,2,0,0
+lgbm: pooled CV coverage below 95%,realism_retest,2,0,0
+lgbm: pooled CV coverage below 95%,realism_subclinical,2,0,0
+lgbm: positive apparent AUROC optimism,bracket_easy,4,0,0
+lgbm: positive apparent AUROC optimism,bracket_hard,4,0,0
+lgbm: positive apparent AUROC optimism,control_null_signal,2,0,0
+lgbm: positive apparent AUROC optimism,core,4,0,0
+lgbm: positive apparent AUROC optimism,n_fixed_events,3,0,0
+lgbm: positive apparent AUROC optimism,n_fixed_prevalence,3,0,0
+lgbm: positive apparent AUROC optimism,oat_frequency,4,0,0
+lgbm: positive apparent AUROC optimism,oat_missing,4,0,0
+lgbm: positive apparent AUROC optimism,oat_noise,4,0,0
+lgbm: positive apparent AUROC optimism,oat_prodrome,4,0,0
+lgbm: positive apparent AUROC optimism,oat_signal,4,0,0
+lgbm: positive apparent AUROC optimism,realism_excursion,4,0,0
+lgbm: positive apparent AUROC optimism,realism_ipv,2,0,0
+lgbm: positive apparent AUROC optimism,realism_retest,2,0,0
+lgbm: positive apparent AUROC optimism,realism_subclinical,2,0,0
+lr: CV reduces absolute AUROC error vs apparent,bracket_easy,2,0,2
+lr: CV reduces absolute AUROC error vs apparent,bracket_hard,4,0,0
+lr: CV reduces absolute AUROC error vs apparent,control_null_signal,2,0,0
+lr: CV reduces absolute AUROC error vs apparent,core,4,0,0
+lr: CV reduces absolute AUROC error vs apparent,n_fixed_events,3,0,0
+lr: CV reduces absolute AUROC error vs apparent,n_fixed_prevalence,3,0,0
+lr: CV reduces absolute AUROC error vs apparent,oat_frequency,4,0,0
+lr: CV reduces absolute AUROC error vs apparent,oat_missing,4,0,0
+lr: CV reduces absolute AUROC error vs apparent,oat_noise,4,0,0
+lr: CV reduces absolute AUROC error vs apparent,oat_prodrome,4,0,0
+lr: CV reduces absolute AUROC error vs apparent,oat_signal,4,0,0
+lr: CV reduces absolute AUROC error vs apparent,realism_excursion,4,0,0
+lr: CV reduces absolute AUROC error vs apparent,realism_ipv,2,0,0
+lr: CV reduces absolute AUROC error vs apparent,realism_retest,2,0,0
+lr: CV reduces absolute AUROC error vs apparent,realism_subclinical,2,0,0
+lr: pooled CV coverage below 95%,bracket_easy,3,0,1
+lr: pooled CV coverage below 95%,bracket_hard,4,0,0
+lr: pooled CV coverage below 95%,control_null_signal,2,0,0
+lr: pooled CV coverage below 95%,core,4,0,0
+lr: pooled CV coverage below 95%,n_fixed_events,3,0,0
+lr: pooled CV coverage below 95%,n_fixed_prevalence,3,0,0
+lr: pooled CV coverage below 95%,oat_frequency,3,0,1
+lr: pooled CV coverage below 95%,oat_missing,3,0,1
+lr: pooled CV coverage below 95%,oat_noise,4,0,0
+lr: pooled CV coverage below 95%,oat_prodrome,4,0,0
+lr: pooled CV coverage below 95%,oat_signal,3,0,1
+lr: pooled CV coverage below 95%,realism_excursion,4,0,0
+lr: pooled CV coverage below 95%,realism_ipv,2,0,0
+lr: pooled CV coverage below 95%,realism_retest,2,0,0
+lr: pooled CV coverage below 95%,realism_subclinical,2,0,0
+lr: positive apparent AUROC optimism,bracket_easy,4,0,0
+lr: positive apparent AUROC optimism,bracket_hard,4,0,0
+lr: positive apparent AUROC optimism,control_null_signal,2,0,0
+lr: positive apparent AUROC optimism,core,4,0,0
+lr: positive apparent AUROC optimism,n_fixed_events,3,0,0
+lr: positive apparent AUROC optimism,n_fixed_prevalence,3,0,0
+lr: positive apparent AUROC optimism,oat_frequency,4,0,0
+lr: positive apparent AUROC optimism,oat_missing,4,0,0
+lr: positive apparent AUROC optimism,oat_noise,4,0,0
+lr: positive apparent AUROC optimism,oat_prodrome,4,0,0
+lr: positive apparent AUROC optimism,oat_signal,4,0,0
+lr: positive apparent AUROC optimism,realism_excursion,4,0,0
+lr: positive apparent AUROC optimism,realism_ipv,2,0,0
+lr: positive apparent AUROC optimism,realism_retest,2,0,0
+lr: positive apparent AUROC optimism,realism_subclinical,2,0,0

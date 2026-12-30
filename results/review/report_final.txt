@@ -1,0 +1,399 @@
+scenario  replicates  records  missing  diff_value  diff_true  diff_true_alt  diff_ci_lo  diff_ci_hi
+ core_K5        1000   863000        0           0          0              0           0           0
+core_K10         500   431500        0           0          0              0           0           0
+core_K20         500   431500        0           0          0              0           0           0
+core_K40         500   431500        0           0          0              0           0           0
+{
+ "repro": {
+  "replicates": 2500,
+  "records": 2157500,
+  "differing": 0
+ },
+ "monitoring": {
+  "adverse_K5": {
+   "mon_true": {
+    "n": 250,
+    "cusum": 0.6378,
+    "cusum_study": 0.6382,
+    "best_main_ml": [
+     "lr",
+     0.5046
+    ],
+    "best_detector": [
+     "lr_d14",
+     0.6454
+    ],
+    "best_detector_study": [
+     "lr_d14",
+     0.646
+    ],
+    "diff_vs_best_detector": [
+     -0.0076,
+     0.0087
+    ]
+   },
+   "refr30@0.5": {
+    "n": 250,
+    "cusum": 0.6698,
+    "cusum_study": 0.6708,
+    "best_main_ml": [
+     "lr",
+     0.5177
+    ],
+    "best_detector": [
+     "lr_d14",
+     0.6477
+    ],
+    "best_detector_study": [
+     "lr_d14",
+     0.6483
+    ],
+    "diff_vs_best_detector": [
+     0.0222,
+     0.0085
+    ]
+   }
+  },
+  "adverse_K20": {
+   "mon_true": {
+    "n": 250,
+    "cusum": 0.6222,
+    "cusum_study": 0.6236,
+    "best_main_ml": [
+     "lr",
+     0.6041
+    ],
+    "best_detector": [
+     "lr_d14_nc",
+     0.6865
+    ],
+    "best_detector_study": [
+     "lr_d14_nc",
+     0.6864
+    ],
+    "diff_vs_best_detector": [
+     -0.0644,
+     0.0021
+    ]
+   },
+   "refr30@0.5": {
+    "n": 250,
+    "cusum": 0.6544,
+    "cusum_study": 0.6559,
+    "best_main_ml": [
+     "lr",
+     0.6162
+    ],
+    "best_detector": [
+     "lr_d14_nc",
+     0.6882
+    ],
+    "best_detector_study": [
+     "lr_d14_nc",
+     0.6881
+    ],
+    "diff_vs_best_detector": [
+     -0.0339,
+     0.0017
+    ]
+   }
+  },
+  "adverse_K40": {
+   "mon_true": {
+    "n": 250,
+    "cusum": 0.5809,
+    "cusum_study": 0.5808,
+    "best_main_ml": [
+     "lr",
+     0.6196
+    ],
+    "best_detector": [
+     "lr_d14_nc",
+     0.6774
+    ],
+    "best_detector_study": [
+     "lr_d14_nc",
+     0.6787
+    ],
+    "diff_vs_best_detector": [
+     -0.0966,
+     0.0023
+    ]
+   },
+   "refr30@0.5": {
+    "n": 250,
+    "cusum": 0.6177,
+    "cusum_study": 0.6178,
+    "best_main_ml": [
+     "lr",
+     0.6282
+    ],
+    "best_detector": [
+     "lr_d14_nc",
+     0.6789
+    ],
+    "best_detector_study": [
+     "lr_d14_nc",
+     0.6803
+    ],
+    "diff_vs_best_detector": [
+     -0.0612,
+     0.0019
+    ]
+   }
+  },
+  "ar_K5": {
+   "mon_true": {
+    "n": 250,
+    "cusum": 0.2314,
+    "cusum_study": 0.2382,
+    "best_main_ml": [
+     "lr",
+     0.2105
+    ],
+    "best_detector": [
+     "lr_d14_nc",
+     0.2975
+    ],
+    "best_detector_study": [
+     "lr_d14_nc",
+     0.3067
+    ],
+    "diff_vs_best_detector": [
+     -0.0661,
+     0.0095
+    ]
+   },
+   "refr30@0.5": {
+    "n": 250,
+    "cusum": 0.2549,
+    "cusum_study": 0.2625,
+    "best_main_ml": [
+     "lr",
+     0.2291
+    ],
+    "best_detector": [
+     "lr_d14_nc",
+     0.301
+    ],
+    "best_detector_study": [
+     "lr_d14_nc",
+     0.3102
+    ],
+    "diff_vs_best_detector": [
+     -0.0462,
+     0.0096
+    ]
+   }
+  },
+  "ar_K20": {
+   "mon_true": {
+    "n": 250,
+    "cusum": 0.2249,
+    "cusum_study": 0.2303,
+    "best_main_ml": [
+     "lr",
+     0.2603
+    ],
+    "best_detector": [
+     "lr_prod",
+     0.3669
+    ],
+    "best_detector_study": [
+     "hyb_prod",
+     0.377
+    ],
+    "diff_vs_best_detector": [
+     -0.142,
+     0.0033
+    ]
+   },
+   "refr30@0.5": {
+    "n": 250,
+    "cusum": 0.2453,
+    "cusum_study": 0.2515,
+    "best_main_ml": [
+     "lr",
+     0.2831
+    ],
+    "best_detector": [
+     "hyb_prod",
+     0.3787
+    ],
+    "best_detector_study": [
+     "hyb_prod",
+     0.3913
+    ],
+    "diff_vs_best_detector": [
+     -0.1334,
+     0.0033
+    ]
+   }
+  },
+  "ar_K40": {
+   "mon_true": {
+    "n": 250,
+    "cusum": 0.2163,
+    "cusum_study": 0.2241,
+    "best_main_ml": [
+     "lr",
+     0.2571
+    ],
+    "best_detector": [
+     "lr_prod",
+     0.3592
+    ],
+    "best_detector_study": [
+     "lr_prod",
+     0.3676
+    ],
+    "diff_vs_best_detector": [
+     -0.143,
+     0.0021
+    ]
+   },
+   "refr30@0.5": {
+    "n": 250,
+    "cusum": 0.2335,
+    "cusum_study": 0.2419,
+    "best_main_ml": [
+     "lr",
+     0.2753
+    ],
+    "best_detector": [
+     "hyb_d14",
+     0.3698
+    ],
+    "best_detector_study": [
+     "hyb_d14",
+     0.3782
+    ],
+    "diff_vs_best_detector": [
+     -0.1363,
+     0.0023
+    ]
+   }
+  },
+  "core_K5": {
+   "mon_true": {
+    "n": 1000,
+    "cusum": 0.3209,
+    "cusum_study": 0.3278,
+    "best_main_ml": [
+     "lr",
+     0.2055
+    ],
+    "best_detector": [
+     "lr_prod",
+     0.2898
+    ],
+    "best_detector_study": [
+     "lr_prod",
+     0.2994
+    ],
+    "diff_vs_best_detector": [
+     0.0311,
+     0.0046
+    ]
+   },
+   "refr30@0.5": {
+    "n": 1000,
+    "cusum": 0.3347,
+    "cusum_study": 0.3421,
+    "best_main_ml": [
+     "lr",
+     0.2309
+    ],
+    "best_detector": [
+     "lr_prod",
+     0.3029
+    ],
+    "best_detector_study": [
+     "lr_prod",
+     0.3132
+    ],
+    "diff_vs_best_detector": [
+     0.0318,
+     0.0047
+    ]
+   }
+  },
+  "core_K10": {
+   "mon_true": {
+    "n": 500,
+    "cusum": 0.3098,
+    "cusum_study": 0.3161,
+    "best_main_ml": [
+     "lr",
+     0.2324
+    ],
+    "best_detector": [
+     "hyb_prod",
+     0.3342
+    ],
+    "best_detector_study": [
+     "hyb_prod",
+     0.3447
+    ],
+    "diff_vs_best_detector": [
+     -0.0244,
+     0.0048
+    ]
+   },
+   "refr30@0.5": {
+    "n": 500,
+    "cusum": 0.3234,
+    "cusum_study": 0.3301,
+    "best_main_ml": [
+     "lr",
+     0.2603
+    ],
+    "best_detector": [
+     "lr_prod",
+     0.3479
+    ],
+    "best_detector_study": [
+     "hyb_prod",
+     0.3585
+    ],
+    "diff_vs_best_detector": [
+     -0.0245,
+     0.0039
+    ]
+   }
+  },
+  "core_K20": {
+   "mon_true": {
+    "n": 500,
+    "cusum": 0.3032,
+    "cusum_study": 0.3087,
+    "best_main_ml": [
+     "lr",
+     0.2435
+    ],
+    "best_detector": [
+     "lr_prod_nc",
+     0.3413
+    ],
+    "best_detector_study": [
+     "lr_d14",
+     0.3502
+    ],
+    "diff_vs_best_detector": [
+     -0.0382,
+     0.0024
+    ]
+   },
+   "refr30@0.5": {
+    "n": 500,
+    "cusum": 0.316,
+    "cusum_study": 0.3221,
+    "best_main_ml": [
+     "lr",
+     0.267
+    ],
+    "best_detector": [
+     "lr_d14",
+     0.3544
+    ],
+    "best_detector_study": [
